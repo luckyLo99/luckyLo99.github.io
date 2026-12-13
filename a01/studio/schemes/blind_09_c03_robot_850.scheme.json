@@ -1,0 +1,228 @@
+{
+  "schemaVersion": "a01.scheme.v1",
+  "schemeId": "blind_09_c03_robot_850",
+  "name": "BAP-09 景观阳台 C-03 扫地机仓底高 850mm 对齐水吧基准",
+  "description": "Blind Agent Test BAP-09: mod_c03_robot_upper dzMm=850mm, heightMm=1515mm，总高 2365mm 齐平，宽度闭合差 0mm，扫地机 PASS",
+  "status": "candidate",
+  "createdAtUtc": "2026-11-27T06:01:50.972Z",
+  "updatedAtUtc": "2026-11-27T06:01:50.972Z",
+  "author": "ai",
+  "tags": [
+    "blind-test",
+    "bap-09",
+    "balcony",
+    "robot"
+  ],
+  "renovationState": "confirmed_open_balcony",
+  "baselineDigest": "5f70f22a0255c891",
+  "schemeDigest": "08ed88065b0ad059",
+  "diff": {
+    "addedCabinets": {},
+    "modifiedCabinets": {
+      "cabinet:C-03": {
+        "id": "cabinet:C-03",
+        "legacyCode": "C-03",
+        "name": "景观阳台家政扫地机高柜",
+        "roomId": "room:landscape_balcony",
+        "pose": {
+          "xMm": -770,
+          "yMm": 186,
+          "zMm": 0,
+          "rotDeg": 90
+        },
+        "widthAnchor": "center",
+        "depthAnchor": "back",
+        "totalWidthMm": 1300,
+        "primaryDepthMm": 450,
+        "totalHeightMm": 2365,
+        "fillersMm": {
+          "left": 40,
+          "right": 40,
+          "top": 0
+        },
+        "cutouts": [],
+        "modules": [
+          {
+            "id": "mod_c03_tall",
+            "code": "C-03-L",
+            "name": "吸尘器/拖把家政通顶柜",
+            "kind": "wardrobe_module",
+            "localPose": {
+              "dxMm": 0,
+              "dyMm": 305,
+              "dzMm": 0,
+              "localRotDeg": 0
+            },
+            "widthMm": 610,
+            "widthConstraint": {
+              "mode": "proportional",
+              "minMm": 450,
+              "maxMm": 800
+            },
+            "depthMm": 450,
+            "heightMm": 2365,
+            "carcass": {
+              "sideThickMm": 18,
+              "topBotThickMm": 18,
+              "backThickMm": 9,
+              "backRecessMm": 18,
+              "toeKickMm": 80,
+              "edgeBandingMm": 1.5,
+              "bodyMaterialId": "mat:cab_body_warm"
+            },
+            "front": {
+              "motion": "hinged_right",
+              "maxOpenAngleDeg": 105,
+              "openRatio": 0,
+              "materialId": "mat:cab_matte_white",
+              "handleStyle": "j_pull",
+              "handleProtrusionMm": 0,
+              "hingeSpec": {
+                "modelLabel": "110° 全盖阻尼铰链 (标准基准)",
+                "doorThickMm": 18,
+                "hingeCupOffsetMm": 22,
+                "innerPivotInsetMm": 4,
+                "innerDrawerClearanceMm": 28
+              }
+            },
+            "interior": {
+              "kind": "split",
+              "id": "c03_l_root",
+              "axis": "horizontal",
+              "children": [
+                {
+                  "id": "c03_l_long",
+                  "sizeMm": 1791,
+                  "locked": false,
+                  "minMm": 950,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "c03_l_lf_long",
+                    "role": "hanging_long",
+                    "label": "长衣/大衣通挂区",
+                    "components": [
+                      {
+                        "id": "c03_l_cmp_rod",
+                        "kind": "hanging_rod",
+                        "label": "加厚挂衣杆",
+                        "rodDropFromTopMm": 65,
+                        "materialId": "mat:metal_bronze"
+                      },
+                      {
+                        "id": "c03_l_cmp_sh",
+                        "kind": "shelf",
+                        "label": "底部鞋盒隔板",
+                        "shelfCount": 1,
+                        "adjustable": true
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "c03_l_top",
+                  "sizeMm": 440,
+                  "locked": false,
+                  "minMm": 300,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "c03_l_lf_top",
+                    "role": "luggage_bay",
+                    "label": "换季大件顶仓",
+                    "components": []
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "id": "mod_c03_robot_upper",
+            "code": "C-03-R",
+            "name": "扫地机/除湿机开放仓+上储物柜",
+            "kind": "overhead_module",
+            "localPose": {
+              "dxMm": 0,
+              "dyMm": -305,
+              "dzMm": 850,
+              "localRotDeg": 0
+            },
+            "widthMm": 610,
+            "widthConstraint": {
+              "mode": "remainder",
+              "minMm": 450,
+              "maxMm": 800
+            },
+            "depthMm": 450,
+            "heightMm": 1515,
+            "carcass": {
+              "sideThickMm": 18,
+              "topBotThickMm": 18,
+              "backThickMm": 9,
+              "backRecessMm": 18,
+              "toeKickMm": 0,
+              "edgeBandingMm": 1.5,
+              "bodyMaterialId": "mat:cab_body_warm"
+            },
+            "front": {
+              "motion": "hinged_left",
+              "maxOpenAngleDeg": 105,
+              "openRatio": 0,
+              "materialId": "mat:cab_matte_white",
+              "handleStyle": "j_pull",
+              "handleProtrusionMm": 0,
+              "hingeSpec": {
+                "modelLabel": "110° 全盖阻尼铰链 (标准基准)",
+                "doorThickMm": 18,
+                "hingeCupOffsetMm": 22,
+                "innerPivotInsetMm": 4,
+                "innerDrawerClearanceMm": 28
+              }
+            },
+            "interior": {
+              "kind": "leaf",
+              "id": "c03_r_lf_vitrine",
+              "role": "open_niche",
+              "label": "发光层板展示/书格区",
+              "components": [
+                {
+                  "id": "c03_r_sh",
+                  "kind": "shelf",
+                  "label": "展示层板×3",
+                  "shelfCount": 3,
+                  "adjustable": true,
+                  "materialId": "mat:wood_oak"
+                },
+                {
+                  "id": "c03_r_led",
+                  "kind": "led_strip",
+                  "label": "3000K层板暖光灯带",
+                  "ledKelvin": 3000,
+                  "materialId": "mat:led_3000k"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "removedCabinetIds": [],
+    "addedFurniture": {},
+    "modifiedFurniture": {},
+    "removedFurnitureIds": [],
+    "materialOverrides": {},
+    "definitionMaterials": {},
+    "customGroups": {}
+  },
+  "metadata": {
+    "changedEntityIds": [
+      "cabinet:C-03"
+    ],
+    "toolCallCount": 1,
+    "notes": [],
+    "validationSummary": {
+      "blockerCount": 1,
+      "warningCount": 13,
+      "hardGatePassed": false,
+      "readinessLevel": "GEOMETRY_VERIFIED"
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "schemaVersion": "a01.scheme.v1",
+  "schemeId": "blind_07_master_align_tuck",
+  "name": "BAP-07 主卧双床头柜对齐与工学椅入位",
+  "description": "Blind Agent Test BAP-07: 双床头柜对齐大床东背线 (0mm偏差)，F-10.chair 泊入 y=10360mm 释放床尾主通道，0 柜体几何编译",
+  "status": "candidate",
+  "createdAtUtc": "2026-11-27T05:55:32.631Z",
+  "updatedAtUtc": "2026-11-27T05:55:32.631Z",
+  "author": "ai",
+  "tags": [
+    "blind-test",
+    "bap-07",
+    "master-bedroom"
+  ],
+  "renovationState": "confirmed_open_balcony",
+  "baselineDigest": "5f70f22a0255c891",
+  "schemeDigest": "819494b7cc54f226",
+  "diff": {
+    "addedCabinets": {},
+    "modifiedCabinets": {},
+    "removedCabinetIds": [],
+    "addedFurniture": {},
+    "modifiedFurniture": {
+      "furniture:F-10.chair": {
+        "id": "furniture:F-10.chair",
+        "name": "主卧人体工学网布转椅",
+        "shortName": "主卧工学椅",
+        "roomId": "room:master_bedroom",
+        "category": "seating",
+        "mountType": "floor",
+        "glbSlug": "ergo_task_chair",
+        "pose": {
+          "xMm": 6600,
+          "yMm": 10360,
+          "zMm": 2,
+          "rotDeg": 270
+        },
+        "dims": {
+          "widthMm": 620,
+          "depthMm": 600,
+          "heightMm": 1180
+        },
+        "skirtingOffsetMm": 12,
+        "wallSnapEnabled": false,
+        "locked": false,
+        "visible": true,
+        "ergonomicNote": "扶手高 660mm <= 书桌底 718mm，可完全推入桌下释放床尾主通道。"
+      },
+      "furniture:F-11.nightstand_n": {
+        "id": "furniture:F-11.nightstand_n",
+        "name": "主卧北侧白蜡木圆角床头柜 + 台灯",
+        "shortName": "主卧北床头柜",
+        "roomId": "room:master_bedroom",
+        "category": "table",
+        "mountType": "floor",
+        "glbSlug": "master_f11_nightstand_n",
+        "pose": {
+          "xMm": 4790,
+          "yMm": 13330,
+          "zMm": 2,
+          "rotDeg": 270
+        },
+        "dims": {
+          "widthMm": 460,
+          "depthMm": 420,
+          "heightMm": 860
+        },
+        "skirtingOffsetMm": 12,
+        "wallSnapEnabled": true,
+        "locked": false,
+        "visible": true,
+        "ergonomicNote": "高 480mm 低于东墙床头开关插座 (z=620mm)，插拔完全无遮挡。"
+      },
+      "furniture:F-11.nightstand_s": {
+        "id": "furniture:F-11.nightstand_s",
+        "name": "主卧南侧白蜡木圆角床头柜 + 花器",
+        "shortName": "主卧南床头柜",
+        "roomId": "room:master_bedroom",
+        "category": "table",
+        "mountType": "floor",
+        "glbSlug": "master_f11_nightstand_s",
+        "pose": {
+          "xMm": 7160,
+          "yMm": 13330,
+          "zMm": 2,
+          "rotDeg": 270
+        },
+        "dims": {
+          "widthMm": 460,
+          "depthMm": 420,
+          "heightMm": 750
+        },
+        "skirtingOffsetMm": 12,
+        "wallSnapEnabled": true,
+        "locked": false,
+        "visible": true,
+        "ergonomicNote": "高 480mm 避让南侧床头插座，距飘窗墙垛留出窗帘垂落余量。"
+      }
+    },
+    "removedFurnitureIds": [],
+    "materialOverrides": {},
+    "definitionMaterials": {},
+    "customGroups": {}
+  },
+  "metadata": {
+    "changedEntityIds": [
+      "furniture:F-10.chair",
+      "furniture:F-11.nightstand_n",
+      "furniture:F-11.nightstand_s"
+    ],
+    "toolCallCount": 2,
+    "notes": [],
+    "validationSummary": {
+      "blockerCount": 1,
+      "warningCount": 13,
+      "hardGatePassed": false,
+      "readinessLevel": "GEOMETRY_VERIFIED"
+    }
+  }
+}

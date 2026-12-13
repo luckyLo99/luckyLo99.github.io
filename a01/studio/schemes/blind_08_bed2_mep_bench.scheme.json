@@ -1,0 +1,173 @@
+{
+  "schemaVersion": "a01.scheme.v1",
+  "schemeId": "blind_08_bed2_mep_bench",
+  "name": "BAP-08 次卧2床头插座退让与南墙独立收纳矮凳",
+  "description": "Blind Agent Test BAP-08 (PARTIAL-honest): F-13.bed dy=-55mm 至 y=8375mm 消除东墙插座遮挡；独立柜 BAP08-BED2-BENCH (760x320x440mm 移门层板) 置于南墙 (1520,6921)，视觉核验彻底避开 D_BED2 与 C-06 门扇（拒绝假 0-blocker 撞门位），诚实保留 1 项 RULE-A04 中点可达告警",
+  "status": "candidate",
+  "createdAtUtc": "2026-11-27T06:00:34.633Z",
+  "updatedAtUtc": "2026-11-27T06:00:34.633Z",
+  "author": "ai",
+  "tags": [
+    "blind-test",
+    "bap-08",
+    "bedroom2",
+    "visual-catch",
+    "partial-honest"
+  ],
+  "renovationState": "confirmed_open_balcony",
+  "baselineDigest": "5f70f22a0255c891",
+  "schemeDigest": "ca8c1ec239ea4d7e",
+  "diff": {
+    "addedCabinets": {
+      "cabinet:BAP08-BED2-BENCH": {
+        "id": "cabinet:BAP08-BED2-BENCH",
+        "legacyCode": "次卧2收纳凳",
+        "name": "次卧2低矮换衣收纳凳",
+        "roomId": "room:bedroom2",
+        "pose": {
+          "xMm": 1520,
+          "yMm": 6921,
+          "zMm": 0,
+          "rotDeg": 90
+        },
+        "widthAnchor": "center",
+        "depthAnchor": "back",
+        "totalWidthMm": 760,
+        "primaryDepthMm": 320,
+        "totalHeightMm": 440,
+        "fillersMm": {
+          "left": 0,
+          "right": 0,
+          "top": 0
+        },
+        "cutouts": [],
+        "modules": [
+          {
+            "id": "mod_bap08_bench",
+            "code": "BAP08-BENCH-M1",
+            "name": "低矮换衣收纳凳体",
+            "kind": "drawer_module",
+            "localPose": {
+              "dxMm": 0,
+              "dyMm": 0,
+              "dzMm": 0,
+              "localRotDeg": 0
+            },
+            "widthMm": 760,
+            "widthConstraint": {
+              "mode": "proportional",
+              "minMm": 300,
+              "maxMm": 1600
+            },
+            "depthMm": 320,
+            "heightMm": 440,
+            "carcass": {
+              "sideThickMm": 18,
+              "topBotThickMm": 18,
+              "backThickMm": 9,
+              "backRecessMm": 18,
+              "toeKickMm": 40,
+              "edgeBandingMm": 1.5,
+              "bodyMaterialId": "mat:cab_body_warm"
+            },
+            "front": {
+              "motion": "sliding",
+              "maxOpenAngleDeg": 105,
+              "openRatio": 0,
+              "materialId": "mat:cab_matte_white",
+              "glassFrame": false,
+              "handleStyle": "j_pull",
+              "handleProtrusionMm": 0,
+              "hingeSpec": {
+                "modelLabel": "110° 全盖阻尼铰链 (标准基准)",
+                "doorThickMm": 18,
+                "hingeCupOffsetMm": 22,
+                "innerPivotInsetMm": 4,
+                "innerDrawerClearanceMm": 28
+              }
+            },
+            "interior": {
+              "kind": "leaf",
+              "id": "lf_mod_bap08_bench",
+              "role": "shelf_stack",
+              "label": "活动层板叠衣区",
+              "components": [
+                {
+                  "id": "sh_lf_mod_bap08_bench",
+                  "kind": "shelf",
+                  "label": "活动层板×2",
+                  "shelfCount": 2,
+                  "adjustable": true
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "modifiedCabinets": {},
+    "removedCabinetIds": [],
+    "addedFurniture": {},
+    "modifiedFurniture": {
+      "furniture:F-13.bed": {
+        "id": "furniture:F-13.bed",
+        "name": "次卧2 1.5m 白蜡木高脚双人床",
+        "shortName": "次卧2 1.5m 床",
+        "roomId": "room:bedroom2",
+        "category": "bed",
+        "mountType": "floor",
+        "glbSlug": "bed2_f13_bed",
+        "pose": {
+          "xMm": 930,
+          "yMm": 8375,
+          "zMm": 2,
+          "rotDeg": 270
+        },
+        "dims": {
+          "widthMm": 1500,
+          "depthMm": 2020,
+          "heightMm": 1020
+        },
+        "skirtingOffsetMm": 12,
+        "wallSnapEnabled": true,
+        "locked": false,
+        "visible": true,
+        "ergonomicNote": "注意：床头东墙 [1290,9461] 五孔插座与 [1430,9461] 网口被床屏遮挡（间隙仅21mm<55mm），建议移位或改超薄弯头插！"
+      }
+    },
+    "removedFurnitureIds": [],
+    "materialOverrides": {
+      "cabinet:BAP08-BED2-BENCH": {
+        "materialMode": "shared_definition"
+      }
+    },
+    "definitionMaterials": {},
+    "customGroups": {
+      "group:room_bap08-bed2-bench": {
+        "id": "group:room_bap08-bed2-bench",
+        "name": "次卧2低矮换衣收纳凳",
+        "layerId": "L3_CUSTOM_CABINETRY",
+        "locked": false,
+        "userLocked": false,
+        "memberIds": [
+          "cabinet:BAP08-BED2-BENCH"
+        ],
+        "revision": 1
+      }
+    }
+  },
+  "metadata": {
+    "changedEntityIds": [
+      "cabinet:BAP08-BED2-BENCH",
+      "furniture:F-13.bed"
+    ],
+    "toolCallCount": 7,
+    "notes": [],
+    "validationSummary": {
+      "blockerCount": 2,
+      "warningCount": 11,
+      "hardGatePassed": false,
+      "readinessLevel": "GEOMETRY_VERIFIED"
+    }
+  }
+}

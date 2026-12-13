@@ -1,0 +1,205 @@
+{
+  "schemaVersion": "a01.scheme.v1",
+  "schemeId": "zc_08_balc_bench_lock",
+  "name": "ZCC-08 · 阳台东北段独立观景矮柜 + F-06 锁保护",
+  "description": "已确认拆门下通过 instantiateAsset(kind:cabinet) 在阳台新增 900×360×480mm 独立暖白矮柜，验证锁定 F-06 绝对不可越权修改",
+  "status": "candidate",
+  "createdAtUtc": "2026-11-26T15:37:52.520Z",
+  "updatedAtUtc": "2026-11-26T15:37:52.520Z",
+  "author": "ai",
+  "tags": [
+    "zcc",
+    "zc_08",
+    "instantiate_cabinet",
+    "lock_guard"
+  ],
+  "renovationState": "confirmed_open_balcony",
+  "baselineDigest": "5f70f22a0255c891",
+  "schemeDigest": "e55c69d23d20d202",
+  "diff": {
+    "addedCabinets": {
+      "cabinet:ZCC08-BALC-BENCH": {
+        "id": "cabinet:ZCC08-BALC-BENCH",
+        "legacyCode": "ZCC08-BENCH",
+        "name": "景观阳台东北段独立观景坐凳矮柜",
+        "roomId": "room:landscape_balcony",
+        "pose": {
+          "xMm": -1240,
+          "yMm": 4050,
+          "zMm": 0,
+          "rotDeg": 0
+        },
+        "widthAnchor": "center",
+        "depthAnchor": "back",
+        "totalWidthMm": 900,
+        "primaryDepthMm": 360,
+        "totalHeightMm": 480,
+        "fillersMm": {
+          "left": 0,
+          "right": 0,
+          "top": 0
+        },
+        "cutouts": [],
+        "modules": [
+          {
+            "id": "mod_zcc08_bench_l",
+            "code": "BENCH-L",
+            "name": "观景坐凳矮柜左段",
+            "kind": "wardrobe_module",
+            "localPose": {
+              "dxMm": 0,
+              "dyMm": 225,
+              "dzMm": 0,
+              "localRotDeg": 0
+            },
+            "widthMm": 450,
+            "widthConstraint": {
+              "mode": "proportional",
+              "minMm": 300,
+              "maxMm": 1600
+            },
+            "depthMm": 360,
+            "heightMm": 480,
+            "carcass": {
+              "sideThickMm": 18,
+              "topBotThickMm": 18,
+              "backThickMm": 9,
+              "backRecessMm": 18,
+              "toeKickMm": 60,
+              "edgeBandingMm": 1.5,
+              "bodyMaterialId": "mat:cab_body_warm"
+            },
+            "front": {
+              "motion": "sliding",
+              "maxOpenAngleDeg": 0,
+              "openRatio": 0,
+              "materialId": "mat:cab_matte_white",
+              "glassFrame": false,
+              "handleStyle": "j_pull",
+              "handleProtrusionMm": 0,
+              "hingeSpec": {
+                "modelLabel": "110° 全盖阻尼铰链 (标准基准)",
+                "doorThickMm": 18,
+                "hingeCupOffsetMm": 22,
+                "innerPivotInsetMm": 4,
+                "innerDrawerClearanceMm": 28
+              }
+            },
+            "interior": {
+              "kind": "leaf",
+              "id": "lf_mod_zcc08_bench_l",
+              "role": "shelf_stack",
+              "label": "活动层板收纳区",
+              "components": [
+                {
+                  "id": "cmp_mod_zcc08_bench_l_sh",
+                  "kind": "shelf",
+                  "label": "活动层板×1",
+                  "shelfCount": 1,
+                  "adjustable": true
+                }
+              ]
+            }
+          },
+          {
+            "id": "mod_zcc08_bench_r",
+            "code": "BENCH-R",
+            "name": "观景坐凳矮柜右段",
+            "kind": "wardrobe_module",
+            "localPose": {
+              "dxMm": 0,
+              "dyMm": -225,
+              "dzMm": 0,
+              "localRotDeg": 0
+            },
+            "widthMm": 450,
+            "widthConstraint": {
+              "mode": "proportional",
+              "minMm": 300,
+              "maxMm": 1600
+            },
+            "depthMm": 360,
+            "heightMm": 480,
+            "carcass": {
+              "sideThickMm": 18,
+              "topBotThickMm": 18,
+              "backThickMm": 9,
+              "backRecessMm": 18,
+              "toeKickMm": 60,
+              "edgeBandingMm": 1.5,
+              "bodyMaterialId": "mat:cab_body_warm"
+            },
+            "front": {
+              "motion": "sliding",
+              "maxOpenAngleDeg": 0,
+              "openRatio": 0,
+              "materialId": "mat:cab_matte_white",
+              "glassFrame": false,
+              "handleStyle": "j_pull",
+              "handleProtrusionMm": 0,
+              "hingeSpec": {
+                "modelLabel": "110° 全盖阻尼铰链 (标准基准)",
+                "doorThickMm": 18,
+                "hingeCupOffsetMm": 22,
+                "innerPivotInsetMm": 4,
+                "innerDrawerClearanceMm": 28
+              }
+            },
+            "interior": {
+              "kind": "leaf",
+              "id": "lf_mod_zcc08_bench_r",
+              "role": "shelf_stack",
+              "label": "活动层板收纳区",
+              "components": [
+                {
+                  "id": "cmp_mod_zcc08_bench_r_sh",
+                  "kind": "shelf",
+                  "label": "活动层板×1",
+                  "shelfCount": 1,
+                  "adjustable": true
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "modifiedCabinets": {},
+    "removedCabinetIds": [],
+    "addedFurniture": {},
+    "modifiedFurniture": {},
+    "removedFurnitureIds": [],
+    "materialOverrides": {
+      "cabinet:ZCC08-BALC-BENCH": {
+        "materialMode": "shared_definition"
+      }
+    },
+    "definitionMaterials": {},
+    "customGroups": {
+      "group:room_zcc08-balc-bench": {
+        "id": "group:room_zcc08-balc-bench",
+        "name": "景观阳台东北段独立观景坐凳矮柜",
+        "layerId": "L3_CUSTOM_CABINETRY",
+        "locked": false,
+        "userLocked": false,
+        "memberIds": [
+          "cabinet:ZCC08-BALC-BENCH"
+        ],
+        "revision": 1
+      }
+    }
+  },
+  "metadata": {
+    "changedEntityIds": [
+      "cabinet:ZCC08-BALC-BENCH"
+    ],
+    "toolCallCount": 0,
+    "notes": [],
+    "validationSummary": {
+      "blockerCount": 1,
+      "warningCount": 12,
+      "hardGatePassed": false,
+      "readinessLevel": "GEOMETRY_VERIFIED"
+    }
+  }
+}

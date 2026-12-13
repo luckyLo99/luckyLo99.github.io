@@ -1,0 +1,147 @@
+{
+  "schemaVersion": "a01.scheme.v1",
+  "schemeId": "zc_07_balcony_declutter",
+  "name": "ZCC-07 · 景观阳台留白减法与动线疏通",
+  "description": "隐藏 F-07.lamp/F-07.plant 保留可恢复元数据，将单椅与圆几向东南角收拢并拉开安全间距释放北窗观景与扫地机通道",
+  "status": "candidate",
+  "createdAtUtc": "2026-11-26T15:36:57.138Z",
+  "updatedAtUtc": "2026-11-26T15:36:57.138Z",
+  "author": "ai",
+  "tags": [
+    "zcc",
+    "zc_07",
+    "whitespace",
+    "balcony"
+  ],
+  "renovationState": "confirmed_open_balcony",
+  "baselineDigest": "5f70f22a0255c891",
+  "schemeDigest": "82b5731af883c789",
+  "diff": {
+    "addedCabinets": {},
+    "modifiedCabinets": {},
+    "removedCabinetIds": [],
+    "addedFurniture": {},
+    "modifiedFurniture": {
+      "furniture:F-07.chair": {
+        "id": "furniture:F-07.chair",
+        "name": "景观阳台藤编白蜡木阅读椅",
+        "shortName": "藤编阅读椅",
+        "roomId": "room:landscape_balcony",
+        "category": "seating",
+        "mountType": "floor",
+        "glbSlug": "balc_f07_chair",
+        "pose": {
+          "xMm": -620,
+          "yMm": 4920,
+          "zMm": 2,
+          "rotDeg": 55
+        },
+        "dims": {
+          "widthMm": 620,
+          "depthMm": 620,
+          "heightMm": 745
+        },
+        "skirtingOffsetMm": 12,
+        "wallSnapEnabled": false,
+        "locked": false,
+        "visible": true,
+        "ergonomicNote": "北向采光休闲品茗角，背靠栏杆安全净距充足。"
+      },
+      "furniture:F-07.lamp": {
+        "id": "furniture:F-07.lamp",
+        "name": "全光谱护眼落地阅读灯",
+        "shortName": "落地阅读灯",
+        "roomId": "room:landscape_balcony",
+        "category": "lighting",
+        "mountType": "floor",
+        "glbSlug": "balc_f07_lamp",
+        "pose": {
+          "xMm": -1210,
+          "yMm": 6100,
+          "zMm": 2,
+          "rotDeg": 0
+        },
+        "dims": {
+          "widthMm": 290,
+          "depthMm": 290,
+          "heightMm": 1575
+        },
+        "skirtingOffsetMm": 12,
+        "wallSnapEnabled": false,
+        "locked": false,
+        "visible": false,
+        "ergonomicNote": "独立底座直径 230mm，不与绿植干涉。"
+      },
+      "furniture:F-07.plant": {
+        "id": "furniture:F-07.plant",
+        "name": "景观阳台散尾葵盆栽",
+        "shortName": "阳台绿植",
+        "roomId": "room:landscape_balcony",
+        "category": "decor",
+        "mountType": "floor",
+        "glbSlug": "plant_tall_palm",
+        "pose": {
+          "xMm": -520,
+          "yMm": 6220,
+          "zMm": 2,
+          "rotDeg": 45
+        },
+        "dims": {
+          "widthMm": 460,
+          "depthMm": 460,
+          "heightMm": 1400
+        },
+        "skirtingOffsetMm": 12,
+        "wallSnapEnabled": false,
+        "locked": false,
+        "visible": false,
+        "ergonomicNote": "已避让落地灯与茶几，独立成景。"
+      },
+      "furniture:F-07.table": {
+        "id": "furniture:F-07.table",
+        "name": "景观阳台 Ø500 实木小圆茶几 + 功夫茶具",
+        "shortName": "阳台小茶几",
+        "roomId": "room:landscape_balcony",
+        "category": "table",
+        "mountType": "floor",
+        "glbSlug": "balc_f07_table",
+        "pose": {
+          "xMm": -620,
+          "yMm": 5800,
+          "zMm": 2,
+          "rotDeg": 0
+        },
+        "dims": {
+          "widthMm": 500,
+          "depthMm": 500,
+          "heightMm": 588
+        },
+        "skirtingOffsetMm": 12,
+        "wallSnapEnabled": false,
+        "locked": false,
+        "visible": true,
+        "ergonomicNote": "圆润无棱角，适配阳台阅读与手冲茶场景。"
+      }
+    },
+    "removedFurnitureIds": [],
+    "materialOverrides": {},
+    "definitionMaterials": {},
+    "customGroups": {}
+  },
+  "metadata": {
+    "changedEntityIds": [
+      "furniture:F-07.chair",
+      "furniture:F-07.lamp",
+      "furniture:F-07.plant",
+      "furniture:F-07.table"
+    ],
+    "toolCallCount": 0,
+    "notes": [],
+    "validationSummary": {
+      "blockerCount": 1,
+      "warningCount": 12,
+      "hardGatePassed": false,
+      "readinessLevel": "GEOMETRY_VERIFIED"
+    }
+  }
+}

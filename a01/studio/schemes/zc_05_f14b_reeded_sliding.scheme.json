@@ -1,0 +1,236 @@
+{
+  "schemaVersion": "a01.scheme.v1",
+  "schemeId": "zc_05_f14b_reeded_sliding",
+  "name": "ZCC-05 · F-14B mod_f14b_1 极窄框长虹玻璃推拉门升级",
+  "description": "将书房 F-14B 左侧备品柜升级为带铝框长虹玻璃推拉门，与右侧视觉统一且免占过道，触发真实构造级重建",
+  "status": "candidate",
+  "createdAtUtc": "2026-11-26T15:36:27.902Z",
+  "updatedAtUtc": "2026-11-26T15:36:27.902Z",
+  "author": "ai",
+  "tags": [
+    "zcc",
+    "zc_05",
+    "structural_material",
+    "sliding_door",
+    "f14b"
+  ],
+  "renovationState": "confirmed_open_balcony",
+  "baselineDigest": "5f70f22a0255c891",
+  "schemeDigest": "2a15af0df090c0bc",
+  "diff": {
+    "addedCabinets": {},
+    "modifiedCabinets": {
+      "cabinet:F-14B": {
+        "id": "cabinet:F-14B",
+        "legacyCode": "F-14B",
+        "name": "书房东墙长虹玻璃衣书柜",
+        "roomId": "room:study",
+        "pose": {
+          "xMm": 2830,
+          "yMm": 11285,
+          "zMm": 0,
+          "rotDeg": 180
+        },
+        "widthAnchor": "left",
+        "depthAnchor": "back",
+        "totalWidthMm": 941,
+        "primaryDepthMm": 490,
+        "totalHeightMm": 2366,
+        "fillersMm": {
+          "left": 36,
+          "right": 0,
+          "top": 0
+        },
+        "cutouts": [],
+        "modules": [
+          {
+            "id": "mod_f14b_1",
+            "code": "F-14B-M1",
+            "name": "客卧备品挂衣柜",
+            "kind": "wardrobe_module",
+            "localPose": {
+              "dxMm": 0,
+              "dyMm": 244.5,
+              "dzMm": 0,
+              "localRotDeg": 0
+            },
+            "widthMm": 452,
+            "widthConstraint": {
+              "mode": "proportional",
+              "minMm": 340,
+              "maxMm": 600
+            },
+            "depthMm": 490,
+            "heightMm": 2366,
+            "carcass": {
+              "sideThickMm": 18,
+              "topBotThickMm": 18,
+              "backThickMm": 9,
+              "backRecessMm": 18,
+              "toeKickMm": 80,
+              "edgeBandingMm": 1.5,
+              "bodyMaterialId": "mat:cab_body_warm"
+            },
+            "front": {
+              "motion": "sliding",
+              "maxOpenAngleDeg": 0,
+              "openRatio": 0,
+              "materialId": "mat:glass_reeded",
+              "handleStyle": "j_pull",
+              "handleProtrusionMm": 0,
+              "hingeSpec": {
+                "modelLabel": "110° 全盖阻尼铰链 (标准基准)",
+                "doorThickMm": 18,
+                "hingeCupOffsetMm": 22,
+                "innerPivotInsetMm": 4,
+                "innerDrawerClearanceMm": 28
+              },
+              "glassFrame": true
+            },
+            "interior": {
+              "kind": "split",
+              "id": "f14b_m1_root",
+              "axis": "horizontal",
+              "children": [
+                {
+                  "id": "f14b_m1_long",
+                  "sizeMm": 1792,
+                  "locked": false,
+                  "minMm": 950,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "f14b_m1_lf_long",
+                    "role": "hanging_long",
+                    "label": "长衣/大衣通挂区",
+                    "components": [
+                      {
+                        "id": "f14b_m1_cmp_rod",
+                        "kind": "hanging_rod",
+                        "label": "加厚挂衣杆",
+                        "rodDropFromTopMm": 65,
+                        "materialId": "mat:metal_bronze"
+                      },
+                      {
+                        "id": "f14b_m1_cmp_sh",
+                        "kind": "shelf",
+                        "label": "底部鞋盒隔板",
+                        "shelfCount": 1,
+                        "adjustable": true
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "f14b_m1_top",
+                  "sizeMm": 440,
+                  "locked": false,
+                  "minMm": 300,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "f14b_m1_lf_top",
+                    "role": "luggage_bay",
+                    "label": "换季大件顶仓",
+                    "components": []
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "id": "mod_f14b_2",
+            "code": "F-14B-M2",
+            "name": "长虹玻璃发光藏书柜",
+            "kind": "wardrobe_module",
+            "localPose": {
+              "dxMm": 0,
+              "dyMm": -208,
+              "dzMm": 0,
+              "localRotDeg": 0
+            },
+            "widthMm": 453,
+            "widthConstraint": {
+              "mode": "remainder",
+              "minMm": 340,
+              "maxMm": 600
+            },
+            "depthMm": 490,
+            "heightMm": 2366,
+            "carcass": {
+              "sideThickMm": 18,
+              "topBotThickMm": 18,
+              "backThickMm": 9,
+              "backRecessMm": 18,
+              "toeKickMm": 80,
+              "edgeBandingMm": 1.5,
+              "bodyMaterialId": "mat:wood_oak"
+            },
+            "front": {
+              "motion": "hinged_right",
+              "maxOpenAngleDeg": 105,
+              "openRatio": 0,
+              "materialId": "mat:glass_reeded",
+              "glassFrame": true,
+              "handleStyle": "matte_black",
+              "handleProtrusionMm": 14,
+              "hingeSpec": {
+                "modelLabel": "110° 全盖阻尼铰链 (标准基准)",
+                "doorThickMm": 18,
+                "hingeCupOffsetMm": 22,
+                "innerPivotInsetMm": 4,
+                "innerDrawerClearanceMm": 28
+              }
+            },
+            "interior": {
+              "kind": "leaf",
+              "id": "f14b_m2_lf_vitrine",
+              "role": "open_niche",
+              "label": "发光层板展示/书格区",
+              "components": [
+                {
+                  "id": "f14b_m2_sh",
+                  "kind": "shelf",
+                  "label": "展示层板×4",
+                  "shelfCount": 4,
+                  "adjustable": true,
+                  "materialId": "mat:wood_oak"
+                },
+                {
+                  "id": "f14b_m2_led",
+                  "kind": "led_strip",
+                  "label": "3000K层板暖光灯带",
+                  "ledKelvin": 3000,
+                  "materialId": "mat:led_3000k"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "removedCabinetIds": [],
+    "addedFurniture": {},
+    "modifiedFurniture": {},
+    "removedFurnitureIds": [],
+    "materialOverrides": {
+      "cabinet:F-14B": {
+        "materialMode": "single_instance_override",
+        "materialOverrideId": "mat:glass_reeded"
+      }
+    },
+    "definitionMaterials": {},
+    "customGroups": {}
+  },
+  "metadata": {
+    "changedEntityIds": [
+      "cabinet:F-14B"
+    ],
+    "toolCallCount": 0,
+    "notes": [],
+    "validationSummary": {
+      "blockerCount": 1,
+      "warningCount": 12,
+      "hardGatePassed": false,
+      "readinessLevel": "GEOMETRY_VERIFIED"
+    }
+  }
+}

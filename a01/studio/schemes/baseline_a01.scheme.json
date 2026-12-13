@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "a01.scheme.v1",
+  "schemeId": "baseline_a01",
+  "name": "A01 Baseline Reference (Zero Diff)",
+  "description": "Empty diff baseline representing the canonical A01 apartment snapshot before candidate edits.",
+  "status": "baseline",
+  "createdAtUtc": "2026-11-26T00:00:00.000Z",
+  "updatedAtUtc": "2026-11-26T00:00:00.000Z",
+  "author": "system",
+  "tags": ["baseline", "a01"],
+  "renovationState": "confirmed_open_balcony",
+  "baselineDigest": "canonical_baseline",
+  "schemeDigest": "canonical_baseline",
+  "diff": {
+    "addedCabinets": {},
+    "modifiedCabinets": {},
+    "removedCabinetIds": [],
+    "addedFurniture": {},
+    "modifiedFurniture": {},
+    "removedFurnitureIds": [],
+    "materialOverrides": {},
+    "definitionMaterials": {},
+    "customGroups": {}
+  },
+  "metadata": {
+    "changedEntityIds": [],
+    "notes": ["Design schemes live as diff-vs-baseline JSON data in studio_app/public/schemes/."]
+  }
+}

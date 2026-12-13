@@ -1,0 +1,1248 @@
+{
+  "schemaVersion": "a01.product_selections.v1",
+  "schemeId": "a01_final_chengdu_homelife",
+  "schemeDigest": "e00ec4644b38b87a",
+  "updatedAtUtc": "2026-11-27T10:29:28.992Z",
+  "notes": "Single source of truth synchronized from a01_final_chengdu_homelife.scheme.json (A01 FINAL.4). F-08 dimensionsVerified=false until on-site unboxing; C-02 uses double-track sliding hardware (0 hinges/0 push-latches); C-03 uses 18mm floor supports (574/614mm).",
+  "productSelections": {
+    "cabinet:C-02": {
+      "componentId": "cabinet:C-02",
+      "selectionStatus": "CUSTOM_CABINET_SPEC",
+      "manufacturer": "定制加工厂 (待招标确认)",
+      "modelNumber": "C-02 S2.1 餐厅满墙水吧餐边柜 (3138×418×2350mm)",
+      "productUrl": null,
+      "sourceNote": "S2.1 静默暖白双轨移门(零前摆 · 单扇净开 420/520mm 满足 Ø360mm 火锅大锅直取) + 850..1400mm 浅木水吧开放龛",
+      "verifiedDate": "2026-11-26",
+      "dimensionsVerified": false,
+      "actualDimensionsMm": null,
+      "designEnvelopeMm": {
+        "widthMm": 3138,
+        "depthMm": 418,
+        "heightMm": 2350
+      },
+      "clearanceRequirementsMm": {
+        "frontMm": 800,
+        "note": "背靠外墙退让18mm防潮背板; 门洞拆门边18mm可调收口条"
+      },
+      "powerWatts": 3500,
+      "weightKg": 195,
+      "transportDoorMinMm": 750,
+      "antiTipRequired": true,
+      "installationVerified": false,
+      "budgetCny": [
+        9500,
+        15000
+      ],
+      "priceSource": "按展开面积+石英石水吧台面+防潮背板+电力轨道+铝合金双轨移门五金测算"
+    },
+    "cabinet:C-02-BRIDGE": {
+      "componentId": "cabinet:C-02-BRIDGE",
+      "selectionStatus": "CUSTOM_CABINET_SPEC",
+      "manufacturer": "定制加工厂 (待招标确认)",
+      "modelNumber": "C-02-BR 拆门位850mm矮台衔接柜 (424×418×850mm)",
+      "productUrl": null,
+      "sourceNote": "位于客厅阳台门拆门梁下；严守850mm矮柜高度避让上方未复尺门洞梁与左侧开关",
+      "verifiedDate": "2026-11-26",
+      "dimensionsVerified": false,
+      "actualDimensionsMm": null,
+      "designEnvelopeMm": {
+        "widthMm": 424,
+        "depthMm": 418,
+        "heightMm": 850
+      },
+      "clearanceRequirementsMm": {
+        "frontMm": 800,
+        "note": "两侧各留18mm现场裁切收口对缝"
+      },
+      "powerWatts": null,
+      "weightKg": 26,
+      "transportDoorMinMm": 650,
+      "antiTipRequired": false,
+      "installationVerified": false,
+      "budgetCny": [
+        1400,
+        2400
+      ],
+      "priceSource": "与 C-02/C-03 同批定制配套"
+    },
+    "cabinet:C-03": {
+      "componentId": "cabinet:C-03",
+      "selectionStatus": "CUSTOM_CABINET_SPEC",
+      "manufacturer": "定制加工厂 (待招标确认)",
+      "modelNumber": "C-03 景观阳台双工位分仓家政柜 (1300×500×2350mm)",
+      "productUrl": null,
+      "sourceNote": "C-03-L(净宽574×深500)放除湿机/上吸尘器; C-03-R(净宽614×深500)放扫拖基站/上备品; 左右中三片18mm落地防潮立板",
+      "verifiedDate": "2026-11-26",
+      "dimensionsVerified": false,
+      "actualDimensionsMm": null,
+      "designEnvelopeMm": {
+        "widthMm": 1300,
+        "depthMm": 500,
+        "heightMm": 2350
+      },
+      "clearanceRequirementsMm": {
+        "frontMm": 850,
+        "note": "下850mm无底板零高差; 除湿机后留180~215mm回风间隙"
+      },
+      "powerWatts": 1900,
+      "weightKg": 115,
+      "transportDoorMinMm": 750,
+      "antiTipRequired": true,
+      "installationVerified": false,
+      "budgetCny": [
+        5200,
+        8200
+      ],
+      "priceSource": "防潮海洋板/多层实木+铝百叶+可拆磁吸检修背板定制测算"
+    },
+    "cabinet:C-04A": {
+      "componentId": "cabinet:C-04A",
+      "selectionStatus": "CUSTOM_CABINET_SPEC",
+      "manufacturer": "定制加工厂 (待招标确认)",
+      "modelNumber": "C-04A 主卧通顶衣柜+退飘窗320mm轻薄书桌 (2780×600×2620mm含64mm顶封)",
+      "productUrl": null,
+      "sourceNote": "箱体2620mm+64mm顶封条适配2684mm最不利净高; 书桌1360×600mm+260mm薄吊柜让出320mm窗帘与采光缝",
+      "verifiedDate": "2026-11-26",
+      "dimensionsVerified": false,
+      "actualDimensionsMm": null,
+      "designEnvelopeMm": {
+        "widthMm": 2780,
+        "depthMm": 600,
+        "heightMm": 2620
+      },
+      "clearanceRequirementsMm": {
+        "frontMm": 740,
+        "rightMm": 320,
+        "note": "严禁超过2669mm净箱体; 门扇>=2600mm须内埋拉直器"
+      },
+      "powerWatts": 120,
+      "weightKg": 240,
+      "transportDoorMinMm": 750,
+      "antiTipRequired": true,
+      "installationVerified": false,
+      "budgetCny": [
+        11000,
+        17500
+      ],
+      "priceSource": "按通顶衣柜+悬空吊柜+拉直器+Blum五金测算"
+    },
+    "cabinet:C-04B": {
+      "componentId": "cabinet:C-04B",
+      "selectionStatus": "CUSTOM_CABINET_SPEC",
+      "manufacturer": "定制加工厂 (待招标确认)",
+      "modelNumber": "C-04B 衣帽间北排通顶柜 (1100×520×2290mm)",
+      "productUrl": null,
+      "sourceNote": "降高2290mm避让2313mm吊顶实测高; 减深520mm换取双排790mm舒适转身走道",
+      "verifiedDate": "2026-11-26",
+      "dimensionsVerified": false,
+      "actualDimensionsMm": null,
+      "designEnvelopeMm": {
+        "widthMm": 1100,
+        "depthMm": 520,
+        "heightMm": 2290
+      },
+      "clearanceRequirementsMm": {
+        "frontMm": 790,
+        "note": "C-04B浅柜与C-04C深柜间保证>=750mm穿衣转身通道"
+      },
+      "powerWatts": null,
+      "weightKg": 92,
+      "transportDoorMinMm": 700,
+      "antiTipRequired": true,
+      "installationVerified": false,
+      "budgetCny": [
+        4200,
+        6800
+      ],
+      "priceSource": "衣帽间定制测算"
+    },
+    "cabinet:C-04C": {
+      "componentId": "cabinet:C-04C",
+      "selectionStatus": "CUSTOM_CABINET_SPEC",
+      "manufacturer": "定制加工厂 (待招标确认)",
+      "modelNumber": "C-04C 衣帽间南排深衣柜 (1100×550×2290mm)",
+      "productUrl": null,
+      "sourceNote": "550mm深专攻大衣/羽绒长衣挂放",
+      "verifiedDate": "2026-11-26",
+      "dimensionsVerified": false,
+      "actualDimensionsMm": null,
+      "designEnvelopeMm": {
+        "widthMm": 1100,
+        "depthMm": 550,
+        "heightMm": 2290
+      },
+      "clearanceRequirementsMm": {
+        "frontMm": 790
+      },
+      "powerWatts": null,
+      "weightKg": 96,
+      "transportDoorMinMm": 700,
+      "antiTipRequired": true,
+      "installationVerified": false,
+      "budgetCny": [
+        4200,
+        6800
+      ],
+      "priceSource": "衣帽间定制测算"
+    },
+    "cabinet:C-05": {
+      "componentId": "cabinet:C-05",
+      "selectionStatus": "CUSTOM_CABINET_SPEC",
+      "manufacturer": "定制加工厂 (待招标确认)",
+      "modelNumber": "C-05 父母房适老黄金拿取衣柜 (1405×600×2350mm)",
+      "productUrl": null,
+      "sourceNote": "650~1550mm黄金伸手拿取区>=55%; 门底596mm避让床头柜+2700K柔光起夜灯带",
+      "verifiedDate": "2026-11-26",
+      "dimensionsVerified": false,
+      "actualDimensionsMm": null,
+      "designEnvelopeMm": {
+        "widthMm": 1405,
+        "depthMm": 600,
+        "heightMm": 2350
+      },
+      "clearanceRequirementsMm": {
+        "frontMm": 650,
+        "note": "严控2350mm避空调风口下沿; 门前留出畅通夜行路"
+      },
+      "powerWatts": 12,
+      "weightKg": 128,
+      "transportDoorMinMm": 750,
+      "antiTipRequired": true,
+      "installationVerified": false,
+      "budgetCny": [
+        5400,
+        8400
+      ],
+      "priceSource": "适老衣柜+内抽+人体感应夜灯测算"
+    },
+    "cabinet:C-06": {
+      "componentId": "cabinet:C-06",
+      "selectionStatus": "CUSTOM_CABINET_SPEC",
+      "manufacturer": "定制加工厂 (待招标确认)",
+      "modelNumber": "C-06 次卧2 通顶三门衣柜 (1459×600×2350mm)",
+      "productUrl": null,
+      "sourceNote": "平开避开次卧2门扇弧线; 两侧20/40mm现场收口",
+      "verifiedDate": "2026-11-26",
+      "dimensionsVerified": false,
+      "actualDimensionsMm": null,
+      "designEnvelopeMm": {
+        "widthMm": 1459,
+        "depthMm": 600,
+        "heightMm": 2350
+      },
+      "clearanceRequirementsMm": {
+        "frontMm": 650
+      },
+      "powerWatts": null,
+      "weightKg": 130,
+      "transportDoorMinMm": 750,
+      "antiTipRequired": true,
+      "installationVerified": false,
+      "budgetCny": [
+        5000,
+        7800
+      ],
+      "priceSource": "标准定制衣柜+Blum五金测算"
+    },
+    "cabinet:F-06": {
+      "componentId": "cabinet:F-06",
+      "selectionStatus": "CUSTOM_CABINET_SPEC",
+      "manufacturer": "定制加工厂 (待招标确认)",
+      "modelNumber": "F-06 B3.1 悬浮电视柜 (570+570+840+840+420=3240mm)",
+      "productUrl": null,
+      "sourceNote": "3240×360×360mm 离地180mm悬浮安装; 840mm AV舱改双开百叶门彻底消除超宽上翻门风险",
+      "verifiedDate": "2026-11-26",
+      "dimensionsVerified": false,
+      "actualDimensionsMm": null,
+      "designEnvelopeMm": {
+        "widthMm": 3240,
+        "depthMm": 360,
+        "heightMm": 360
+      },
+      "clearanceRequirementsMm": {
+        "topMm": 200,
+        "frontMm": 550,
+        "note": "须现场微钻核实W_SPINE墙材(实心砖/混凝土 vs 加气块); 若空心墙必须加隐形钢腿"
+      },
+      "powerWatts": 15,
+      "weightKg": 98,
+      "transportDoorMinMm": 750,
+      "antiTipRequired": true,
+      "installationVerified": false,
+      "budgetCny": [
+        5800,
+        9200
+      ],
+      "priceSource": "按投影/展开面积+隐藏钢结构托架+Blum五金测算"
+    },
+    "cabinet:F-14": {
+      "componentId": "cabinet:F-14",
+      "selectionStatus": "CUSTOM_CABINET_SPEC",
+      "manufacturer": "定制加工厂 (待招标确认)",
+      "modelNumber": "F-14 书房北墙 1.56m 双屏大书桌+260mm薄吊柜",
+      "productUrl": null,
+      "sourceNote": "WFH方案B官方选型: 组合总宽1560×650mm(净台面1524×650mm+左右各18mm收口) + 260mm薄悬空书柜(底高1480mm); 桌下直达mep:panel_60插座",
+      "verifiedDate": "2026-11-26",
+      "dimensionsVerified": false,
+      "actualDimensionsMm": null,
+      "designEnvelopeMm": {
+        "widthMm": 1560,
+        "depthMm": 650,
+        "heightMm": 2366
+      },
+      "clearanceRequirementsMm": {
+        "frontMm": 950,
+        "note": "北向漫射光不反光; 须用膨胀锚栓锁紧北承重墙"
+      },
+      "powerWatts": 15,
+      "weightKg": 78,
+      "transportDoorMinMm": 750,
+      "antiTipRequired": true,
+      "installationVerified": false,
+      "budgetCny": [
+        4200,
+        6800
+      ],
+      "priceSource": "书桌+轻薄悬空书柜+隐形钢托架测算"
+    },
+    "cabinet:F-14B": {
+      "componentId": "cabinet:F-14B",
+      "selectionStatus": "CUSTOM_CABINET_SPEC",
+      "manufacturer": "定制加工厂 (待招标确认)",
+      "modelNumber": "F-14B 书房南墙移门书衣两用柜 (760×450×2366mm)",
+      "productUrl": null,
+      "sourceNote": "移门零扫掠占用; 让出D_STUDY开门扇与办公椅全退路径",
+      "verifiedDate": "2026-11-26",
+      "dimensionsVerified": false,
+      "actualDimensionsMm": null,
+      "designEnvelopeMm": {
+        "widthMm": 760,
+        "depthMm": 450,
+        "heightMm": 2366
+      },
+      "clearanceRequirementsMm": {
+        "frontMm": 650
+      },
+      "powerWatts": null,
+      "weightKg": 62,
+      "transportDoorMinMm": 750,
+      "antiTipRequired": true,
+      "installationVerified": false,
+      "budgetCny": [
+        2800,
+        4400
+      ],
+      "priceSource": "书房移门薄柜+阻尼滑轮测算"
+    },
+    "furniture:C-03.dehumidifier": {
+      "componentId": "furniture:C-03.dehumidifier",
+      "selectionStatus": "CANDIDATE_PRODUCT",
+      "manufacturer": "Deye 德业",
+      "modelNumber": "DYD-W20A3 (20L/日 · 6.5L水箱 · 成都梅雨季专仓)",
+      "productUrl": null,
+      "sourceNote": "专享 C-03-L 西侧独立通风仓 (净宽594×深500×高850mm); 注部分渠道标注机身 360×285×564mm、另部分批次标 410×316×632mm, 下单前按实物标签复核",
+      "verifiedDate": "2026-11-26",
+      "dimensionsVerified": true,
+      "actualDimensionsMm": {
+        "widthMm": 360,
+        "depthMm": 285,
+        "heightMm": 564
+      },
+      "designEnvelopeMm": {
+        "widthMm": 420,
+        "depthMm": 340,
+        "heightMm": 650
+      },
+      "clearanceRequirementsMm": {
+        "note": "后进风+顶出风; 梅雨季连续运行建议拉出柜外开机或加底部导流百叶防湿热回流",
+        "leftMm": 80,
+        "rightMm": 80,
+        "backMm": 200,
+        "topMm": 200,
+        "frontMm": 450
+      },
+      "powerWatts": 280,
+      "weightKg": 14,
+      "transportDoorMinMm": 450,
+      "antiTipRequired": false,
+      "installationVerified": false,
+      "budgetCny": [
+        950,
+        1280
+      ],
+      "priceSource": "京东/官方渠道 DYD-W20A3 公开价 (2026-11-26检索)"
+    },
+    "furniture:C-03.robot_vac": {
+      "componentId": "furniture:C-03.robot_vac",
+      "selectionStatus": "CANDIDATE_PRODUCT",
+      "manufacturer": "Roborock 石头 / Dreame 追觅",
+      "modelNumber": "P20 Pro 智能上下水版 (450×450×450) / 备选 S30 Pro Ultra 上下水版 (340×456×595)",
+      "productUrl": null,
+      "sourceNote": "专享 C-03-R 东侧独立基站仓 (净宽594×深500×高850mm), 零高差进出且顶部留足255~400mm换尘袋净空",
+      "verifiedDate": "2026-11-26",
+      "dimensionsVerified": true,
+      "actualDimensionsMm": {
+        "widthMm": 450,
+        "depthMm": 450,
+        "heightMm": 450
+      },
+      "designEnvelopeMm": {
+        "widthMm": 460,
+        "depthMm": 480,
+        "heightMm": 600
+      },
+      "clearanceRequirementsMm": {
+        "note": "进水/排水/电源须现场核阳台地漏坡度与供水改造条件",
+        "leftMm": 60,
+        "rightMm": 60,
+        "backMm": 40,
+        "topMm": 250,
+        "frontMm": 500
+      },
+      "powerWatts": 1600,
+      "weightKg": 12,
+      "transportDoorMinMm": 500,
+      "antiTipRequired": false,
+      "installationVerified": false,
+      "budgetCny": [
+        3100,
+        4599
+      ],
+      "priceSource": "京东/品牌自营上下水版公开价 (2026-11-26检索)"
+    },
+    "furniture:F-01": {
+      "componentId": "furniture:F-01",
+      "selectionStatus": "CANDIDATE_PRODUCT",
+      "manufacturer": "Yeswood 源氏木语",
+      "modelNumber": "FAS白蜡木 R角餐桌系列 (日常1600×800 / 可选伸缩1600→2000款如Y154R05)",
+      "productUrl": null,
+      "sourceNote": "日常按1600×800×750mm(R60圆角)联合调优放样，释放+50mm纵向通道；业主须先现场实地放样1600×800+实椅再决定是否改购2000mm伸缩款",
+      "verifiedDate": "2026-11-26",
+      "dimensionsVerified": true,
+      "actualDimensionsMm": {
+        "widthMm": 1600,
+        "depthMm": 800,
+        "heightMm": 750
+      },
+      "designEnvelopeMm": {
+        "widthMm": 1600,
+        "depthMm": 800,
+        "heightMm": 760
+      },
+      "clearanceRequirementsMm": {
+        "note": "桌边至C-02移门净距999mm；四椅同时落座退椅>=600mm，同步开C-02重叠0.0mm",
+        "frontMm": 999,
+        "backMm": 800
+      },
+      "powerWatts": null,
+      "weightKg": 48,
+      "transportDoorMinMm": 800,
+      "antiTipRequired": false,
+      "installationVerified": false,
+      "budgetCny": [
+        3500,
+        7000
+      ],
+      "priceSource": "源氏木语天猫/京东同尺寸白蜡木实木餐桌区间 (2026-11-26检索)"
+    },
+    "furniture:F-03": {
+      "componentId": "furniture:F-03",
+      "selectionStatus": "PENDING_PRODUCT_SELECTION",
+      "manufacturer": null,
+      "modelNumber": null,
+      "productUrl": null,
+      "sourceNote": "设计包络锁定 2300×950×820mm; 须线下试坐选定座高430~450mm偏硬支撑、可拆洗防污猫抓布/亚麻面料",
+      "verifiedDate": null,
+      "dimensionsVerified": false,
+      "actualDimensionsMm": null,
+      "designEnvelopeMm": {
+        "widthMm": 2300,
+        "depthMm": 950,
+        "heightMm": 820
+      },
+      "clearanceRequirementsMm": {
+        "note": "与F-04茶几净距>=450mm; 座深520~560mm兼顾父母起身方便",
+        "frontMm": 450
+      },
+      "powerWatts": null,
+      "weightKg": 68,
+      "transportDoorMinMm": 800,
+      "antiTipRequired": false,
+      "installationVerified": false,
+      "budgetCny": [
+        5500,
+        12000
+      ],
+      "priceSource": "成都实体家居/一线线上三人直排布艺沙发估价区间"
+    },
+    "furniture:F-08": {
+      "componentId": "furniture:F-08",
+      "selectionStatus": "CANDIDATE_PRODUCT",
+      "manufacturer": "Midea 美的",
+      "modelNumber": "BCD-527WUSGPZMA (待现场开箱核验纸箱型号及实机深; 备选 BCD-526WUFGPZMA)",
+      "productUrl": null,
+      "sourceNote": "现场已见未拆箱实物; 5维度口径: 机身833×600×1910 / 含散热安装净位853×620×1930 / 工作开门>=1200 / 维修断电侧引弯头 / 运输拆箱过SD_KITCHEN 712mm",
+      "verifiedDate": "2026-11-26",
+      "dimensionsVerified": false,
+      "actualDimensionsMm": {
+        "widthMm": 833,
+        "depthMm": 600,
+        "heightMm": 1910
+      },
+      "designEnvelopeMm": {
+        "widthMm": 850,
+        "depthMm": 620,
+        "heightMm": 1920
+      },
+      "clearanceRequirementsMm": {
+        "note": "含散热安装净位 853×620×1930mm (左右各10mm/顶20mm/背10mm); 712mm厨房移门须拆箱抬入; 退台面68mm须核90°铰链",
+        "leftMm": 10,
+        "rightMm": 10,
+        "topMm": 20,
+        "backMm": 10,
+        "frontMm": 600,
+        "doorOpenAngleDeg": 90
+      },
+      "powerWatts": 120,
+      "weightKg": 96,
+      "transportDoorMinMm": 650,
+      "antiTipRequired": false,
+      "installationVerified": false,
+      "budgetCny": [
+        5000,
+        8800
+      ],
+      "priceSource": "京东/苏宁公开促销区间 (2026-11-26检索); 现场已购待开箱核对具体单据",
+      "dimensionLayersMm": {
+        "body": {
+          "widthMm": 833,
+          "depthMm": 600,
+          "heightMm": 1910
+        },
+        "installCavityMin": {
+          "widthMm": 853,
+          "depthMm": 620,
+          "heightMm": 1930
+        },
+        "workingDoorOpen90Plus": {
+          "widthMm": 920,
+          "depthMm": 1200,
+          "heightMm": 1930
+        },
+        "maintenancePowerAccess": {
+          "note": "12mm超薄90度弯头或引至相邻厨柜侧断电",
+          "sideClearMm": 10
+        },
+        "transportUnboxedMinDoorMm": 712
+      }
+    },
+    "furniture:F-09.washer_dryer": {
+      "componentId": "furniture:F-09.washer_dryer",
+      "selectionStatus": "CANDIDATE_PRODUCT",
+      "manufacturer": "Little Swan 小天鹅",
+      "modelNumber": "小乌梅 5.0 TG10K20 + TH10K20 (10kg 纯平全嵌洗烘套装)",
+      "productUrl": null,
+      "sourceNote": "官方规格 595×560~600×1704mm (单台850+叠架); 5维度口径: 机身595×600×1704 / 含散热安装净位635×660×1744(左右各20/背60/顶40) / 工作开门前600 / 维修滤网向+Y / 运输拆箱分体单台过650mm",
+      "verifiedDate": "2026-11-26",
+      "dimensionsVerified": true,
+      "actualDimensionsMm": {
+        "widthMm": 595,
+        "depthMm": 600,
+        "heightMm": 1704
+      },
+      "designEnvelopeMm": {
+        "widthMm": 600,
+        "depthMm": 640,
+        "heightMm": 1720
+      },
+      "clearanceRequirementsMm": {
+        "note": "背面须核上下水管弯头与电源插座退让，经 650mm D_SERVICE_BALC 拆箱搬入",
+        "leftMm": 20,
+        "rightMm": 20,
+        "backMm": 60,
+        "frontMm": 600
+      },
+      "powerWatts": 2100,
+      "weightKg": 122,
+      "transportDoorMinMm": 620,
+      "antiTipRequired": true,
+      "installationVerified": false,
+      "budgetCny": [
+        5599,
+        8000
+      ],
+      "priceSource": "京东/官方旗舰店小乌梅洗烘套装区间 (2026-11-26检索)",
+      "dimensionLayersMm": {
+        "body": {
+          "widthMm": 595,
+          "depthMm": 600,
+          "heightMm": 1704
+        },
+        "installCavityMin": {
+          "widthMm": 635,
+          "depthMm": 660,
+          "heightMm": 1744
+        },
+        "workingDoorOpen": {
+          "widthMm": 635,
+          "depthMm": 1200,
+          "heightMm": 1744
+        },
+        "maintenanceFilterAndPower": {
+          "filterPulloutDir": "+Y",
+          "note": "panel_31/32/33右侧明露直接断电; F-15下蹲净高150mm"
+        },
+        "transportSplitUnboxedMinDoorMm": 650
+      }
+    },
+    "furniture:F-11.bed": {
+      "componentId": "furniture:F-11.bed",
+      "selectionStatus": "PENDING_PRODUCT_SELECTION",
+      "manufacturer": null,
+      "modelNumber": null,
+      "productUrl": null,
+      "sourceNote": "主卧 1.8m 齐边排骨架软包床设计包络 1900×2120×1040mm, 床箱高<=480mm避开北/南床头面板",
+      "verifiedDate": null,
+      "dimensionsVerified": false,
+      "actualDimensionsMm": null,
+      "designEnvelopeMm": {
+        "widthMm": 1900,
+        "depthMm": 2120,
+        "heightMm": 1040
+      },
+      "clearanceRequirementsMm": {
+        "note": "须核验实选成品家具长宽高、座高/台面高及搬入走廊转角净宽",
+        "leftMm": 550,
+        "rightMm": 550,
+        "frontMm": 700
+      },
+      "powerWatts": null,
+      "weightKg": 85,
+      "transportDoorMinMm": 750,
+      "antiTipRequired": false,
+      "installationVerified": false,
+      "budgetCny": [
+        4500,
+        9000
+      ],
+      "priceSource": "待选定实木排骨架+250mm独立袋装弹簧床垫"
+    },
+    "furniture:F-12.bed": {
+      "componentId": "furniture:F-12.bed",
+      "selectionStatus": "PENDING_PRODUCT_SELECTION",
+      "manufacturer": null,
+      "modelNumber": null,
+      "productUrl": null,
+      "sourceNote": "父母房 1.5m 适老高脚齐边床设计包络 1500×2020×1040mm; 床垫完成面480mm(450~500mm)便长辈起身, 床底>=140mm净空方便扫拖机器人进入",
+      "verifiedDate": null,
+      "dimensionsVerified": false,
+      "actualDimensionsMm": null,
+      "designEnvelopeMm": {
+        "widthMm": 1500,
+        "depthMm": 2020,
+        "heightMm": 1040
+      },
+      "clearanceRequirementsMm": {
+        "note": "严禁加厚地毯; 严选无突出尖角齐边床架",
+        "leftMm": 450,
+        "rightMm": 450,
+        "frontMm": 650
+      },
+      "powerWatts": null,
+      "weightKg": 68,
+      "transportDoorMinMm": 750,
+      "antiTipRequired": false,
+      "installationVerified": false,
+      "budgetCny": [
+        3500,
+        7500
+      ],
+      "priceSource": "待选定适老偏硬护脊床垫+齐边实木床架"
+    },
+    "furniture:F-13.bed": {
+      "componentId": "furniture:F-13.bed",
+      "selectionStatus": "PENDING_PRODUCT_SELECTION",
+      "manufacturer": null,
+      "modelNumber": null,
+      "productUrl": null,
+      "sourceNote": "次卧2 1.5m 白蜡木高脚床包络 1500×2020×1020mm; 东侧插座panel_54/55距床屏仅21mm须配超薄90°弯头插或平移底盒",
+      "verifiedDate": null,
+      "dimensionsVerified": false,
+      "actualDimensionsMm": null,
+      "designEnvelopeMm": {
+        "widthMm": 1500,
+        "depthMm": 2020,
+        "heightMm": 1020
+      },
+      "clearanceRequirementsMm": {
+        "note": "须核验实选成品家具长宽高、座高/台面高及搬入走廊转角净宽",
+        "frontMm": 650,
+        "backMm": 55
+      },
+      "powerWatts": null,
+      "weightKg": 65,
+      "transportDoorMinMm": 750,
+      "antiTipRequired": false,
+      "installationVerified": false,
+      "budgetCny": [
+        3000,
+        6500
+      ],
+      "priceSource": "待选定实木高脚齐边床+床垫"
+    },
+    "furniture:F-14.props": {
+      "componentId": "furniture:F-14.props",
+      "selectionStatus": "CANDIDATE_PRODUCT",
+      "manufacturer": "Dell 戴尔",
+      "modelNumber": "U2723QX (27寸 4K IPS Black 双屏) + 重型双臂气压支架",
+      "productUrl": null,
+      "sourceNote": "单屏面板 611.4×54.3×353.0mm (4.48kg), 双屏横排约1240mm完美落位F-14组合总宽1560×650mm(书桌净台面1524×650mm), 注3D中study_f14_desk_props.glb仅作单屏符号占位",
+      "verifiedDate": "2026-11-26",
+      "dimensionsVerified": true,
+      "actualDimensionsMm": {
+        "widthMm": 1240,
+        "depthMm": 220,
+        "heightMm": 460
+      },
+      "designEnvelopeMm": {
+        "widthMm": 1440,
+        "depthMm": 480,
+        "heightMm": 480
+      },
+      "clearanceRequirementsMm": {
+        "backMm": 60,
+        "topMm": 220,
+        "note": "吊柜底标高1480mm, 预留充分桌面与支架升降净空"
+      },
+      "powerWatts": 220,
+      "weightKg": 12,
+      "transportDoorMinMm": 500,
+      "antiTipRequired": false,
+      "installationVerified": false,
+      "budgetCny": [
+        6000,
+        8600
+      ],
+      "priceSource": "京东自营 U2723QX 单台2900~3999元×2 + 双屏支架150~600元 (2026-11-26检索)"
+    },
+    "furniture:F-14.sofabed": {
+      "componentId": "furniture:F-14.sofabed",
+      "selectionStatus": "PENDING_PRODUCT_SELECTION",
+      "manufacturer": null,
+      "modelNumber": null,
+      "productUrl": null,
+      "sourceNote": "书房方案B选定西窗 1800×740mm 轻盈阅读/单人午休塌(不强铺1.44m双人床); 若业主改选方案A再切换真双模折叠沙发床",
+      "verifiedDate": null,
+      "dimensionsVerified": false,
+      "actualDimensionsMm": null,
+      "designEnvelopeMm": {
+        "widthMm": 1800,
+        "depthMm": 740,
+        "heightMm": 760
+      },
+      "clearanceRequirementsMm": {
+        "note": "须核验实选成品家具长宽高、座高/台面高及搬入走廊转角净宽",
+        "frontMm": 600,
+        "backMm": 40
+      },
+      "powerWatts": null,
+      "weightKg": 48,
+      "transportDoorMinMm": 700,
+      "antiTipRequired": false,
+      "installationVerified": false,
+      "budgetCny": [
+        2500,
+        5500
+      ],
+      "priceSource": "待选定浅米灰亚麻单人阅读坐塌"
+    }
+  },
+  "cabinetEngineeringSpecs": {
+    "cabinet:C-02": {
+      "cabinetId": "cabinet:C-02",
+      "boardSpec": "ENF级 18mm 多层防潮柜体 + 18mm 暖白PET双轨移门板(45mm双轨占深, 20mm搭接) + 水吧石英石底板",
+      "edgeBanding": "1.5mm PUR 无缝封边 (水吧区防水防蒸汽重点封边)",
+      "hardwareModels": [
+        {
+          "code": "sliding_track_upper",
+          "role": "铝合金双轨移门上滑道(5.3m)",
+          "manufacturerModel": "欧派克/海蒂诗级铝合金双轨上滑道",
+          "quantity": 5.3,
+          "verified": true
+        },
+        {
+          "code": "sliding_track_lower",
+          "role": "铝合金双轨移门下滑道(5.3m)",
+          "manufacturerModel": "平嵌防积灰铝合金双轨下滑道",
+          "quantity": 5.3,
+          "verified": true
+        },
+        {
+          "code": "sliding_anti_jump_roller",
+          "role": "移门上下防跳滑轮组(4套/双扇仓)",
+          "manufacturerModel": "阻尼承重防跳滑轮组",
+          "quantity": 20,
+          "verified": true
+        },
+        {
+          "code": "sliding_soft_close",
+          "role": "移门双向阻尼缓冲器",
+          "manufacturerModel": "双向静音缓冲阻尼器",
+          "quantity": 10,
+          "verified": true
+        },
+        {
+          "code": "recessed_pull",
+          "role": "移门暗装内嵌扣手",
+          "manufacturerModel": "零外凸铣槽扣手",
+          "quantity": 10,
+          "verified": true
+        }
+      ],
+      "doorWeightKg": 12,
+      "backPanelThicknessMm": 9,
+      "supportStructure": "80mm防水铝塑踢脚线落地 + 45mm双轨移门槽(零铰链/零反弹器) + 背板退墙18mm防潮通风 + M8防倾拉结",
+      "siteScribeFillerMm": {
+        "leftMm": 18,
+        "rightMm": 20,
+        "topMm": 0,
+        "jointMm": 18
+      },
+      "installSequence": [
+        "1. 复核南墙垂直度与水吧插座/电力轨道开槽位置",
+        "2. 贴地找平装下柜与18mm左收口/20mm右卡座收口",
+        "3. 装水吧耐高温台面及3000K感应灯带",
+        "4. 吊装上柜与顶部防倾角码锁死"
+      ],
+      "serviceAccessPanel": "水吧后背板电力轨道盒内设可拆小盖板",
+      "antiTipWallSubstrate": "W_EXT_LIV_S 待现场探测",
+      "verifiedHeavyDutyFlipStay": false,
+      "antiTipAnchored": false,
+      "transportEnvelopeVerified": true,
+      "vendorConfirmed": false
+    },
+    "cabinet:C-02-BRIDGE": {
+      "cabinetId": "cabinet:C-02-BRIDGE",
+      "boardSpec": "ENF级 18mm 多层板 + 18mm 暖白PET门板 + 424mm连续木台面",
+      "edgeBanding": "1.5mm PUR 封边",
+      "hardwareModels": [
+        {
+          "code": "71B3550",
+          "role": "110°阻尼铰链",
+          "manufacturerModel": "Blum 71B3550",
+          "quantity": 2,
+          "verified": true
+        },
+        {
+          "code": "TIP-ON",
+          "role": "按弹弹器",
+          "manufacturerModel": "Blum TIP-ON",
+          "quantity": 1,
+          "verified": true
+        }
+      ],
+      "doorWeightKg": 5.5,
+      "backPanelThicknessMm": 9,
+      "supportStructure": "80mm踢脚线落地 + 与C-02/C-03双侧18mm收口木榫对齐",
+      "siteScribeFillerMm": {
+        "leftMm": 18,
+        "rightMm": 18,
+        "topMm": 0,
+        "jointMm": 18
+      },
+      "installSequence": [
+        "1. 先定C-03与C-02基准线",
+        "2. 现场修切双侧18mm收口板精准嵌合门洞梁下"
+      ],
+      "serviceAccessPanel": null,
+      "antiTipWallSubstrate": "不靠顶梁，背靠南外墙",
+      "verifiedHeavyDutyFlipStay": false,
+      "antiTipAnchored": false,
+      "transportEnvelopeVerified": true,
+      "vendorConfirmed": false
+    },
+    "cabinet:C-03": {
+      "cabinetId": "cabinet:C-03",
+      "boardSpec": "ENF级 18mm 防水多层实木夹板(阳台防晒防潮严禁颗粒板) + 18mm 抗UV暖白PET门板",
+      "edgeBanding": "1.5mm PUR 全防水四面封边 (下口封边涂防水密封硅胶)",
+      "hardwareModels": [
+        {
+          "code": "71B3550",
+          "role": "110°阻尼铰链",
+          "manufacturerModel": "Blum 71B3550",
+          "quantity": 8,
+          "verified": true
+        },
+        {
+          "code": "TIP-ON",
+          "role": "按弹免拉手弹器",
+          "manufacturerModel": "Blum TIP-ON",
+          "quantity": 4,
+          "verified": true
+        },
+        {
+          "code": "LOUVER-ALU",
+          "role": "阳极氧化哑白铝合金透气百叶栅(850mm门楣上方隐形排风)",
+          "manufacturerModel": "定制CNC透气格栅",
+          "quantity": 2,
+          "verified": false
+        }
+      ],
+      "doorWeightKg": 10.5,
+      "backPanelThicknessMm": 9,
+      "supportStructure": "下仓0..850mm实体入模左/中/右18mm ENF防水多层板落地承重立板(lowerSupportPanels=true, 精确净宽574/614mm, 底部涂中性防霉硅胶) + 上柜M8防倾角码",
+      "siteScribeFillerMm": {
+        "leftMm": 20,
+        "rightMm": 20,
+        "topMm": 0,
+        "jointMm": 20
+      },
+      "installSequence": [
+        "1. 先核阳台水电/地漏/强电五孔暗盒定位并试水压",
+        "2. 立侧板(底部涂中性防霉玻璃胶隔水)",
+        "3. 装可拆磁吸检修背板并预试扫地机进出"
+      ],
+      "serviceAccessPanel": "C-03-R(614mm)与C-03-L(574mm)下仓后背配磁吸快拆铝塑检修背板; 西侧z=350mm除湿机插座为【提案·待深化核实】",
+      "antiTipWallSubstrate": "W_EXT_LB_S 实墙待探测",
+      "verifiedHeavyDutyFlipStay": false,
+      "antiTipAnchored": false,
+      "transportEnvelopeVerified": true,
+      "vendorConfirmed": false
+    },
+    "cabinet:C-04A": {
+      "cabinetId": "cabinet:C-04A",
+      "boardSpec": "ENF级 18mm 多层板柜体 + 18mm 暖白PET一门到顶(内嵌2支铝合金拉直器/扇) + 白蜡木书桌",
+      "edgeBanding": "1.5mm PUR 无缝封边",
+      "hardwareModels": [
+        {
+          "code": "71B3550",
+          "role": "110°阻尼铰链(每扇5~6只防垂)",
+          "manufacturerModel": "Blum 71B3550",
+          "quantity": 24,
+          "verified": true
+        },
+        {
+          "code": "TANDEMBOX",
+          "role": "内抽滑轨(3套)",
+          "manufacturerModel": "Blum TANDEMBOX 30kg",
+          "quantity": 3,
+          "verified": true
+        },
+        {
+          "code": "STRAIGHTENER",
+          "role": "暗藏式高门板防变形拉直器",
+          "manufacturerModel": "铝合金可调门板拉直器 2400mm",
+          "quantity": 6,
+          "verified": false
+        }
+      ],
+      "doorWeightKg": 19.5,
+      "backPanelThicknessMm": 9,
+      "supportStructure": "80mm实木踢脚线落地 + C-04A右端设独立18mm见光端板与F-10书桌结构/强弱电完全解耦(后期可无损单拆F-10不伤衣柜，切换P02主卧照护) + M8拉结锚固",
+      "siteScribeFillerMm": {
+        "leftMm": 0,
+        "rightMm": 40,
+        "topMm": 64,
+        "jointMm": 0
+      },
+      "installSequence": [
+        "1. 复尺主卧天花四角极差(尤其飘窗侧2684mm区)",
+        "2. 先立衣柜主体留64mm顶封板",
+        "3. 装1360×600书桌及悬空260mm吊柜",
+        "4. 装高门调拉直器"
+      ],
+      "serviceAccessPanel": "书桌下背板按插座位置开穿线孔+可盖线盒",
+      "antiTipWallSubstrate": "主卧南墙待探测",
+      "verifiedHeavyDutyFlipStay": false,
+      "antiTipAnchored": false,
+      "transportEnvelopeVerified": true,
+      "vendorConfirmed": false
+    },
+    "cabinet:C-04B": {
+      "cabinetId": "cabinet:C-04B",
+      "boardSpec": "ENF级 18mm 多层板 + 铝框长虹玻璃/暖白门板",
+      "edgeBanding": "1.5mm PUR 封边",
+      "hardwareModels": [
+        {
+          "code": "71B3550",
+          "role": "110°阻尼铰链",
+          "manufacturerModel": "Blum 71B3550",
+          "quantity": 10,
+          "verified": true
+        }
+      ],
+      "doorWeightKg": 14,
+      "backPanelThicknessMm": 9,
+      "supportStructure": "80mm踢脚线+顶部防倾L码(留23mm顶缝收胶/收口条)",
+      "siteScribeFillerMm": {
+        "leftMm": 40,
+        "rightMm": 40,
+        "topMm": 23,
+        "jointMm": 0
+      },
+      "installSequence": [
+        "1. 复核衣帽间2313mm吊顶净高与700mm门套外径",
+        "2. 分体散件进门现场组装"
+      ],
+      "serviceAccessPanel": null,
+      "antiTipWallSubstrate": "北隔墙待核",
+      "verifiedHeavyDutyFlipStay": false,
+      "antiTipAnchored": false,
+      "transportEnvelopeVerified": true,
+      "vendorConfirmed": false
+    },
+    "cabinet:C-04C": {
+      "cabinetId": "cabinet:C-04C",
+      "boardSpec": "ENF级 18mm 多层板 + 18mm 暖白PET门板",
+      "edgeBanding": "1.5mm PUR 封边",
+      "hardwareModels": [
+        {
+          "code": "71B3550",
+          "role": "110°阻尼铰链",
+          "manufacturerModel": "Blum 71B3550",
+          "quantity": 10,
+          "verified": true
+        }
+      ],
+      "doorWeightKg": 13.5,
+      "backPanelThicknessMm": 9,
+      "supportStructure": "80mm踢脚线+顶部L码锚固",
+      "siteScribeFillerMm": {
+        "leftMm": 40,
+        "rightMm": 40,
+        "topMm": 23,
+        "jointMm": 0
+      },
+      "installSequence": [
+        "1. 散件进700mm衣帽间门洞现场拼装"
+      ],
+      "serviceAccessPanel": null,
+      "antiTipWallSubstrate": "南墙待核",
+      "verifiedHeavyDutyFlipStay": false,
+      "antiTipAnchored": false,
+      "transportEnvelopeVerified": true,
+      "vendorConfirmed": false
+    },
+    "cabinet:C-05": {
+      "cabinetId": "cabinet:C-05",
+      "boardSpec": "ENF级 18mm 多层板 + 18mm 暖白PET带圆角斜切隐形拉手门板",
+      "edgeBanding": "1.5mm PUR 封边 (加导圆角防刮)",
+      "hardwareModels": [
+        {
+          "code": "71B3550",
+          "role": "110°阻尼铰链",
+          "manufacturerModel": "Blum 71B3550",
+          "quantity": 12,
+          "verified": true
+        },
+        {
+          "code": "TANDEMBOX",
+          "role": "免弯腰中段内抽滑轨(3套)",
+          "manufacturerModel": "Blum TANDEMBOX 30kg",
+          "quantity": 3,
+          "verified": true
+        }
+      ],
+      "doorWeightKg": 13,
+      "backPanelThicknessMm": 9,
+      "supportStructure": "80mm踢脚线+顶部锚固+底部2700K感应洗脚夜灯",
+      "siteScribeFillerMm": {
+        "leftMm": 20,
+        "rightMm": 40,
+        "topMm": 0,
+        "jointMm": 0
+      },
+      "installSequence": [
+        "1. 复核父母房空调风口底标高与东墙开关位置",
+        "2. 立柜体并接通感应夜灯低压线",
+        "3. 装防撞斜切门板"
+      ],
+      "serviceAccessPanel": null,
+      "antiTipWallSubstrate": "W_INT_ECOR_B1 待核墙材(疑似轻质隔墙需加空心墙胀栓/穿墙拉结)",
+      "verifiedHeavyDutyFlipStay": false,
+      "antiTipAnchored": false,
+      "transportEnvelopeVerified": true,
+      "vendorConfirmed": false
+    },
+    "cabinet:C-06": {
+      "cabinetId": "cabinet:C-06",
+      "boardSpec": "ENF级 18mm 多层板 + 18mm 暖白PET门板",
+      "edgeBanding": "1.5mm PUR 封边",
+      "hardwareModels": [
+        {
+          "code": "71B3550",
+          "role": "110°阻尼铰链",
+          "manufacturerModel": "Blum 71B3550",
+          "quantity": 12,
+          "verified": true
+        },
+        {
+          "code": "TANDEMBOX",
+          "role": "内抽滑轨(2套)",
+          "manufacturerModel": "Blum TANDEMBOX 30kg",
+          "quantity": 2,
+          "verified": true
+        }
+      ],
+      "doorWeightKg": 13.5,
+      "backPanelThicknessMm": 9,
+      "supportStructure": "80mm踢脚线+顶部防倾角码",
+      "siteScribeFillerMm": {
+        "leftMm": 20,
+        "rightMm": 40,
+        "topMm": 0,
+        "jointMm": 0
+      },
+      "installSequence": [
+        "1. 复核D_BED2门套边余量",
+        "2. 立柜并留40mm门套收口"
+      ],
+      "serviceAccessPanel": null,
+      "antiTipWallSubstrate": "次卧2隔墙待核",
+      "verifiedHeavyDutyFlipStay": false,
+      "antiTipAnchored": false,
+      "transportEnvelopeVerified": true,
+      "vendorConfirmed": false
+    },
+    "cabinet:F-06": {
+      "cabinetId": "cabinet:F-06",
+      "boardSpec": "ENF级 18mm 环保多层实木夹板主箱体(防潮承重) + 18mm 肤感暖白PET门板 / 北美白蜡木纹贴面",
+      "edgeBanding": "1.5mm PUR 热熔胶激光/无缝封边 (零潮湿开胶)",
+      "hardwareModels": [
+        {
+          "code": "71B3550",
+          "role": "110°阻尼铰链(AV双开门+SVC单开门)",
+          "manufacturerModel": "Blum 71B3550",
+          "quantity": 12,
+          "verified": true,
+          "note": "约25~45元/只"
+        },
+        {
+          "code": "TIP-ON",
+          "role": "按弹免拉手弹器",
+          "manufacturerModel": "Blum TIP-ON 956A1004",
+          "quantity": 5,
+          "verified": true
+        },
+        {
+          "code": "TANDEMBOX",
+          "role": "570mm内抽重型30kg阻尼滑轨(4套)",
+          "manufacturerModel": "Blum TANDEMBOX plus/antaro 30kg",
+          "quantity": 4,
+          "verified": true,
+          "note": "约300~600元/套"
+        },
+        {
+          "code": "STEEL-BRACKET",
+          "role": "6mm冷轧钢L型预埋隐形墙托架(每800mm一组×5)",
+          "manufacturerModel": "定制50×50×6mm热镀锌钢托架+M10化学锚栓",
+          "quantity": 5,
+          "verified": false,
+          "note": "须现场探测脊墙基层后终定"
+        }
+      ],
+      "doorWeightKg": 6.5,
+      "backPanelThicknessMm": 9,
+      "supportStructure": "热镀锌L型预埋钢架直锚承重脊墙(单点荷载>=80kg); 若W_SPINE检测为空心加气砌块，底部中轴隐蔽处退缩150mm加设2支哑光黑微调钢撑脚",
+      "siteScribeFillerMm": {
+        "leftMm": 0,
+        "rightMm": 0,
+        "topMm": 0,
+        "jointMm": 0
+      },
+      "installSequence": [
+        "1. 脊墙打孔验基材并确定弱电暗盒与穿线50PVC管位置",
+        "2. 固定钢托架并通电测试2700K洗地灯带与散热风扇",
+        "3. 吊装5段箱体锁合连接",
+        "4. 安装420/570/840门板调缝至2.5mm并装背板检修盖"
+      ],
+      "serviceAccessPanel": "F-06-SVC 420mm全可拆磁吸检修背板 + AV1/AV2后板开180×120mm散热穿线孔",
+      "antiTipWallSubstrate": "待现场探测 W_SPINE 墙体基材(疑似180mm混凝土或实心砌块)",
+      "verifiedHeavyDutyFlipStay": false,
+      "antiTipAnchored": false,
+      "transportEnvelopeVerified": true,
+      "vendorConfirmed": false
+    },
+    "cabinet:F-14": {
+      "cabinetId": "cabinet:F-14",
+      "boardSpec": "ENF级 25mm 北美白蜡木直拼桌面 + 18mm 多层板薄吊柜(260mm深) + 暖白按弹门",
+      "edgeBanding": "1.5mm PUR 封边 / 桌面导圆角",
+      "hardwareModels": [
+        {
+          "code": "71B3550",
+          "role": "吊柜110°阻尼铰链",
+          "manufacturerModel": "Blum 71B3550",
+          "quantity": 6,
+          "verified": true
+        },
+        {
+          "code": "TIP-ON",
+          "role": "吊柜按弹弹器",
+          "manufacturerModel": "Blum TIP-ON",
+          "quantity": 3,
+          "verified": true
+        },
+        {
+          "code": "DESK-STEEL",
+          "role": "桌面隐藏承重钢架(适配双屏支架夹持)",
+          "manufacturerModel": "定制50×30mm加厚方钢架",
+          "quantity": 2,
+          "verified": false
+        }
+      ],
+      "doorWeightKg": 5.5,
+      "backPanelThicknessMm": 9,
+      "supportStructure": "钢木桌面加厚防下弯 + 260mm薄吊柜M8螺栓上墙锚固",
+      "siteScribeFillerMm": {
+        "leftMm": 18,
+        "rightMm": 18,
+        "topMm": 0,
+        "jointMm": 0
+      },
+      "installSequence": [
+        "1. 复核panel_60插座高度与北墙吊顶标高",
+        "2. 上墙安装260mm悬空吊柜",
+        "3. 装钢架+1560×600白蜡木台面"
+      ],
+      "serviceAccessPanel": "桌面后沿设双孔铝合金理线刷槽直通panel_60",
+      "antiTipWallSubstrate": "书房北墙待探测",
+      "verifiedHeavyDutyFlipStay": false,
+      "antiTipAnchored": false,
+      "transportEnvelopeVerified": true,
+      "vendorConfirmed": false
+    },
+    "cabinet:F-14B": {
+      "cabinetId": "cabinet:F-14B",
+      "boardSpec": "ENF级 18mm 多层板 + 18mm 暖白移门(配阻尼缓冲滑轮)",
+      "edgeBanding": "1.5mm PUR 封边",
+      "hardwareModels": [
+        {
+          "code": "SLIDE-SOFT",
+          "role": "双向阻尼吊轮/底轨移门五金",
+          "manufacturerModel": "海蒂诗/百隆等级阻尼移门轨(待厂商锁型号)",
+          "quantity": 1,
+          "verified": false
+        }
+      ],
+      "doorWeightKg": 11,
+      "backPanelThicknessMm": 9,
+      "supportStructure": "80mm踢脚线落地 + 上下双轨防跳轮 + 顶部防倾锚固",
+      "siteScribeFillerMm": {
+        "leftMm": 18,
+        "rightMm": 18,
+        "topMm": 0,
+        "jointMm": 0
+      },
+      "installSequence": [
+        "1. 复核D_STUDY门套外径",
+        "2. 贴南墙安装并调试移门阻尼"
+      ],
+      "serviceAccessPanel": null,
+      "antiTipWallSubstrate": "书房南墙待核",
+      "verifiedHeavyDutyFlipStay": false,
+      "antiTipAnchored": false,
+      "transportEnvelopeVerified": true,
+      "vendorConfirmed": false
+    }
+  }
+}

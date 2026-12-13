@@ -1,0 +1,1780 @@
+{
+  "generatedAtUtc": "2026-12-12T07:29:22.605655+00:00",
+  "texturesCopied": 28,
+  "roomsCount": 14,
+  "wallsCount": 38,
+  "openingsCount": 24,
+  "mepPanelsCount": 73,
+  "hardSummary": {
+    "rawMeshes": 2322,
+    "mergedMeshes": 307,
+    "rawTriangles": 40150,
+    "mergedTriangles": 40150,
+    "triangleDelta": 0
+  },
+  "groundingAudit": {
+    "ok": true,
+    "floorElevationMm": 2.0,
+    "roomFloorElevations": {
+      "source": "studio_app/public/assets/full_a01/full_hard_shell.glb",
+      "hardShellNodesVisited": 308,
+      "floorByTypeMm": {
+        "pub_dark_marble": 2.0,
+        "wood_oak": 2.0,
+        "wet_matte_tile": 2.0,
+        "serv_light_tile": 2.0
+      },
+      "baySillMm": {
+        "master": 600.0,
+        "bed1": 600.0
+      }
+    },
+    "nodeHierarchyAuditSummary": {
+      "totalItemNodesVisited": 315,
+      "nonIdentityNodesFound": 0,
+      "hardShellNodesVisited": 308
+    },
+    "toleranceMm": 2.0,
+    "totalOnDisk": 48,
+    "countsByMountType": {
+      "floor": 29,
+      "wall": 8,
+      "bay_sill": 2,
+      "rug": 4,
+      "tabletop": 3,
+      "ceiling": 2
+    },
+    "failures": []
+  },
+  "itemsCount": 48,
+  "items": {
+    "balc_dehumidifier": {
+      "slug": "balc_dehumidifier",
+      "mountType": "floor",
+      "groundMinYMm": -0.0,
+      "originMm": [
+        -570,
+        190,
+        0
+      ],
+      "defaultRotDeg": 90,
+      "worldBboxMm": [
+        -700,
+        60,
+        -440,
+        320,
+        -0.0,
+        552
+      ],
+      "localBboxMm": [
+        -130,
+        -130,
+        130,
+        130,
+        -0.0,
+        552
+      ],
+      "origMeshes": 2,
+      "mergedMeshes": 2,
+      "triangles": 268,
+      "expectedPoseZMm": 2,
+      "file": "items/balc_dehumidifier.glb",
+      "bytes": 27936,
+      "sha256": "21013a36a3ff65f6e9c3dc2fdd1769ed86fc4705d868907570223b838d292fec",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "balc_f07_chair": {
+      "slug": "balc_f07_chair",
+      "mountType": "floor",
+      "groundMinYMm": 0.0,
+      "originMm": [
+        -840,
+        5000,
+        0
+      ],
+      "defaultRotDeg": 90,
+      "worldBboxMm": [
+        -1126.4,
+        4706.8,
+        -553.6,
+        5266.8,
+        0,
+        802.6
+      ],
+      "localBboxMm": [
+        -293.2,
+        -286.4,
+        266.8,
+        286.4,
+        0,
+        802.6
+      ],
+      "origMeshes": 8,
+      "mergedMeshes": 3,
+      "triangles": 1476,
+      "expectedPoseZMm": 2,
+      "file": "items/balc_f07_chair.glb",
+      "bytes": 419632,
+      "sha256": "2e93817e3e65d18407b8001008881abdf0a19bf4714d5037c760b2f6256409ed",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "balc_f07_lamp": {
+      "slug": "balc_f07_lamp",
+      "mountType": "floor",
+      "groundMinYMm": 0.0,
+      "originMm": [
+        -1150,
+        6020,
+        0
+      ],
+      "defaultRotDeg": 0,
+      "worldBboxMm": [
+        -1293.5,
+        5875,
+        -1006.5,
+        6165,
+        0,
+        1575
+      ],
+      "localBboxMm": [
+        -143.5,
+        -145,
+        143.5,
+        145,
+        0,
+        1575
+      ],
+      "origMeshes": 4,
+      "mergedMeshes": 3,
+      "triangles": 212,
+      "expectedPoseZMm": 2,
+      "file": "items/balc_f07_lamp.glb",
+      "bytes": 23656,
+      "sha256": "2b95112280c449b1188eef226aa1abd64191d9a868430855b6de0962b694b7d4",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "balc_f07_table": {
+      "slug": "balc_f07_table",
+      "mountType": "floor",
+      "groundMinYMm": 0.0,
+      "originMm": [
+        -860,
+        5620,
+        0
+      ],
+      "defaultRotDeg": 0,
+      "worldBboxMm": [
+        -1110,
+        5370,
+        -610,
+        5870,
+        0,
+        588
+      ],
+      "localBboxMm": [
+        -250,
+        -250,
+        250,
+        250,
+        0,
+        588
+      ],
+      "origMeshes": 5,
+      "mergedMeshes": 3,
+      "triangles": 368,
+      "expectedPoseZMm": 2,
+      "file": "items/balc_f07_table.glb",
+      "bytes": 220932,
+      "sha256": "68d720dd95f38a5543c76de3ec59a521b1cdc958740ce821bddb1f815fc2fae0",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "balc_robot_vac": {
+      "slug": "balc_robot_vac",
+      "mountType": "floor",
+      "groundMinYMm": 0.0,
+      "originMm": [
+        -295,
+        190,
+        0
+      ],
+      "defaultRotDeg": 90,
+      "worldBboxMm": [
+        -458.3,
+        25,
+        -131.7,
+        355,
+        0,
+        260
+      ],
+      "localBboxMm": [
+        -165,
+        -163.3,
+        165,
+        163.3,
+        0,
+        260
+      ],
+      "origMeshes": 2,
+      "mergedMeshes": 1,
+      "triangles": 100,
+      "expectedPoseZMm": 2,
+      "file": "items/balc_robot_vac.glb",
+      "bytes": 10836,
+      "sha256": "8cb963f7fd98bd5ff8da76d8d6fba0e52aac68efab969367f0e21c3e33687efa",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "bath_guest_props_and_cab": {
+      "slug": "bath_guest_props_and_cab",
+      "mountType": "wall",
+      "groundMinYMm": 3.0,
+      "originMm": [
+        6020,
+        4858,
+        0
+      ],
+      "defaultRotDeg": 90,
+      "worldBboxMm": [
+        4445,
+        4766,
+        7180,
+        6550,
+        3,
+        2280
+      ],
+      "localBboxMm": [
+        -92,
+        -1160,
+        1692,
+        1575,
+        3,
+        2280
+      ],
+      "origMeshes": 26,
+      "mergedMeshes": 14,
+      "triangles": 940,
+      "expectedPoseZMm": 0,
+      "file": "items/bath_guest_props_and_cab.glb",
+      "bytes": 1345884,
+      "sha256": "b430f2352b4274466cfc557a8e3a06e94ed611bc5f56cb60c93d6fd775cf9467",
+      "worldMinZMm": 3.0,
+      "groundingStatus": "OK"
+    },
+    "bath_master_props_and_cab": {
+      "slug": "bath_master_props_and_cab",
+      "mountType": "wall",
+      "groundMinYMm": 3.0,
+      "originMm": [
+        1640,
+        13462,
+        0
+      ],
+      "defaultRotDeg": 270,
+      "worldBboxMm": [
+        1180,
+        11870,
+        2696,
+        13555,
+        3,
+        2280
+      ],
+      "localBboxMm": [
+        -93,
+        -460,
+        1592,
+        1056,
+        3,
+        2280
+      ],
+      "origMeshes": 26,
+      "mergedMeshes": 14,
+      "triangles": 940,
+      "expectedPoseZMm": 0,
+      "file": "items/bath_master_props_and_cab.glb",
+      "bytes": 1345936,
+      "sha256": "6651d847b23aee8eef8f198c230ec4f9a14536cea372ad9fada885e5ae27de5f",
+      "worldMinZMm": 3.0,
+      "groundingStatus": "OK"
+    },
+    "bed1_bay_and_panel": {
+      "slug": "bed1_bay_and_panel",
+      "mountType": "bay_sill",
+      "groundMinYMm": 45.0,
+      "originMm": [
+        6430,
+        9450,
+        0
+      ],
+      "defaultRotDeg": 270,
+      "worldBboxMm": [
+        4980,
+        7172,
+        8100,
+        9461,
+        45,
+        2375
+      ],
+      "localBboxMm": [
+        -11,
+        -1450,
+        2278,
+        1670,
+        45,
+        2375
+      ],
+      "origMeshes": 37,
+      "mergedMeshes": 16,
+      "triangles": 4464,
+      "expectedPoseZMm": 0,
+      "file": "items/bed1_bay_and_panel.glb",
+      "bytes": 1085884,
+      "sha256": "bda16ed3a93fe55d10aa736b510598941a3af50444202a06c8cbf22c5fcac217",
+      "worldMinZMm": 45.0,
+      "groundingStatus": "OK"
+    },
+    "bed1_c05b_console": {
+      "slug": "bed1_c05b_console",
+      "mountType": "floor",
+      "groundMinYMm": 0.0,
+      "originMm": [
+        4595,
+        7922,
+        0
+      ],
+      "defaultRotDeg": 0,
+      "worldBboxMm": [
+        4385,
+        7775,
+        4805,
+        8070,
+        0,
+        1063.3
+      ],
+      "localBboxMm": [
+        -210,
+        -147,
+        210,
+        148,
+        0,
+        1063.3
+      ],
+      "origMeshes": 13,
+      "mergedMeshes": 5,
+      "triangles": 1120,
+      "expectedPoseZMm": 2,
+      "file": "items/bed1_c05b_console.glb",
+      "bytes": 299636,
+      "sha256": "e4eb4401669246ae5329f9901f4816ac8ef32634b0a5956944a320ff536ce445",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "bed1_f12_bed": {
+      "slug": "bed1_f12_bed",
+      "mountType": "floor",
+      "groundMinYMm": 0.0,
+      "originMm": [
+        6430,
+        8430,
+        0
+      ],
+      "defaultRotDeg": 270,
+      "worldBboxMm": [
+        5650,
+        7420,
+        7210,
+        9440,
+        0,
+        1040
+      ],
+      "localBboxMm": [
+        -1010,
+        -780,
+        1010,
+        780,
+        0,
+        1040
+      ],
+      "origMeshes": 24,
+      "mergedMeshes": 8,
+      "triangles": 14184,
+      "expectedPoseZMm": 2,
+      "file": "items/bed1_f12_bed.glb",
+      "bytes": 2158836,
+      "sha256": "3190525ba78d6e5a5fe94d385ee1f8fef766dd78dca9fef459bd19134e40a766",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "bed1_f12_nightstand_e": {
+      "slug": "bed1_f12_nightstand_e",
+      "mountType": "floor",
+      "groundMinYMm": -0.0,
+      "originMm": [
+        7315,
+        9240,
+        0
+      ],
+      "defaultRotDeg": 270,
+      "worldBboxMm": [
+        7190,
+        9036,
+        7440,
+        9440,
+        -0.0,
+        644.8
+      ],
+      "localBboxMm": [
+        -200,
+        -125,
+        204,
+        125,
+        -0.0,
+        644.8
+      ],
+      "origMeshes": 16,
+      "mergedMeshes": 6,
+      "triangles": 1188,
+      "expectedPoseZMm": 2,
+      "file": "items/bed1_f12_nightstand_e.glb",
+      "bytes": 302932,
+      "sha256": "4532ff38f387415d30b56a2e677d4843efe12469d71d67b1f5dc14eecd252b06",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "bed1_f12_nightstand_w": {
+      "slug": "bed1_f12_nightstand_w",
+      "mountType": "floor",
+      "groundMinYMm": -0.0,
+      "originMm": [
+        5390,
+        9240,
+        0
+      ],
+      "defaultRotDeg": 270,
+      "worldBboxMm": [
+        5160,
+        9036,
+        5620,
+        9440,
+        -0.0,
+        860
+      ],
+      "localBboxMm": [
+        -200,
+        -230,
+        204,
+        230,
+        -0.0,
+        860
+      ],
+      "origMeshes": 13,
+      "mergedMeshes": 7,
+      "triangles": 1200,
+      "expectedPoseZMm": 2,
+      "file": "items/bed1_f12_nightstand_w.glb",
+      "bytes": 611208,
+      "sha256": "43c6d7f3926c7595d4f3d82a1386af32a190bcf6176aad15255cc735acb2bf82",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "bed1_f12_rug": {
+      "slug": "bed1_f12_rug",
+      "mountType": "rug",
+      "groundMinYMm": 5.0,
+      "originMm": [
+        6290,
+        8070,
+        0
+      ],
+      "defaultRotDeg": 0,
+      "worldBboxMm": [
+        5180,
+        7180,
+        7400,
+        8960,
+        5,
+        14
+      ],
+      "localBboxMm": [
+        -1110,
+        -890,
+        1110,
+        890,
+        5,
+        14
+      ],
+      "origMeshes": 2,
+      "mergedMeshes": 2,
+      "triangles": 2816,
+      "expectedPoseZMm": 0,
+      "file": "items/bed1_f12_rug.glb",
+      "bytes": 447544,
+      "sha256": "08b4c9d71137fe00f3a0bd3a8705ac290d1cad5f5a6a153c5372c5a59c55a267",
+      "worldMinZMm": 5.0,
+      "groundingStatus": "OK"
+    },
+    "bed2_c06b_console": {
+      "slug": "bed2_c06b_console",
+      "mountType": "floor",
+      "groundMinYMm": 0.0,
+      "originMm": [
+        2768,
+        8328,
+        0
+      ],
+      "defaultRotDeg": 180,
+      "worldBboxMm": [
+        2560,
+        8206,
+        2975,
+        8450,
+        0,
+        920
+      ],
+      "localBboxMm": [
+        -207,
+        -122,
+        208,
+        122,
+        0,
+        920
+      ],
+      "origMeshes": 13,
+      "mergedMeshes": 6,
+      "triangles": 768,
+      "expectedPoseZMm": 2,
+      "file": "items/bed2_c06b_console.glb",
+      "bytes": 262428,
+      "sha256": "d8b0f90ed9897f5a7881745b7436d0833180e104bf36311a704ec0af60099308",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "bed2_curtain_and_bridge": {
+      "slug": "bed2_curtain_and_bridge",
+      "mountType": "wall",
+      "groundMinYMm": 620.0,
+      "originMm": [
+        950,
+        6906,
+        0
+      ],
+      "defaultRotDeg": 90,
+      "worldBboxMm": [
+        105.6,
+        6766,
+        1680,
+        9458,
+        620,
+        2370
+      ],
+      "localBboxMm": [
+        -140,
+        -730,
+        2552,
+        844.4,
+        620,
+        2370
+      ],
+      "origMeshes": 16,
+      "mergedMeshes": 10,
+      "triangles": 2064,
+      "expectedPoseZMm": 0,
+      "file": "items/bed2_curtain_and_bridge.glb",
+      "bytes": 514948,
+      "sha256": "83186e6844ccd564830460fa6f32bf3ac5a58a94aa2b71f1e36976c11686a666",
+      "worldMinZMm": 620.0,
+      "groundingStatus": "OK"
+    },
+    "bed2_f13_bed": {
+      "slug": "bed2_f13_bed",
+      "mountType": "floor",
+      "groundMinYMm": -0.0,
+      "originMm": [
+        930,
+        8430,
+        0
+      ],
+      "defaultRotDeg": 270,
+      "worldBboxMm": [
+        150,
+        7420,
+        1710,
+        9440,
+        -0.0,
+        1020
+      ],
+      "localBboxMm": [
+        -1010,
+        -780,
+        1010,
+        780,
+        -0.0,
+        1020
+      ],
+      "origMeshes": 24,
+      "mergedMeshes": 8,
+      "triangles": 14184,
+      "expectedPoseZMm": 2,
+      "file": "items/bed2_f13_bed.glb",
+      "bytes": 2410192,
+      "sha256": "54e4c3b3af1d0c91c16b2213cd4bde7fc9a34950f5d5d19fe17f21dff0ccfd40",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "bed2_f13_nightstand": {
+      "slug": "bed2_f13_nightstand",
+      "mountType": "floor",
+      "groundMinYMm": -0.0,
+      "originMm": [
+        1910,
+        9240,
+        0
+      ],
+      "defaultRotDeg": 270,
+      "worldBboxMm": [
+        1710,
+        9036,
+        2110,
+        9440,
+        -0.0,
+        850
+      ],
+      "localBboxMm": [
+        -200,
+        -200,
+        204,
+        200,
+        -0.0,
+        850
+      ],
+      "origMeshes": 13,
+      "mergedMeshes": 7,
+      "triangles": 1072,
+      "expectedPoseZMm": 2,
+      "file": "items/bed2_f13_nightstand.glb",
+      "bytes": 598904,
+      "sha256": "83dd26e169096fc80d3ce8acd6d0795e46c88f2a731f5270df90afe60bfebd0f",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "bed2_f13_rug": {
+      "slug": "bed2_f13_rug",
+      "mountType": "rug",
+      "groundMinYMm": 5.0,
+      "originMm": [
+        1150,
+        8070,
+        0
+      ],
+      "defaultRotDeg": 0,
+      "worldBboxMm": [
+        180,
+        7180,
+        2120,
+        8960,
+        5,
+        14
+      ],
+      "localBboxMm": [
+        -970,
+        -890,
+        970,
+        890,
+        5,
+        14
+      ],
+      "origMeshes": 2,
+      "mergedMeshes": 2,
+      "triangles": 2816,
+      "expectedPoseZMm": 0,
+      "file": "items/bed2_f13_rug.glb",
+      "bytes": 447540,
+      "sha256": "5727cb6c0dbc3f0e6a46a40cf15d1792199903f9fad3da8ff1fc029b7f893249",
+      "worldMinZMm": 5.0,
+      "groundingStatus": "OK"
+    },
+    "desk_workstation_props": {
+      "slug": "desk_workstation_props",
+      "mountType": "tabletop",
+      "groundMinYMm": 0.0,
+      "originMm": [
+        6600,
+        9886,
+        750
+      ],
+      "defaultRotDeg": 90,
+      "worldBboxMm": [
+        5835,
+        9596,
+        7290,
+        10166,
+        750,
+        1250
+      ],
+      "localBboxMm": [
+        -290,
+        -690,
+        280,
+        765,
+        0,
+        500
+      ],
+      "origMeshes": 16,
+      "mergedMeshes": 12,
+      "triangles": 1400,
+      "expectedPoseZMm": 750,
+      "file": "items/desk_workstation_props.glb",
+      "bytes": 972508,
+      "sha256": "31fdf526c8ad34ceddc73f0e3c1082c35e8276b24e9827334a8601f003bbf426",
+      "worldMinZMm": 750.0,
+      "groundingStatus": "OK"
+    },
+    "dining_c02_niche_props": {
+      "slug": "dining_c02_niche_props",
+      "mountType": "tabletop",
+      "groundMinYMm": 4.0,
+      "originMm": [
+        2340,
+        172,
+        900
+      ],
+      "defaultRotDeg": 90,
+      "worldBboxMm": [
+        1460,
+        -13,
+        3220,
+        329,
+        904,
+        1274
+      ],
+      "localBboxMm": [
+        -185,
+        -880,
+        157,
+        880,
+        4,
+        374
+      ],
+      "origMeshes": 12,
+      "mergedMeshes": 7,
+      "triangles": 616,
+      "expectedPoseZMm": 900,
+      "file": "items/dining_c02_niche_props.glb",
+      "bytes": 261772,
+      "sha256": "15321cbad5a6124585f13a8aa8a49caa0a4832af1ab9bc32cf4d4991148f28fb",
+      "worldMinZMm": 904.0,
+      "groundingStatus": "OK"
+    },
+    "dining_chair_wishbone": {
+      "slug": "dining_chair_wishbone",
+      "mountType": "floor",
+      "groundMinYMm": 0.0,
+      "originMm": [
+        2000,
+        1130,
+        0
+      ],
+      "defaultRotDeg": 90,
+      "worldBboxMm": [
+        1749.9,
+        884,
+        2250.1,
+        1358.9,
+        -0.6,
+        793
+      ],
+      "localBboxMm": [
+        -246,
+        -250.1,
+        228.9,
+        250.1,
+        0,
+        793.2
+      ],
+      "origMeshes": 8,
+      "mergedMeshes": 2,
+      "triangles": 988,
+      "expectedPoseZMm": 2,
+      "file": "items/dining_chair_wishbone.glb",
+      "bytes": 319024,
+      "sha256": "b55245fa8c6513e0b56e6b3e1568772fb1fbe4ef9bca267808df2c68ca17b73e",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "dining_f01_table": {
+      "slug": "dining_f01_table",
+      "mountType": "floor",
+      "groundMinYMm": -0.0,
+      "originMm": [
+        2350,
+        1655,
+        0
+      ],
+      "defaultRotDeg": 90,
+      "worldBboxMm": [
+        1550,
+        1230,
+        3150,
+        2080,
+        -0.0,
+        997.7
+      ],
+      "localBboxMm": [
+        -425,
+        -800,
+        425,
+        800,
+        -0.0,
+        997.7
+      ],
+      "origMeshes": 22,
+      "mergedMeshes": 6,
+      "triangles": 3884,
+      "expectedPoseZMm": 2,
+      "file": "items/dining_f01_table.glb",
+      "bytes": 619248,
+      "sha256": "279ef9a2dd52e549058e82dd91a69f912a737376b9c18deb1d630c7e80a47627",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "dining_pendant": {
+      "slug": "dining_pendant",
+      "mountType": "ceiling",
+      "groundMinYMm": 1976.0,
+      "originMm": [
+        2350,
+        1655,
+        0
+      ],
+      "defaultRotDeg": 90,
+      "worldBboxMm": [
+        1910,
+        1603,
+        2790,
+        1707,
+        1976,
+        2695
+      ],
+      "localBboxMm": [
+        -52,
+        -440,
+        52,
+        440,
+        1976,
+        2695
+      ],
+      "origMeshes": 4,
+      "mergedMeshes": 3,
+      "triangles": 488,
+      "expectedPoseZMm": 0,
+      "file": "items/dining_pendant.glb",
+      "bytes": 232560,
+      "sha256": "5375ffe0733b1682ef73cd4344853cdae9457b1cc842f9ee476e426a2d2b02e9",
+      "worldMinZMm": 1976.0,
+      "groundingStatus": "OK"
+    },
+    "ergo_task_chair": {
+      "slug": "ergo_task_chair",
+      "mountType": "floor",
+      "groundMinYMm": 0.0,
+      "originMm": [
+        6600,
+        10540,
+        0
+      ],
+      "defaultRotDeg": 270,
+      "worldBboxMm": [
+        6319,
+        10271,
+        6881,
+        10846.1,
+        0.6,
+        1202
+      ],
+      "localBboxMm": [
+        -306.1,
+        -281,
+        269,
+        281,
+        0,
+        1201.4
+      ],
+      "origMeshes": 27,
+      "mergedMeshes": 3,
+      "triangles": 1324,
+      "expectedPoseZMm": 2,
+      "file": "items/ergo_task_chair.glb",
+      "bytes": 130176,
+      "sha256": "7a7ad426388db3b3cde620b851f5dd4ac94cfea22283f93dc9235e937282872f",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "foyer_c01a_props": {
+      "slug": "foyer_c01a_props",
+      "mountType": "wall",
+      "groundMinYMm": 4.0,
+      "originMm": [
+        4950,
+        1730,
+        0
+      ],
+      "defaultRotDeg": 270,
+      "worldBboxMm": [
+        4480,
+        1604.9,
+        5420,
+        1860,
+        4,
+        1152
+      ],
+      "localBboxMm": [
+        -130,
+        -470,
+        125.1,
+        470,
+        4,
+        1152
+      ],
+      "origMeshes": 10,
+      "mergedMeshes": 7,
+      "triangles": 704,
+      "expectedPoseZMm": 0,
+      "file": "items/foyer_c01a_props.glb",
+      "bytes": 849172,
+      "sha256": "6eef2df2bfd2a47d533e72eeee6db5fb28169c86211e30983fb2733551fb2250",
+      "worldMinZMm": 4.0,
+      "groundingStatus": "OK"
+    },
+    "foyer_c01b_bench_screen": {
+      "slug": "foyer_c01b_bench_screen",
+      "mountType": "floor",
+      "groundMinYMm": -0.0,
+      "originMm": [
+        3730,
+        141,
+        0
+      ],
+      "defaultRotDeg": 90,
+      "worldBboxMm": [
+        3440,
+        -39,
+        4020,
+        328,
+        -0.0,
+        2371
+      ],
+      "localBboxMm": [
+        -180,
+        -290,
+        187,
+        290,
+        -0.0,
+        2371
+      ],
+      "origMeshes": 17,
+      "mergedMeshes": 6,
+      "triangles": 2604,
+      "expectedPoseZMm": 2,
+      "file": "items/foyer_c01b_bench_screen.glb",
+      "bytes": 478132,
+      "sha256": "4b931c409d51bdb1e6e61ab8ffe1ea877bb89bb63bd601cbf0d1d14df4f0970f",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "foyer_c01c_mirror": {
+      "slug": "foyer_c01c_mirror",
+      "mountType": "wall",
+      "groundMinYMm": 280.0,
+      "originMm": [
+        5645,
+        1255,
+        0
+      ],
+      "defaultRotDeg": 180,
+      "worldBboxMm": [
+        5621,
+        990,
+        5676,
+        1520,
+        280,
+        2100
+      ],
+      "localBboxMm": [
+        -31,
+        -265,
+        24,
+        265,
+        280,
+        2100
+      ],
+      "origMeshes": 7,
+      "mergedMeshes": 3,
+      "triangles": 228,
+      "expectedPoseZMm": 0,
+      "file": "items/foyer_c01c_mirror.glb",
+      "bytes": 207628,
+      "sha256": "0468d5fce6865d170b0dc8ea7407cb7a73834575c243783334130c1ed3f0ce9c",
+      "worldMinZMm": 280.0,
+      "groundingStatus": "OK"
+    },
+    "kitchen_c07_overheads": {
+      "slug": "kitchen_c07_overheads",
+      "mountType": "wall",
+      "groundMinYMm": 1568.0,
+      "originMm": [
+        5752,
+        2415,
+        0
+      ],
+      "defaultRotDeg": 90,
+      "worldBboxMm": [
+        4384,
+        2115,
+        7120,
+        2715,
+        1568,
+        2360
+      ],
+      "localBboxMm": [
+        -300,
+        -1368,
+        300,
+        1368,
+        1568,
+        2360
+      ],
+      "origMeshes": 16,
+      "mergedMeshes": 4,
+      "triangles": 192,
+      "expectedPoseZMm": 0,
+      "file": "items/kitchen_c07_overheads.glb",
+      "bytes": 22764,
+      "sha256": "c9180fd3f61712998c60edcdbdf8106a207806f2355969bcef181e49685a44c3",
+      "worldMinZMm": 1568.0,
+      "groundingStatus": "OK"
+    },
+    "kitchen_counter_props": {
+      "slug": "kitchen_counter_props",
+      "mountType": "tabletop",
+      "groundMinYMm": 0.0,
+      "originMm": [
+        6100,
+        2590,
+        855
+      ],
+      "defaultRotDeg": 90,
+      "worldBboxMm": [
+        5740,
+        2440,
+        6460,
+        2740,
+        855,
+        1072
+      ],
+      "localBboxMm": [
+        -150,
+        -360,
+        150,
+        360,
+        0,
+        217
+      ],
+      "origMeshes": 3,
+      "mergedMeshes": 3,
+      "triangles": 392,
+      "expectedPoseZMm": 855,
+      "file": "items/kitchen_counter_props.glb",
+      "bytes": 236396,
+      "sha256": "0a0e6b81a56b9313c0aecaf170a29cf5c71205c5919394eb5325d75e3d632811",
+      "worldMinZMm": 855.0,
+      "groundingStatus": "OK"
+    },
+    "kitchen_f08_fridge": {
+      "slug": "kitchen_f08_fridge",
+      "mountType": "floor",
+      "groundMinYMm": 0.0,
+      "originMm": [
+        4867,
+        2461,
+        0
+      ],
+      "defaultRotDeg": 90,
+      "worldBboxMm": [
+        4452,
+        2161,
+        5282,
+        2763,
+        0,
+        1900
+      ],
+      "localBboxMm": [
+        -300,
+        -415,
+        302,
+        415,
+        0,
+        1900
+      ],
+      "origMeshes": 9,
+      "mergedMeshes": 4,
+      "triangles": 108,
+      "expectedPoseZMm": 2,
+      "file": "items/kitchen_f08_fridge.glb",
+      "bytes": 14644,
+      "sha256": "b22488cb2fe112e2b72e889e9a62119e2cc6ae54c729eb11695e16b70c115bf4",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "living_f03_sofa": {
+      "slug": "living_f03_sofa",
+      "mountType": "floor",
+      "groundMinYMm": -0.0,
+      "originMm": [
+        1970,
+        3925,
+        0
+      ],
+      "defaultRotDeg": 90,
+      "worldBboxMm": [
+        810,
+        3450,
+        3120,
+        4400,
+        -0.0,
+        812
+      ],
+      "localBboxMm": [
+        -475,
+        -1150,
+        475,
+        1160,
+        -0.0,
+        812
+      ],
+      "origMeshes": 20,
+      "mergedMeshes": 7,
+      "triangles": 9532,
+      "expectedPoseZMm": 2,
+      "file": "items/living_f03_sofa.glb",
+      "bytes": 1897960,
+      "sha256": "087f226a5b9e12d1c827e0f3523efddd2ef2d74167877e0b1592e99ccd81f41f",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "living_f04_coffee_table": {
+      "slug": "living_f04_coffee_table",
+      "mountType": "floor",
+      "groundMinYMm": 0.0,
+      "originMm": [
+        2030,
+        5080,
+        0
+      ],
+      "defaultRotDeg": 90,
+      "worldBboxMm": [
+        1480,
+        4820,
+        2580,
+        5340,
+        0,
+        509
+      ],
+      "localBboxMm": [
+        -260,
+        -550,
+        260,
+        550,
+        0,
+        509
+      ],
+      "origMeshes": 13,
+      "mergedMeshes": 8,
+      "triangles": 1368,
+      "expectedPoseZMm": 2,
+      "file": "items/living_f04_coffee_table.glb",
+      "bytes": 628304,
+      "sha256": "0b186fe921dccfbd0eb1b7920d60279c4f563f6159f4fbf6f1771ab7afd8af62",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "living_f04_rug": {
+      "slug": "living_f04_rug",
+      "mountType": "rug",
+      "groundMinYMm": 5.0,
+      "originMm": [
+        1980,
+        4850,
+        0
+      ],
+      "defaultRotDeg": 90,
+      "worldBboxMm": [
+        680,
+        3900,
+        3280,
+        5800,
+        5,
+        14
+      ],
+      "localBboxMm": [
+        -950,
+        -1300,
+        950,
+        1300,
+        5,
+        14
+      ],
+      "origMeshes": 2,
+      "mergedMeshes": 2,
+      "triangles": 2816,
+      "expectedPoseZMm": 0,
+      "file": "items/living_f04_rug.glb",
+      "bytes": 447552,
+      "sha256": "7b30074a21f7aac302a4a0870be2de598979f237ba69e6e9108727cbdb25a3c2",
+      "worldMinZMm": 5.0,
+      "groundingStatus": "OK"
+    },
+    "living_f05_lounge_chair": {
+      "slug": "living_f05_lounge_chair",
+      "mountType": "floor",
+      "groundMinYMm": 0.0,
+      "originMm": [
+        740,
+        5310,
+        0
+      ],
+      "defaultRotDeg": 90,
+      "worldBboxMm": [
+        434.6,
+        4997.2,
+        1045.4,
+        5595.2,
+        0,
+        796.7
+      ],
+      "localBboxMm": [
+        -312.8,
+        -305.4,
+        285.2,
+        305.4,
+        0,
+        796.7
+      ],
+      "origMeshes": 8,
+      "mergedMeshes": 2,
+      "triangles": 1476,
+      "expectedPoseZMm": 2,
+      "file": "items/living_f05_lounge_chair.glb",
+      "bytes": 612904,
+      "sha256": "50f5f9c9f51b40c6884d2379d52c32956850997799228b4f21716f23773b24cb",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "living_f05_side_table": {
+      "slug": "living_f05_side_table",
+      "mountType": "floor",
+      "groundMinYMm": -0.0,
+      "originMm": [
+        610,
+        3920,
+        0
+      ],
+      "defaultRotDeg": 0,
+      "worldBboxMm": [
+        401.5,
+        3710,
+        818.5,
+        4130,
+        -0.0,
+        560
+      ],
+      "localBboxMm": [
+        -208.5,
+        -210,
+        208.5,
+        210,
+        -0.0,
+        560
+      ],
+      "origMeshes": 3,
+      "mergedMeshes": 1,
+      "triangles": 240,
+      "expectedPoseZMm": 2,
+      "file": "items/living_f05_side_table.glb",
+      "bytes": 219784,
+      "sha256": "21b8fde570042531fc07c8231aae55901ad356a9fdce31cb5e8556be17b7c418",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "living_f06_tv_props": {
+      "slug": "living_f06_tv_props",
+      "mountType": "wall",
+      "groundMinYMm": 520.0,
+      "originMm": [
+        1850,
+        6378,
+        0
+      ],
+      "defaultRotDeg": 270,
+      "worldBboxMm": [
+        1023,
+        6360,
+        2707,
+        6558,
+        520,
+        1940
+      ],
+      "localBboxMm": [
+        -180,
+        -827,
+        18,
+        857,
+        520,
+        1940
+      ],
+      "origMeshes": 4,
+      "mergedMeshes": 3,
+      "triangles": 476,
+      "expectedPoseZMm": 0,
+      "file": "items/living_f06_tv_props.glb",
+      "bytes": 273248,
+      "sha256": "01d1b3eef95fb87b493a30627ab0ec0637f7a958d076ed4550cc9133f283c4ea",
+      "worldMinZMm": 520.0,
+      "groundingStatus": "OK"
+    },
+    "master_bay_and_art": {
+      "slug": "master_bay_and_art",
+      "mountType": "bay_sill",
+      "groundMinYMm": 602.0,
+      "originMm": [
+        7800,
+        11200,
+        0
+      ],
+      "defaultRotDeg": 180,
+      "worldBboxMm": [
+        5440,
+        9590,
+        8100,
+        13557,
+        602,
+        2270
+      ],
+      "localBboxMm": [
+        -300,
+        -2357,
+        2360,
+        1610,
+        602,
+        2270
+      ],
+      "origMeshes": 19,
+      "mergedMeshes": 12,
+      "triangles": 5000,
+      "expectedPoseZMm": 0,
+      "file": "items/master_bay_and_art.glb",
+      "bytes": 1382780,
+      "sha256": "54a59452767d37dfc6f2a670d4d7b5a0de37d1c1bc57e1544662f16f661bf404",
+      "worldMinZMm": 602.0,
+      "groundingStatus": "OK"
+    },
+    "master_f11_bed": {
+      "slug": "master_f11_bed",
+      "mountType": "floor",
+      "groundMinYMm": -0.0,
+      "originMm": [
+        5980,
+        12510,
+        0
+      ],
+      "defaultRotDeg": 270,
+      "worldBboxMm": [
+        5050,
+        11480,
+        6910,
+        13540,
+        -0.0,
+        1050
+      ],
+      "localBboxMm": [
+        -1030,
+        -930,
+        1030,
+        930,
+        -0.0,
+        1050
+      ],
+      "origMeshes": 24,
+      "mergedMeshes": 8,
+      "triangles": 14776,
+      "expectedPoseZMm": 2,
+      "file": "items/master_f11_bed.glb",
+      "bytes": 2444904,
+      "sha256": "bb2729341283710ce226baadfb2fa500b1a9964c0946969dfc0ee3ef4b2649b5",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "master_f11_nightstand_n": {
+      "slug": "master_f11_nightstand_n",
+      "mountType": "floor",
+      "groundMinYMm": -0.0,
+      "originMm": [
+        4790,
+        13310,
+        0
+      ],
+      "defaultRotDeg": 270,
+      "worldBboxMm": [
+        4560,
+        13096,
+        5020,
+        13520,
+        -0.0,
+        860
+      ],
+      "localBboxMm": [
+        -210,
+        -230,
+        214,
+        230,
+        -0.0,
+        860
+      ],
+      "origMeshes": 13,
+      "mergedMeshes": 7,
+      "triangles": 1236,
+      "expectedPoseZMm": 2,
+      "file": "items/master_f11_nightstand_n.glb",
+      "bytes": 614672,
+      "sha256": "2706a6c402d05ab3ff40753a9d03f85f51e4dc562e83eee2735c9b9adee8377b",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "master_f11_nightstand_s": {
+      "slug": "master_f11_nightstand_s",
+      "mountType": "floor",
+      "groundMinYMm": -0.0,
+      "originMm": [
+        7160,
+        13310,
+        0
+      ],
+      "defaultRotDeg": 270,
+      "worldBboxMm": [
+        6930,
+        13096,
+        7390,
+        13520,
+        -0.0,
+        659.2
+      ],
+      "localBboxMm": [
+        -210,
+        -230,
+        214,
+        230,
+        -0.0,
+        659.2
+      ],
+      "origMeshes": 22,
+      "mergedMeshes": 10,
+      "triangles": 1504,
+      "expectedPoseZMm": 2,
+      "file": "items/master_f11_nightstand_s.glb",
+      "bytes": 337300,
+      "sha256": "ab2adbd435133555df13a1b56d7f3f9b64bb05a2ead47aec5d686f069c49a9d7",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "master_f11_rug": {
+      "slug": "master_f11_rug",
+      "mountType": "rug",
+      "groundMinYMm": 5.0,
+      "originMm": [
+        5970,
+        12100,
+        0
+      ],
+      "defaultRotDeg": 0,
+      "worldBboxMm": [
+        4620,
+        11120,
+        7320,
+        13080,
+        5,
+        14
+      ],
+      "localBboxMm": [
+        -1350,
+        -980,
+        1350,
+        980,
+        5,
+        14
+      ],
+      "origMeshes": 2,
+      "mergedMeshes": 2,
+      "triangles": 2816,
+      "expectedPoseZMm": 0,
+      "file": "items/master_f11_rug.glb",
+      "bytes": 447552,
+      "sha256": "fa37c46a0781f440d49f0b671cdca022f8c94ae04ce34d605da448e1d031614c",
+      "worldMinZMm": 5.0,
+      "groundingStatus": "OK"
+    },
+    "plant_tall_palm": {
+      "slug": "plant_tall_palm",
+      "mountType": "floor",
+      "groundMinYMm": 0.0,
+      "originMm": [
+        0,
+        0,
+        0
+      ],
+      "defaultRotDeg": 0,
+      "worldBboxMm": [
+        -261.8,
+        -264.7,
+        265.5,
+        263.2,
+        0,
+        1640.7
+      ],
+      "localBboxMm": [
+        -239.5,
+        -237.5,
+        235.8,
+        238.4,
+        0,
+        1640.7
+      ],
+      "origMeshes": 46,
+      "mergedMeshes": 4,
+      "triangles": 1812,
+      "expectedPoseZMm": 2,
+      "file": "items/plant_tall_palm.glb",
+      "bytes": 484564,
+      "sha256": "00346b69aa057679ac1a9501ff9a28cc36a4c634bba86ada9ed70c92d48ad09b",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "servbalc_c09_utility_cab": {
+      "slug": "servbalc_c09_utility_cab",
+      "mountType": "floor",
+      "groundMinYMm": 0.0,
+      "originMm": [
+        8890,
+        3050,
+        0
+      ],
+      "defaultRotDeg": 180,
+      "worldBboxMm": [
+        8620,
+        2760,
+        9160,
+        3340,
+        0,
+        2120
+      ],
+      "localBboxMm": [
+        -270,
+        -290,
+        270,
+        290,
+        0,
+        2120
+      ],
+      "origMeshes": 12,
+      "mergedMeshes": 4,
+      "triangles": 144,
+      "expectedPoseZMm": 2,
+      "file": "items/servbalc_c09_utility_cab.glb",
+      "bytes": 18136,
+      "sha256": "609e73aa225efcb9694f504a734a4037539f03daa68f908a771a20b33e3f7882",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "servbalc_drying_rack": {
+      "slug": "servbalc_drying_rack",
+      "mountType": "ceiling",
+      "groundMinYMm": 2210.0,
+      "originMm": [
+        8470,
+        3020,
+        0
+      ],
+      "defaultRotDeg": 0,
+      "worldBboxMm": [
+        7920,
+        2892,
+        9020,
+        3148,
+        2210,
+        2325
+      ],
+      "localBboxMm": [
+        -550,
+        -128,
+        550,
+        128,
+        2210,
+        2325
+      ],
+      "origMeshes": 3,
+      "mergedMeshes": 2,
+      "triangles": 36,
+      "expectedPoseZMm": 0,
+      "file": "items/servbalc_drying_rack.glb",
+      "bytes": 5700,
+      "sha256": "5911503a0235053d6f500f66f437383d58dd55d8b093e24890e90154c71dec33",
+      "worldMinZMm": 2210.0,
+      "groundingStatus": "OK"
+    },
+    "servbalc_f09_washer_dryer": {
+      "slug": "servbalc_f09_washer_dryer",
+      "mountType": "floor",
+      "groundMinYMm": 0.0,
+      "originMm": [
+        8850,
+        3670,
+        0
+      ],
+      "defaultRotDeg": 180,
+      "worldBboxMm": [
+        8519.5,
+        3360,
+        9160,
+        3980,
+        0,
+        1720
+      ],
+      "localBboxMm": [
+        -310,
+        -310,
+        330.5,
+        310,
+        0,
+        1720
+      ],
+      "origMeshes": 5,
+      "mergedMeshes": 3,
+      "triangles": 228,
+      "expectedPoseZMm": 2,
+      "file": "items/servbalc_f09_washer_dryer.glb",
+      "bytes": 211772,
+      "sha256": "8b1f1590ebb37a80d2a6d9c571126d34ba53a235a33548a29a128d69ab225284",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "study_curtain_and_art": {
+      "slug": "study_curtain_and_art",
+      "mountType": "wall",
+      "groundMinYMm": 620.0,
+      "originMm": [
+        148,
+        10610,
+        0
+      ],
+      "defaultRotDeg": 0,
+      "worldBboxMm": [
+        105.6,
+        9660,
+        1550,
+        11757,
+        620,
+        2358
+      ],
+      "localBboxMm": [
+        -42.4,
+        -950,
+        1402,
+        1147,
+        620,
+        2358
+      ],
+      "origMeshes": 8,
+      "mergedMeshes": 5,
+      "triangles": 1968,
+      "expectedPoseZMm": 0,
+      "file": "items/study_curtain_and_art.glb",
+      "bytes": 490608,
+      "sha256": "701ee814505c15ec2d6be935466393a8480feb857e6b2c3fab2407fd78cfc26c",
+      "worldMinZMm": 620.0,
+      "groundingStatus": "OK"
+    },
+    "study_f14_sofabed_folded": {
+      "slug": "study_f14_sofabed_folded",
+      "mountType": "floor",
+      "groundMinYMm": -0.0,
+      "originMm": [
+        1170,
+        11320,
+        0
+      ],
+      "defaultRotDeg": 270,
+      "worldBboxMm": [
+        220,
+        10900,
+        2120,
+        11740,
+        -0.0,
+        767.8
+      ],
+      "localBboxMm": [
+        -420,
+        -950,
+        420,
+        950,
+        -0.0,
+        767.8
+      ],
+      "origMeshes": 16,
+      "mergedMeshes": 4,
+      "triangles": 7456,
+      "expectedPoseZMm": 2,
+      "file": "items/study_f14_sofabed_folded.glb",
+      "bytes": 1280132,
+      "sha256": "bc8c15d136dd50c5329d34ab3ce59896bf4c3c8be2a8e91f0dd6efdb43f9d9f3",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "study_f14_sofabed_unfolded": {
+      "slug": "study_f14_sofabed_unfolded",
+      "mountType": "floor",
+      "groundMinYMm": -0.0,
+      "originMm": [
+        1170,
+        11020,
+        0
+      ],
+      "defaultRotDeg": 270,
+      "worldBboxMm": [
+        220,
+        10300,
+        2120,
+        11740,
+        -0.0,
+        758
+      ],
+      "localBboxMm": [
+        -720,
+        -950,
+        720,
+        950,
+        -0.0,
+        758
+      ],
+      "origMeshes": 18,
+      "mergedMeshes": 6,
+      "triangles": 8252,
+      "expectedPoseZMm": 2,
+      "file": "items/study_f14_sofabed_unfolded.glb",
+      "bytes": 1444284,
+      "sha256": "651904b32f094f16bbd85edc784661982834a6c2ffe9fac6ac03289737ea83e2",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    }
+  }
+}

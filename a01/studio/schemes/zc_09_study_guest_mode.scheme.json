@@ -1,0 +1,323 @@
+{
+  "schemaVersion": "a01.scheme.v1",
+  "schemeId": "zc_09_study_guest_mode",
+  "name": "ZCC-09 · 书房客房模式展开与吊柜客用分格（Round-2 验证）",
+  "description": "展开沙发床至 1440mm 客床态，工学椅移泊至 (2040,9880,rot=0)，F-14 吊柜拆分客用分格；Round-2 验证 RULE-A04 东侧 555mm 通道可达（newBlockerCount=0），guest_stay 诚实报告 79mm 床桌前距 + 555mm 侧向通道",
+  "status": "candidate",
+  "createdAtUtc": "2026-11-26T16:11:23.149Z",
+  "updatedAtUtc": "2026-11-26T16:11:23.149Z",
+  "author": "ai",
+  "tags": [
+    "zcc",
+    "zc_09",
+    "dual_mode",
+    "study",
+    "round2"
+  ],
+  "renovationState": "confirmed_open_balcony",
+  "baselineDigest": "5f70f22a0255c891",
+  "schemeDigest": "8a71e25214733a3b",
+  "diff": {
+    "addedCabinets": {},
+    "modifiedCabinets": {
+      "cabinet:F-14": {
+        "id": "cabinet:F-14",
+        "legacyCode": "F-14",
+        "name": "书房 1.56m 实木书桌与悬空书柜组合",
+        "roomId": "room:study",
+        "pose": {
+          "xMm": 1000,
+          "yMm": 9896,
+          "zMm": 0,
+          "rotDeg": 90
+        },
+        "widthAnchor": "center",
+        "depthAnchor": "back",
+        "totalWidthMm": 1560,
+        "primaryDepthMm": 650,
+        "totalHeightMm": 2366,
+        "fillersMm": {
+          "left": 0,
+          "right": 0,
+          "top": 0
+        },
+        "cutouts": [],
+        "modules": [
+          {
+            "id": "mod_f14_desk",
+            "code": "F-14-DESK",
+            "name": "1.56m 白蜡木书桌",
+            "kind": "desk_module",
+            "localPose": {
+              "dxMm": 0,
+              "dyMm": 0,
+              "dzMm": 0,
+              "localRotDeg": 0
+            },
+            "widthMm": 1560,
+            "widthConstraint": {
+              "mode": "proportional",
+              "minMm": 1100,
+              "maxMm": 1900
+            },
+            "depthMm": 650,
+            "heightMm": 750,
+            "carcass": {
+              "sideThickMm": 36,
+              "topBotThickMm": 32,
+              "backThickMm": 0,
+              "backRecessMm": 55,
+              "toeKickMm": 0,
+              "edgeBandingMm": 0,
+              "bodyMaterialId": "mat:wood_ash"
+            },
+            "front": {
+              "motion": "open",
+              "maxOpenAngleDeg": 0,
+              "openRatio": 0,
+              "materialId": "mat:wood_ash",
+              "handleStyle": "j_pull",
+              "handleProtrusionMm": 0,
+              "hingeSpec": {
+                "modelLabel": "110° 全盖阻尼铰链 (标准基准)",
+                "doorThickMm": 18,
+                "hingeCupOffsetMm": 22,
+                "innerPivotInsetMm": 4,
+                "innerDrawerClearanceMm": 28
+              }
+            },
+            "interior": {
+              "kind": "leaf",
+              "id": "lf_f14_knee",
+              "role": "desk_knee",
+              "label": "书房双人/单人腿部净空区",
+              "components": [
+                {
+                  "id": "cmp_f14_top",
+                  "kind": "desk_top",
+                  "label": "FAS白蜡木桌面(32mm)",
+                  "materialId": "mat:wood_ash"
+                },
+                {
+                  "id": "cmp_f14_leg",
+                  "kind": "desk_leg",
+                  "label": "哑光黑钢双框桌架",
+                  "materialId": "mat:metal_black"
+                }
+              ]
+            }
+          },
+          {
+            "id": "mod_f14_hutch",
+            "code": "F-14-HUTCH",
+            "name": "书房悬空书柜吊柜",
+            "kind": "overhead_module",
+            "localPose": {
+              "dxMm": -161,
+              "dyMm": -2,
+              "dzMm": 1420,
+              "localRotDeg": 0
+            },
+            "widthMm": 1556,
+            "widthConstraint": {
+              "mode": "proportional",
+              "minMm": 1100,
+              "maxMm": 1900
+            },
+            "widthLinkedToModuleId": "mod_f14_desk",
+            "depthMm": 320,
+            "heightMm": 946,
+            "carcass": {
+              "sideThickMm": 18,
+              "topBotThickMm": 18,
+              "backThickMm": 9,
+              "backRecessMm": 18,
+              "toeKickMm": 0,
+              "edgeBandingMm": 1.5,
+              "bodyMaterialId": "mat:cab_body_warm"
+            },
+            "front": {
+              "motion": "double_hinged",
+              "maxOpenAngleDeg": 105,
+              "openRatio": 0,
+              "materialId": "mat:cab_matte_white",
+              "handleStyle": "push_rebound",
+              "handleProtrusionMm": 0,
+              "hingeSpec": {
+                "modelLabel": "110° 全盖阻尼铰链 (标准基准)",
+                "doorThickMm": 18,
+                "hingeCupOffsetMm": 22,
+                "innerPivotInsetMm": 4,
+                "innerDrawerClearanceMm": 28
+              }
+            },
+            "interior": {
+              "kind": "split",
+              "id": "f14_hutch_vsplit",
+              "axis": "vertical",
+              "children": [
+                {
+                  "id": "f14_hutch_col_l",
+                  "sizeMm": 753,
+                  "locked": false,
+                  "minMm": 450,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "f14_hutch_l_lf_vitrine",
+                    "role": "open_niche",
+                    "label": "发光层板展示/书格区",
+                    "components": [
+                      {
+                        "id": "f14_hutch_l_sh",
+                        "kind": "shelf",
+                        "label": "展示层板×2",
+                        "shelfCount": 2,
+                        "adjustable": true,
+                        "materialId": "mat:wood_oak"
+                      },
+                      {
+                        "id": "f14_hutch_l_led",
+                        "kind": "led_strip",
+                        "label": "3000K层板暖光灯带",
+                        "ledKelvin": 3000,
+                        "materialId": "mat:led_3000k"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "f14_hutch_col_r",
+                  "sizeMm": 753,
+                  "locked": false,
+                  "minMm": 450,
+                  "node": {
+                    "kind": "split",
+                    "id": "sp_51639",
+                    "axis": "horizontal",
+                    "children": [
+                      {
+                        "id": "ch_51639_a",
+                        "sizeMm": 400,
+                        "locked": false,
+                        "minMm": 180,
+                        "node": {
+                          "kind": "leaf",
+                          "id": "f14_hutch_r_lf_vitrine_a",
+                          "role": "shelf_stack",
+                          "label": "活动层板叠衣区",
+                          "components": [
+                            {
+                              "id": "sh_f14_hutch_r_lf_vitrine_a",
+                              "kind": "shelf",
+                              "label": "活动层板×2",
+                              "shelfCount": 2,
+                              "adjustable": true
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "id": "ch_51639_b",
+                        "sizeMm": 400,
+                        "locked": false,
+                        "minMm": 180,
+                        "node": {
+                          "kind": "leaf",
+                          "id": "f14_hutch_r_lf_vitrine_b",
+                          "role": "luggage_bay",
+                          "label": "换季被褥/28寸行李箱仓",
+                          "components": []
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "removedCabinetIds": [],
+    "addedFurniture": {},
+    "modifiedFurniture": {
+      "furniture:F-14.chair": {
+        "id": "furniture:F-14.chair",
+        "name": "书房人体工学网布转椅",
+        "shortName": "书房工学椅",
+        "roomId": "room:study",
+        "category": "seating",
+        "mountType": "floor",
+        "glbSlug": "ergo_task_chair",
+        "pose": {
+          "xMm": 2040,
+          "yMm": 9880,
+          "zMm": 2,
+          "rotDeg": 0
+        },
+        "dims": {
+          "widthMm": 620,
+          "depthMm": 600,
+          "heightMm": 1180
+        },
+        "skirtingOffsetMm": 12,
+        "wallSnapEnabled": false,
+        "locked": false,
+        "visible": true,
+        "ergonomicNote": "当书房折叠沙发床展开为客床时，可将工学椅推入桌下或移至东侧空位。"
+      },
+      "furniture:F-14.sofabed": {
+        "id": "furniture:F-14.sofabed",
+        "name": "书房 1.9m 燕麦亚麻推拉折叠沙发床",
+        "shortName": "折叠沙发床",
+        "roomId": "room:study",
+        "category": "bed",
+        "mountType": "floor",
+        "glbSlug": "study_f14_sofabed_folded",
+        "unfoldedGlbSlug": "study_f14_sofabed_unfolded",
+        "pose": {
+          "xMm": 1080,
+          "yMm": 11320,
+          "zMm": 2,
+          "rotDeg": 270
+        },
+        "dims": {
+          "widthMm": 1900,
+          "depthMm": 840,
+          "heightMm": 760
+        },
+        "unfoldedDims": {
+          "widthMm": 1900,
+          "depthMm": 1440,
+          "heightMm": 760,
+          "forwardShiftMm": 300
+        },
+        "stateVariant": "unfolded",
+        "skirtingOffsetMm": 12,
+        "wallSnapEnabled": true,
+        "locked": false,
+        "visible": true,
+        "ergonomicNote": "支持一键切换「日常沙发态 (深840mm)」与「展开客床态 (深1440mm)」实时验证书房碰撞！注意背墙 [1950,11761] 插座被靠背遮挡。"
+      }
+    },
+    "removedFurnitureIds": [],
+    "materialOverrides": {},
+    "definitionMaterials": {},
+    "customGroups": {}
+  },
+  "metadata": {
+    "changedEntityIds": [
+      "cabinet:F-14",
+      "furniture:F-14.chair",
+      "furniture:F-14.sofabed"
+    ],
+    "toolCallCount": 0,
+    "notes": [],
+    "validationSummary": {
+      "blockerCount": 1,
+      "warningCount": 13,
+      "hardGatePassed": false,
+      "readinessLevel": "GEOMETRY_VERIFIED"
+    }
+  }
+}

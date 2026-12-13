@@ -1,0 +1,1215 @@
+{
+  "schemaVersion": "a01.component_cache.v2",
+  "generatorVersion": "a01.modular.v2.0",
+  "updatedAtUtc": "2026-12-12T07:29:23.163503+00:00",
+  "components": {
+    "architecture_json": {
+      "kind": "architecture_json",
+      "definitionVersion": "1.6.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "bbe8adb44285a6cdffb333cea605ec197fedce56715fdf00ea04488720c53ea0",
+      "dependentFiles": [
+        "a01/v2/unit_v2.json",
+        "design_config/dimensions_and_tolerances.json",
+        "outputs_3d/src_2026/08b_mep_details.js",
+        "tools/modular_scene_cache.py",
+        "audit/finish_spec.json",
+        "audit/site_measure_20261128_v4.json",
+        "tools/apply_a01_ceiling_evidence.py",
+        "tools/apply_a01_mep_evidence.py"
+      ],
+      "dependentArchitectureIds": [
+        "beam:sd_balcony_header",
+        "opening:SD_BALCONY",
+        "wall:*",
+        "room:*",
+        "fixture:mbath_*",
+        "fixture:gbath_*"
+      ],
+      "inputHash": "0bcedcf6e5280ab2072395bd832eec69b79560ad51c1e5817c8cabd6d1af5023",
+      "outputs": [
+        "studio_app/public/assets/full_a01/full_architecture.json"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/full_architecture.json": "1438fb13d743bb3929b8bd6e0c59e1868814c1cc42024424f8a80783fbdaeb4f"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-12T07:29:23.154556+00:00"
+    },
+    "balc_dehumidifier": {
+      "kind": "item_glb",
+      "definitionVersion": "1.1.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "d08f244b65dbb16cd776b5a8ff16a04b660386d31c7ae98857d59baacfdd8eec",
+      "dependentFiles": [
+        "outputs_3d/src_2026/09b_furn_helpers.js",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "room:landscape_balcony"
+      ],
+      "inputHash": "f603f55421814230df9a703413f1bdd749315495a63a9de1cc037a0060df6bf2",
+      "outputs": [
+        "studio_app/public/assets/full_a01/items/balc_dehumidifier.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/items/balc_dehumidifier.glb": "21013a36a3ff65f6e9c3dc2fdd1769ed86fc4705d868907570223b838d292fec"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T06:38:24.486664+00:00"
+    },
+    "balc_robot_vac": {
+      "kind": "item_glb",
+      "definitionVersion": "1.1.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "8697d9238965c7479e91356e35e64820030c80be4623f637a6b6b699dc3cd42f",
+      "dependentFiles": [
+        "outputs_3d/src_2026/09b_furn_helpers.js",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "room:landscape_balcony",
+        "opening:SD_BALCONY"
+      ],
+      "inputHash": "f0fa445d25724cfec685294b874b5975956d94cf4b0608f31251d23e539b830d",
+      "outputs": [
+        "studio_app/public/assets/full_a01/items/balc_robot_vac.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/items/balc_robot_vac.glb": "8cb963f7fd98bd5ff8da76d8d6fba0e52aac68efab969367f0e21c3e33687efa"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T06:38:24.486664+00:00"
+    },
+    "bed1_f12_rug": {
+      "kind": "item_glb",
+      "definitionVersion": "1.1.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "c2ef4452e1b089ccb8fd7905a87320988a941b1c300fdacc6c86b5347d19ec21",
+      "dependentFiles": [
+        "outputs_3d/src_2026/09b_furn_helpers.js",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "room:bedroom1"
+      ],
+      "inputHash": "e5bdad10b4a800c11715880773fd9de9d910a220ef1fb9245b45707f8215140f",
+      "outputs": [
+        "studio_app/public/assets/full_a01/items/bed1_f12_rug.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/items/bed1_f12_rug.glb": "08b4c9d71137fe00f3a0bd3a8705ac290d1cad5f5a6a153c5372c5a59c55a267"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T06:38:24.486664+00:00"
+    },
+    "bed2_f13_rug": {
+      "kind": "item_glb",
+      "definitionVersion": "1.1.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "bef05112a8699a9caca3e8c3b4a265d972864801faf8869d6f01c445b6a5c08d",
+      "dependentFiles": [
+        "outputs_3d/src_2026/09b_furn_helpers.js",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "room:bedroom2"
+      ],
+      "inputHash": "ce73f3488a905a8f929d822a7b9967b7a212d0007dff2bf60f8933b6e7728a33",
+      "outputs": [
+        "studio_app/public/assets/full_a01/items/bed2_f13_rug.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/items/bed2_f13_rug.glb": "5727cb6c0dbc3f0e6a46a40cf15d1792199903f9fad3da8ff1fc029b7f893249"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T06:38:24.486664+00:00"
+    },
+    "dining_chair_wishbone": {
+      "kind": "item_glb",
+      "definitionVersion": "1.1.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "e7e3e72f26da3e7b345e23888f3fea0480faa7a131b47bda9a390305bfe33cd4",
+      "dependentFiles": [
+        "outputs_3d/src_2026/09b_furn_helpers.js",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "room:living_dining"
+      ],
+      "inputHash": "0c4501740c2236dd3cf1a80b0fc736e339632085447fb2c5c4a57c2d9e7a1de3",
+      "outputs": [
+        "studio_app/public/assets/full_a01/items/dining_chair_wishbone.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/items/dining_chair_wishbone.glb": "b55245fa8c6513e0b56e6b3e1568772fb1fbe4ef9bca267808df2c68ca17b73e"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T06:38:24.486664+00:00"
+    },
+    "ergo_task_chair": {
+      "kind": "item_glb",
+      "definitionVersion": "1.1.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "ec093681e9c29cac56d8732355c8e8a118541ee67f9e07b47c6bf475df4342cf",
+      "dependentFiles": [
+        "outputs_3d/src_2026/09b_furn_helpers.js",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "room:master_bedroom",
+        "room:study"
+      ],
+      "inputHash": "c8bb63e81fa4d34f08345ddb1c3822d02eb7be548516c7f2287000339f5c6aca",
+      "outputs": [
+        "studio_app/public/assets/full_a01/items/ergo_task_chair.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/items/ergo_task_chair.glb": "7a7ad426388db3b3cde620b851f5dd4ac94cfea22283f93dc9235e937282872f"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T06:38:24.486664+00:00"
+    },
+    "living_f04_rug": {
+      "kind": "item_glb",
+      "definitionVersion": "1.1.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "fdb27d2a8454162fe96c5ae46f881946885cbf902d5a243a2e9299ed1e78c076",
+      "dependentFiles": [
+        "outputs_3d/src_2026/09b_furn_helpers.js",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "room:living_dining"
+      ],
+      "inputHash": "5d84174d6dd428053f9bfd8e763d1f34e0871d457471fc7164ddb13e1f2c2b98",
+      "outputs": [
+        "studio_app/public/assets/full_a01/items/living_f04_rug.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/items/living_f04_rug.glb": "7b30074a21f7aac302a4a0870be2de598979f237ba69e6e9108727cbdb25a3c2"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T06:38:24.486664+00:00"
+    },
+    "master_f11_rug": {
+      "kind": "item_glb",
+      "definitionVersion": "1.1.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "748b7d040c4259437790b8d95d4cb817ed7a59cfe0de579246b289f53fda182d",
+      "dependentFiles": [
+        "outputs_3d/src_2026/09b_furn_helpers.js",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "room:master_bedroom"
+      ],
+      "inputHash": "18388da65ac77f5315a3f627e82d283935d059968c3528bb60556cc19cc220f6",
+      "outputs": [
+        "studio_app/public/assets/full_a01/items/master_f11_rug.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/items/master_f11_rug.glb": "fa37c46a0781f440d49f0b671cdca022f8c94ae04ce34d605da448e1d031614c"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T06:38:24.486664+00:00"
+    },
+    "textures": {
+      "kind": "textures",
+      "definitionVersion": "1.0.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "b49914ea6a777f017115e589ef871ca3f1b350480ce064e4ed37b89b48f1a82a",
+      "dependentFiles": [
+        "a01/photoreal/textures/*"
+      ],
+      "dependentArchitectureIds": [],
+      "inputHash": "04a362d91b1d4957ca89d60ea5073f7fa1c06694e121c1cd0eacab9e4ab2893d",
+      "outputs": [
+        "studio_app/public/assets/textures/berber_rug_albedo.jpg",
+        "studio_app/public/assets/textures/berber_rug_normal.jpg",
+        "studio_app/public/assets/textures/berber_rug_roughness.jpg",
+        "studio_app/public/assets/textures/boucle_linen_albedo.jpg",
+        "studio_app/public/assets/textures/boucle_linen_normal.jpg",
+        "studio_app/public/assets/textures/boucle_linen_roughness.jpg",
+        "studio_app/public/assets/textures/brushed_metal_albedo.jpg",
+        "studio_app/public/assets/textures/brushed_metal_normal.jpg",
+        "studio_app/public/assets/textures/brushed_metal_roughness.jpg",
+        "studio_app/public/assets/textures/calacatta_tile_albedo.jpg",
+        "studio_app/public/assets/textures/calacatta_tile_normal.jpg",
+        "studio_app/public/assets/textures/calacatta_tile_roughness.jpg",
+        "studio_app/public/assets/textures/dark_marble_tile_albedo.jpg",
+        "studio_app/public/assets/textures/dark_marble_tile_normal.jpg",
+        "studio_app/public/assets/textures/dark_marble_tile_roughness.jpg",
+        "studio_app/public/assets/textures/ext_stone_paint_albedo.jpg",
+        "studio_app/public/assets/textures/ext_stone_paint_normal.jpg",
+        "studio_app/public/assets/textures/ext_stone_paint_roughness.jpg",
+        "studio_app/public/assets/textures/manifest.json",
+        "studio_app/public/assets/textures/oak_plank_floor_albedo.jpg",
+        "studio_app/public/assets/textures/oak_plank_floor_normal.jpg",
+        "studio_app/public/assets/textures/oak_plank_floor_roughness.jpg",
+        "studio_app/public/assets/textures/wall_eggshell_albedo.jpg",
+        "studio_app/public/assets/textures/wall_eggshell_normal.jpg",
+        "studio_app/public/assets/textures/wall_eggshell_roughness.jpg",
+        "studio_app/public/assets/textures/walnut_champagne_albedo.jpg",
+        "studio_app/public/assets/textures/walnut_champagne_normal.jpg",
+        "studio_app/public/assets/textures/walnut_champagne_roughness.jpg"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/textures/berber_rug_albedo.jpg": "08c45df4ae067c2858ac0e3dd752f375149d4edbae3599d0829e4971554198f8",
+        "studio_app/public/assets/textures/berber_rug_normal.jpg": "ef17e8ebadc16368a4c3ef5d40662355318fcd1b81ee75d08053eb3fe4675c56",
+        "studio_app/public/assets/textures/berber_rug_roughness.jpg": "ee01323f46512db214d470ee8a3c06c2f19a3820caa8a40e9a82d48419d97230",
+        "studio_app/public/assets/textures/boucle_linen_albedo.jpg": "ef8a65c14086661431709f6522dd2312ab4ffaa877f8a1321dbc0198cd74de08",
+        "studio_app/public/assets/textures/boucle_linen_normal.jpg": "bea6cef3a702a3ef49d8eebdf6f492adacafaf996128b989544c2f1084bfe42d",
+        "studio_app/public/assets/textures/boucle_linen_roughness.jpg": "b7b087c90f406955f5b07204c92e6f62c5ffaa03d470152f3ca64d17f7355d5f",
+        "studio_app/public/assets/textures/brushed_metal_albedo.jpg": "102f1a93f8168d4c58a95fcaafaa77e5b7ee93e2c0a546b423c4517037e9ae93",
+        "studio_app/public/assets/textures/brushed_metal_normal.jpg": "1148aeec6b8f919f22d81798186b00c37c67402f7e50c552a92d2c5af91e50d3",
+        "studio_app/public/assets/textures/brushed_metal_roughness.jpg": "dc21daf8802c0820c2767a0db820861a3953a4bc7d7e93f429d51371847c0960",
+        "studio_app/public/assets/textures/calacatta_tile_albedo.jpg": "d869b8c3feb2cf5197c21389164fcd6d62ce1f258356dd58b542c1911415af17",
+        "studio_app/public/assets/textures/calacatta_tile_normal.jpg": "143498f66d4cf36d289b1800bae67c5c0fc8fba9d81ef8b4a58d99aacab43f36",
+        "studio_app/public/assets/textures/calacatta_tile_roughness.jpg": "22b8bc76fbb8448924f755226ab89df52b0aff8fa990529f4097912580fe6f79",
+        "studio_app/public/assets/textures/dark_marble_tile_albedo.jpg": "a75b36a25c8c628e7855398506df62e502d0893c7d4053f458900ce874d35a59",
+        "studio_app/public/assets/textures/dark_marble_tile_normal.jpg": "b709b779fc70d9d62742f136327f6bb5b1c4e8ed78f40591068f5744e4a4ae5e",
+        "studio_app/public/assets/textures/dark_marble_tile_roughness.jpg": "8e149937062eed815a177491ba5b24ab0c2b0d57f3ab8a079d393495171e0e4a",
+        "studio_app/public/assets/textures/ext_stone_paint_albedo.jpg": "02170773cf058354c082a7c8bb51c471b51ba7c76efbd63c3a32d1a4ccccfb5c",
+        "studio_app/public/assets/textures/ext_stone_paint_normal.jpg": "60d188bc9c34ce680457d3ac8fc185eeaea9becb0f9b214eee9e3e0ec30f9af1",
+        "studio_app/public/assets/textures/ext_stone_paint_roughness.jpg": "7bd4f6311b744dd025b087ddab49e100f792403469590929ab2d1971e5a057ff",
+        "studio_app/public/assets/textures/manifest.json": "e8bab67fdaa7a2535b2ed4d279028e690b1ff340dfe938ae5d74677d24307e09",
+        "studio_app/public/assets/textures/oak_plank_floor_albedo.jpg": "b6342535c1e5cf9aefd6aaf08177083682402967f6dd113832f26e9f6f6b85cc",
+        "studio_app/public/assets/textures/oak_plank_floor_normal.jpg": "b2f20c831a5180ac6521997f8450adf6cdf3132a38db37d8b85927dd6b35d305",
+        "studio_app/public/assets/textures/oak_plank_floor_roughness.jpg": "67aa32a8baa7b4704483faa5018c6adaa53719bc7834542ca11659cc7bd56edb",
+        "studio_app/public/assets/textures/wall_eggshell_albedo.jpg": "247035e458d83fc4d236e053baf9665a352ae7c4cc8bc4f974b5f8a38e55c50e",
+        "studio_app/public/assets/textures/wall_eggshell_normal.jpg": "21b677921e2ffb9184ed6232495e685a8455954e820565c242b56300b7abadf6",
+        "studio_app/public/assets/textures/wall_eggshell_roughness.jpg": "bdfea68a349986e4bd6ed7162e815fdbc973cdb71a833abac11fdb090a01822c",
+        "studio_app/public/assets/textures/walnut_champagne_albedo.jpg": "e8a0325ee4abdaefe513ba7a32e65eb7143cde568aa4053aa581739282d9b841",
+        "studio_app/public/assets/textures/walnut_champagne_normal.jpg": "c6c28580d85d12dd5a65363fcb291b18fe39429947320f6b18c136a0e99186b4",
+        "studio_app/public/assets/textures/walnut_champagne_roughness.jpg": "1c9f343725839961c9469a6ecd1898e3a74a87d1360b28f72296fb1316b38df5"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T10:22:21.991957+00:00"
+    },
+    "hard_shell": {
+      "kind": "hard_shell",
+      "definitionVersion": "1.0.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "3fcd13b60592463cc6867003e5eb56e219d66f1ab6cbd2cc2aa8d1a8ebd4f73f",
+      "dependentFiles": [
+        "a01/v2/unit_v2.json",
+        "design_config/dimensions_and_tolerances.json",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "wall:*",
+        "opening:*",
+        "beam:sd_balcony_header"
+      ],
+      "inputHash": "7150c442608d607e023b1c96cb104f8180b51c930f7070e32d682097da011d40",
+      "outputs": [
+        "studio_app/public/assets/full_a01/full_hard_shell.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/full_hard_shell.glb": "d9bd4b88b6c8b6db22d419db494485469dc76dc55710af28d5c172f6d1117806"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T10:22:21.991957+00:00"
+    },
+    "balc_f07_chair": {
+      "kind": "item_glb",
+      "definitionVersion": "1.0.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "14456dd77dec1a194ce4265aa15b660c5efb55716980957bcb848d53e6c3d3ca",
+      "dependentFiles": [
+        "outputs_3d/src_2026/09b_furn_helpers.js",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "room:landscape_balcony"
+      ],
+      "inputHash": "74e3c96bda32eb04ab499ab93dee470b83ba87edae2216015d6a0e8b1f7dc564",
+      "outputs": [
+        "studio_app/public/assets/full_a01/items/balc_f07_chair.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/items/balc_f07_chair.glb": "2e93817e3e65d18407b8001008881abdf0a19bf4714d5037c760b2f6256409ed"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T06:38:24.486664+00:00"
+    },
+    "balc_f07_lamp": {
+      "kind": "item_glb",
+      "definitionVersion": "1.0.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "43e6ac911bb3f866c6265c8dfe818cee70a03601ebe4992b043693a7b46d9579",
+      "dependentFiles": [
+        "outputs_3d/src_2026/09b_furn_helpers.js",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "room:landscape_balcony"
+      ],
+      "inputHash": "a4bb19c9064a286e78833384a4a16c3a318cd252b5b8d1d37f13171b0c07f448",
+      "outputs": [
+        "studio_app/public/assets/full_a01/items/balc_f07_lamp.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/items/balc_f07_lamp.glb": "2b95112280c449b1188eef226aa1abd64191d9a868430855b6de0962b694b7d4"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T06:38:24.486664+00:00"
+    },
+    "balc_f07_table": {
+      "kind": "item_glb",
+      "definitionVersion": "1.0.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "62230b237fc5ff3b76d20c2f9c4e2ef38562a3801d2c96793d7b638a68aca7a5",
+      "dependentFiles": [
+        "outputs_3d/src_2026/09b_furn_helpers.js",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "room:landscape_balcony"
+      ],
+      "inputHash": "7c2e27c12aebfc69ddc6390c65607b639b6d86434ebf59035df6f960b7822d10",
+      "outputs": [
+        "studio_app/public/assets/full_a01/items/balc_f07_table.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/items/balc_f07_table.glb": "68d720dd95f38a5543c76de3ec59a521b1cdc958740ce821bddb1f815fc2fae0"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T06:38:24.486664+00:00"
+    },
+    "bath_guest_props_and_cab": {
+      "kind": "item_glb",
+      "definitionVersion": "1.1.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "a14613d179a647dceb95b79fd00e8d6d567b3b13e737aba3a2ba7268e519152d",
+      "dependentFiles": [
+        "outputs_3d/src_2026/09b_furn_helpers.js",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "room:guest_bath_wet",
+        "fixture:gbath_toilet",
+        "fixture:gbath_shower_screen"
+      ],
+      "inputHash": "581a6338ba174618607321acf940a26dde48b834f1d9603b1aaf8c6c63a5604b",
+      "outputs": [
+        "studio_app/public/assets/full_a01/items/bath_guest_props_and_cab.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/items/bath_guest_props_and_cab.glb": "b430f2352b4274466cfc557a8e3a06e94ed611bc5f56cb60c93d6fd775cf9467"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T06:38:24.486664+00:00"
+    },
+    "bath_master_props_and_cab": {
+      "kind": "item_glb",
+      "definitionVersion": "1.1.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "80cc08289642f29a5c50ddf78fec2a0834ce54f735f9077c1cb011db1cbb5643",
+      "dependentFiles": [
+        "outputs_3d/src_2026/09b_furn_helpers.js",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "room:master_bath",
+        "fixture:mbath_vanity",
+        "fixture:mbath_toilet",
+        "fixture:mbath_shower_screen",
+        "fixture:mbath_pipe_shaft"
+      ],
+      "inputHash": "5be0345477274886e5cdf953691a26f0ad12ad1d0518d89c8ffe4cba84a517d3",
+      "outputs": [
+        "studio_app/public/assets/full_a01/items/bath_master_props_and_cab.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/items/bath_master_props_and_cab.glb": "6651d847b23aee8eef8f198c230ec4f9a14536cea372ad9fada885e5ae27de5f"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T06:38:24.486664+00:00"
+    },
+    "bed1_bay_and_panel": {
+      "kind": "item_glb",
+      "definitionVersion": "1.0.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "0507a5f03770b466d311a94c071bdd1c703655002829ed6cf52511562d07c1eb",
+      "dependentFiles": [
+        "outputs_3d/src_2026/09b_furn_helpers.js",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "room:bedroom1",
+        "sill:bed1_bay_sill",
+        "opening:BW_BED1"
+      ],
+      "inputHash": "78c3fb59deff879bc574198a6489b8db5cc1dc21a6d2096f3e32343346d365ef",
+      "outputs": [
+        "studio_app/public/assets/full_a01/items/bed1_bay_and_panel.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/items/bed1_bay_and_panel.glb": "bda16ed3a93fe55d10aa736b510598941a3af50444202a06c8cbf22c5fcac217"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T06:38:24.486664+00:00"
+    },
+    "bed1_c05b_console": {
+      "kind": "item_glb",
+      "definitionVersion": "1.0.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "e3b24610b736c6f6db631ab0fbb9be6728a1a1d24d87076b3fe68d2cb8aa1b8d",
+      "dependentFiles": [
+        "outputs_3d/src_2026/09b_furn_helpers.js",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "room:bedroom1"
+      ],
+      "inputHash": "a2c4e2640f6033993349118212481ca025b1eb8e888f522079f4f57fabdbf464",
+      "outputs": [
+        "studio_app/public/assets/full_a01/items/bed1_c05b_console.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/items/bed1_c05b_console.glb": "e4eb4401669246ae5329f9901f4816ac8ef32634b0a5956944a320ff536ce445"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T06:38:24.486664+00:00"
+    },
+    "bed1_f12_bed": {
+      "kind": "item_glb",
+      "definitionVersion": "1.0.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "479eb34f589399dc6c7a9adcf8f7647c96097bb3d69447982701bb3878d11000",
+      "dependentFiles": [
+        "outputs_3d/src_2026/09b_furn_helpers.js",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "room:bedroom1"
+      ],
+      "inputHash": "772693519c6a99ceaeafcff60a0e31890c22de6b85052af6c2314ebc1b3cec0c",
+      "outputs": [
+        "studio_app/public/assets/full_a01/items/bed1_f12_bed.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/items/bed1_f12_bed.glb": "3190525ba78d6e5a5fe94d385ee1f8fef766dd78dca9fef459bd19134e40a766"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T06:38:24.486664+00:00"
+    },
+    "bed1_f12_nightstand_e": {
+      "kind": "item_glb",
+      "definitionVersion": "1.0.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "837b9c8072e16d45bae1c1f5b8dc78cea856128e53dd2331c79d0b2137db267d",
+      "dependentFiles": [
+        "outputs_3d/src_2026/09b_furn_helpers.js",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "room:bedroom1"
+      ],
+      "inputHash": "ea81c457763873863a4ce074538d78741a2d845a8819e64d5392a209d7c5e36f",
+      "outputs": [
+        "studio_app/public/assets/full_a01/items/bed1_f12_nightstand_e.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/items/bed1_f12_nightstand_e.glb": "4532ff38f387415d30b56a2e677d4843efe12469d71d67b1f5dc14eecd252b06"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T06:38:24.486664+00:00"
+    },
+    "bed1_f12_nightstand_w": {
+      "kind": "item_glb",
+      "definitionVersion": "1.0.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "0747a19e25a6cc682d2adf5cac3ce7b35ed9a141ce07659bc80896b59ce92173",
+      "dependentFiles": [
+        "outputs_3d/src_2026/09b_furn_helpers.js",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "room:bedroom1"
+      ],
+      "inputHash": "6f9feee7d5a581ea71bcbbcf6f8d5a1014a8b623d1a6c0c00406c8b6393cb15f",
+      "outputs": [
+        "studio_app/public/assets/full_a01/items/bed1_f12_nightstand_w.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/items/bed1_f12_nightstand_w.glb": "43c6d7f3926c7595d4f3d82a1386af32a190bcf6176aad15255cc735acb2bf82"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T06:38:24.486664+00:00"
+    },
+    "bed2_c06b_console": {
+      "kind": "item_glb",
+      "definitionVersion": "1.0.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "32076188aa0b1d03252a26098e9df353797c99797daaeffeaecef12198c49809",
+      "dependentFiles": [
+        "outputs_3d/src_2026/09b_furn_helpers.js",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "room:bedroom2"
+      ],
+      "inputHash": "4861d09cb07a494ecdea4d5612745a3e56c2db79dc9e7c81129654a8b280d732",
+      "outputs": [
+        "studio_app/public/assets/full_a01/items/bed2_c06b_console.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/items/bed2_c06b_console.glb": "d8b0f90ed9897f5a7881745b7436d0833180e104bf36311a704ec0af60099308"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T06:38:24.486664+00:00"
+    },
+    "bed2_curtain_and_bridge": {
+      "kind": "item_glb",
+      "definitionVersion": "1.0.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "c526e78e283805c2051a5b169265ec1184324f7aecd6b51ce341f54586837e7a",
+      "dependentFiles": [
+        "outputs_3d/src_2026/09b_furn_helpers.js",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "room:bedroom2",
+        "opening:W_BED2"
+      ],
+      "inputHash": "f695aa987d4f23c7acfab21ec4f3e650c852da22a481f81c660fe6aa87311f47",
+      "outputs": [
+        "studio_app/public/assets/full_a01/items/bed2_curtain_and_bridge.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/items/bed2_curtain_and_bridge.glb": "83186e6844ccd564830460fa6f32bf3ac5a58a94aa2b71f1e36976c11686a666"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T06:38:24.486664+00:00"
+    },
+    "bed2_f13_bed": {
+      "kind": "item_glb",
+      "definitionVersion": "1.0.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "0b7cc8c2865d4870368eef8927f2babe1fdb3fd003e0dbb879281164b3760504",
+      "dependentFiles": [
+        "outputs_3d/src_2026/09b_furn_helpers.js",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "room:bedroom2"
+      ],
+      "inputHash": "04af725817cacd1f4afdc7ac6c74f983d2410b2e01bcb0517a4ec59be6aa1e10",
+      "outputs": [
+        "studio_app/public/assets/full_a01/items/bed2_f13_bed.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/items/bed2_f13_bed.glb": "54e4c3b3af1d0c91c16b2213cd4bde7fc9a34950f5d5d19fe17f21dff0ccfd40"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T06:38:24.486664+00:00"
+    },
+    "bed2_f13_nightstand": {
+      "kind": "item_glb",
+      "definitionVersion": "1.0.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "318e25d6c3648958e785e5acdf78a9eb01e32435273ee780592bed380e19f05f",
+      "dependentFiles": [
+        "outputs_3d/src_2026/09b_furn_helpers.js",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "room:bedroom2"
+      ],
+      "inputHash": "3ad39563dad3677a1e3bcc63be26aa5250884d2487bbfb9b6f9da54ba8d7dbf4",
+      "outputs": [
+        "studio_app/public/assets/full_a01/items/bed2_f13_nightstand.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/items/bed2_f13_nightstand.glb": "83dd26e169096fc80d3ce8acd6d0795e46c88f2a731f5270df90afe60bfebd0f"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T06:38:24.486664+00:00"
+    },
+    "desk_workstation_props": {
+      "kind": "item_glb",
+      "definitionVersion": "1.0.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "e0ab48fe391a9fe42026366bcce202d19eba9b9fca9f0b058ddf934578323f2b",
+      "dependentFiles": [
+        "outputs_3d/src_2026/09b_furn_helpers.js",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "room:master_bedroom",
+        "room:study"
+      ],
+      "inputHash": "c334e13a0bdfdb47473d2e58b1a2c7d704f2cba3293f23fbe9272ff1aee44502",
+      "outputs": [
+        "studio_app/public/assets/full_a01/items/desk_workstation_props.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/items/desk_workstation_props.glb": "31fdf526c8ad34ceddc73f0e3c1082c35e8276b24e9827334a8601f003bbf426"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T06:38:24.486664+00:00"
+    },
+    "dining_c02_niche_props": {
+      "kind": "item_glb",
+      "definitionVersion": "1.0.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "fd27a65c7909afa436119445af0df20c21ed28e418de7a5a635b6dc1cbdc36ab",
+      "dependentFiles": [
+        "outputs_3d/src_2026/09b_furn_helpers.js",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "room:living_dining"
+      ],
+      "inputHash": "251e6f4359611f0775a72bd6b3dc8fac4e08788adde39e5912bc01163407a13a",
+      "outputs": [
+        "studio_app/public/assets/full_a01/items/dining_c02_niche_props.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/items/dining_c02_niche_props.glb": "15321cbad5a6124585f13a8aa8a49caa0a4832af1ab9bc32cf4d4991148f28fb"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T06:38:24.486664+00:00"
+    },
+    "dining_f01_table": {
+      "kind": "item_glb",
+      "definitionVersion": "1.0.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "a172925b24da8b4a4fb19ebd17311f7ad124ddb03845b7e43b2fa7182d21a2a8",
+      "dependentFiles": [
+        "outputs_3d/src_2026/09b_furn_helpers.js",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "room:living_dining"
+      ],
+      "inputHash": "827227cc9bc90b18a211e8b728adf01e7b5db81b89530ceaffb77cf842fe2919",
+      "outputs": [
+        "studio_app/public/assets/full_a01/items/dining_f01_table.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/items/dining_f01_table.glb": "279ef9a2dd52e549058e82dd91a69f912a737376b9c18deb1d630c7e80a47627"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T06:38:24.486664+00:00"
+    },
+    "dining_pendant": {
+      "kind": "item_glb",
+      "definitionVersion": "1.0.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "98d0df4495a0e6256a837f71ad0a2cdb4e87b6068f339bd83f473936dabfeefa",
+      "dependentFiles": [
+        "outputs_3d/src_2026/09b_furn_helpers.js",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "room:living_dining"
+      ],
+      "inputHash": "efc2816eb64724da3e7ba6a2ea497c9caf0a6b978308a7119b6307e3b3cf9b5a",
+      "outputs": [
+        "studio_app/public/assets/full_a01/items/dining_pendant.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/items/dining_pendant.glb": "5375ffe0733b1682ef73cd4344853cdae9457b1cc842f9ee476e426a2d2b02e9"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T06:38:24.486664+00:00"
+    },
+    "foyer_c01a_props": {
+      "kind": "item_glb",
+      "definitionVersion": "1.0.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "96e5a953a7f24a8da661c6377f02f946689a6e595103398c29cb538d18659461",
+      "dependentFiles": [
+        "outputs_3d/src_2026/09b_furn_helpers.js",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "room:foyer",
+        "fixture:C-01A"
+      ],
+      "inputHash": "18764b13fe1b8c441555403ea65f62005954cac6f3d0c45620202bba83d55ea5",
+      "outputs": [
+        "studio_app/public/assets/full_a01/items/foyer_c01a_props.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/items/foyer_c01a_props.glb": "6eef2df2bfd2a47d533e72eeee6db5fb28169c86211e30983fb2733551fb2250"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T06:38:24.486664+00:00"
+    },
+    "foyer_c01b_bench_screen": {
+      "kind": "item_glb",
+      "definitionVersion": "1.0.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "8bdecf0d88932d6034ac914642bc7cf9d7e946c35fcd2b1c781f924a1e63170c",
+      "dependentFiles": [
+        "outputs_3d/src_2026/09b_furn_helpers.js",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "room:foyer"
+      ],
+      "inputHash": "50a47f51070e0bca4ab453ddc77efba5c9a799964c85992b86d793e551abf982",
+      "outputs": [
+        "studio_app/public/assets/full_a01/items/foyer_c01b_bench_screen.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/items/foyer_c01b_bench_screen.glb": "4b931c409d51bdb1e6e61ab8ffe1ea877bb89bb63bd601cbf0d1d14df4f0970f"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T06:38:24.486664+00:00"
+    },
+    "foyer_c01c_mirror": {
+      "kind": "item_glb",
+      "definitionVersion": "1.0.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "f85764656ee2dc7f48da93848e3f62a62d3df500f9fe736cd760893c977c58a0",
+      "dependentFiles": [
+        "outputs_3d/src_2026/09b_furn_helpers.js",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "room:foyer"
+      ],
+      "inputHash": "2b81b8e816875d974132eec10bda0e0a576f5d8256b4f45d0b14f5d72dd34b0c",
+      "outputs": [
+        "studio_app/public/assets/full_a01/items/foyer_c01c_mirror.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/items/foyer_c01c_mirror.glb": "0468d5fce6865d170b0dc8ea7407cb7a73834575c243783334130c1ed3f0ce9c"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T06:38:24.486664+00:00"
+    },
+    "kitchen_c07_overheads": {
+      "kind": "item_glb",
+      "definitionVersion": "1.0.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "e636a8d18eb1ec9efbf0337e1cd34eb8344f785fa0137224e96a1f22a1b287b7",
+      "dependentFiles": [
+        "outputs_3d/src_2026/09b_furn_helpers.js",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "room:kitchen",
+        "fixture:kit_south_counter"
+      ],
+      "inputHash": "54757d637c348701792db2538355ba9d31c176a27e9f31b60a91b61ffc09ea9b",
+      "outputs": [
+        "studio_app/public/assets/full_a01/items/kitchen_c07_overheads.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/items/kitchen_c07_overheads.glb": "c9180fd3f61712998c60edcdbdf8106a207806f2355969bcef181e49685a44c3"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T06:38:24.486664+00:00"
+    },
+    "kitchen_counter_props": {
+      "kind": "item_glb",
+      "definitionVersion": "1.0.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "6702ca68f7152da81f032934064dada0a1e828ad14848e83e7e4a5e5b31b8c6e",
+      "dependentFiles": [
+        "outputs_3d/src_2026/09b_furn_helpers.js",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "room:kitchen"
+      ],
+      "inputHash": "ef6b936cfdd99c233d5285621524d0176c249f61f08e5a677a0919a5af5340b6",
+      "outputs": [
+        "studio_app/public/assets/full_a01/items/kitchen_counter_props.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/items/kitchen_counter_props.glb": "0a0e6b81a56b9313c0aecaf170a29cf5c71205c5919394eb5325d75e3d632811"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T06:38:24.486664+00:00"
+    },
+    "kitchen_f08_fridge": {
+      "kind": "item_glb",
+      "definitionVersion": "1.0.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "822ada0de6023d6b0942f0538ced71e9371546c4b9c84db0b848560421328517",
+      "dependentFiles": [
+        "outputs_3d/src_2026/09b_furn_helpers.js",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "room:kitchen",
+        "opening:SD_KITCHEN"
+      ],
+      "inputHash": "bc668eb734bb2621105a454acd00993ebcba205c38d37e17f3032a5c7f6b8374",
+      "outputs": [
+        "studio_app/public/assets/full_a01/items/kitchen_f08_fridge.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/items/kitchen_f08_fridge.glb": "b22488cb2fe112e2b72e889e9a62119e2cc6ae54c729eb11695e16b70c115bf4"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T06:38:24.486664+00:00"
+    },
+    "living_f03_sofa": {
+      "kind": "item_glb",
+      "definitionVersion": "1.0.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "6b25069cd8787a3b1c6c6bfcd76591779b476eb2ee93337f8b2e120d23ea72bf",
+      "dependentFiles": [
+        "outputs_3d/src_2026/09b_furn_helpers.js",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "room:living_dining"
+      ],
+      "inputHash": "a4f7dac00b6f0b3ae7c5bb0061f8799fec6a62f61f9a7d55e400b549ad216c21",
+      "outputs": [
+        "studio_app/public/assets/full_a01/items/living_f03_sofa.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/items/living_f03_sofa.glb": "087f226a5b9e12d1c827e0f3523efddd2ef2d74167877e0b1592e99ccd81f41f"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T06:38:24.486664+00:00"
+    },
+    "living_f04_coffee_table": {
+      "kind": "item_glb",
+      "definitionVersion": "1.0.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "744def203129f3deb753c460bf0e8aff147d875dbe047844ad5646f221636371",
+      "dependentFiles": [
+        "outputs_3d/src_2026/09b_furn_helpers.js",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "room:living_dining"
+      ],
+      "inputHash": "97e222dddeb0c319b1fa63c92e5b5481aca995b813e7f0e6484ee6e3a5e1bf62",
+      "outputs": [
+        "studio_app/public/assets/full_a01/items/living_f04_coffee_table.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/items/living_f04_coffee_table.glb": "0b186fe921dccfbd0eb1b7920d60279c4f563f6159f4fbf6f1771ab7afd8af62"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T06:38:24.486664+00:00"
+    },
+    "living_f05_lounge_chair": {
+      "kind": "item_glb",
+      "definitionVersion": "1.0.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "b7bd0d519b3eb1255d8108c87d8a6f85175d52110c69fe99ac4505439f810ef7",
+      "dependentFiles": [
+        "outputs_3d/src_2026/09b_furn_helpers.js",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "room:living_dining"
+      ],
+      "inputHash": "23cced9bdc1a30a3ab73e16a3f79274a5f58222456867f319f2f1a9db1aa7df4",
+      "outputs": [
+        "studio_app/public/assets/full_a01/items/living_f05_lounge_chair.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/items/living_f05_lounge_chair.glb": "50f5f9c9f51b40c6884d2379d52c32956850997799228b4f21716f23773b24cb"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T06:38:24.486664+00:00"
+    },
+    "living_f05_side_table": {
+      "kind": "item_glb",
+      "definitionVersion": "1.0.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "4928d670f50c9e63b2bb5d5af75e4068ca9feeb7474ba5154f03614368c12624",
+      "dependentFiles": [
+        "outputs_3d/src_2026/09b_furn_helpers.js",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "room:living_dining"
+      ],
+      "inputHash": "e4a5983b2d69156f244cd5d0d07088a28adb51174479c6468252e66f205dc269",
+      "outputs": [
+        "studio_app/public/assets/full_a01/items/living_f05_side_table.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/items/living_f05_side_table.glb": "21b8fde570042531fc07c8231aae55901ad356a9fdce31cb5e8556be17b7c418"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T06:38:24.486664+00:00"
+    },
+    "living_f06_tv_props": {
+      "kind": "item_glb",
+      "definitionVersion": "1.1.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "e71ac9e9fc5e308502d4959a3444fdef743bb129ec08fc6cf08a1324690ce619",
+      "dependentFiles": [
+        "outputs_3d/src_2026/09b_furn_helpers.js",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "room:living_dining"
+      ],
+      "inputHash": "bdb7aaf59a962f0a4046092ebfc22d56048505953f29d62d827221fe66e97c9f",
+      "outputs": [
+        "studio_app/public/assets/full_a01/items/living_f06_tv_props.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/items/living_f06_tv_props.glb": "01d1b3eef95fb87b493a30627ab0ec0637f7a958d076ed4550cc9133f283c4ea"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T06:38:24.486664+00:00"
+    },
+    "master_bay_and_art": {
+      "kind": "item_glb",
+      "definitionVersion": "1.1.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "9953fa33c17db32d70cf98be8a1cafece529bbf31fc090176d5a8789f408e521",
+      "dependentFiles": [
+        "outputs_3d/src_2026/09b_furn_helpers.js",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "room:master_bedroom",
+        "sill:master_bay_sill",
+        "opening:BW_MASTER"
+      ],
+      "inputHash": "6934a081fddd369e34e5708c457a712a62d2138f21071956f0d5487e1e9a96ec",
+      "outputs": [
+        "studio_app/public/assets/full_a01/items/master_bay_and_art.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/items/master_bay_and_art.glb": "54a59452767d37dfc6f2a670d4d7b5a0de37d1c1bc57e1544662f16f661bf404"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T06:38:24.486664+00:00"
+    },
+    "master_f11_bed": {
+      "kind": "item_glb",
+      "definitionVersion": "1.0.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "aeecfeca7cfb1d3ebb93ff55b6af45b308bcd947865463d01d0bc6e69e318515",
+      "dependentFiles": [
+        "outputs_3d/src_2026/09b_furn_helpers.js",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "room:master_bedroom"
+      ],
+      "inputHash": "14aae187b7424c859c16d587e3df3d1b19dc692870d2e12d5fec9e7f79d9c834",
+      "outputs": [
+        "studio_app/public/assets/full_a01/items/master_f11_bed.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/items/master_f11_bed.glb": "bb2729341283710ce226baadfb2fa500b1a9964c0946969dfc0ee3ef4b2649b5"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T06:38:24.486664+00:00"
+    },
+    "master_f11_nightstand_n": {
+      "kind": "item_glb",
+      "definitionVersion": "1.0.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "2ebfcf7666ea4df0aecd35a2c84031c683eb1ec5ff3387c936dbcb41429c2c26",
+      "dependentFiles": [
+        "outputs_3d/src_2026/09b_furn_helpers.js",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "room:master_bedroom"
+      ],
+      "inputHash": "c0b4e687b4fbc36814e9d6a37b44eaf6ae711347c1e67afaaca1d93bffa452ee",
+      "outputs": [
+        "studio_app/public/assets/full_a01/items/master_f11_nightstand_n.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/items/master_f11_nightstand_n.glb": "2706a6c402d05ab3ff40753a9d03f85f51e4dc562e83eee2735c9b9adee8377b"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T06:38:24.486664+00:00"
+    },
+    "master_f11_nightstand_s": {
+      "kind": "item_glb",
+      "definitionVersion": "1.0.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "e6425584fadc139f87a0a8707fcd2fba7eeacab920ff4b2fcea39c54ba9eacc9",
+      "dependentFiles": [
+        "outputs_3d/src_2026/09b_furn_helpers.js",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "room:master_bedroom"
+      ],
+      "inputHash": "c32f12037deccd44cf8e58ea97f4ab1b2be23b3740e8dc9eb64c1fa267b46359",
+      "outputs": [
+        "studio_app/public/assets/full_a01/items/master_f11_nightstand_s.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/items/master_f11_nightstand_s.glb": "ab2adbd435133555df13a1b56d7f3f9b64bb05a2ead47aec5d686f069c49a9d7"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T06:38:24.486664+00:00"
+    },
+    "plant_tall_palm": {
+      "kind": "item_glb",
+      "definitionVersion": "1.0.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "cdff317a9a5f5796cb9ad73176360ab907748def6a3d0980d38c171d89d5c71c",
+      "dependentFiles": [
+        "outputs_3d/src_2026/09b_furn_helpers.js",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "room:living_dining",
+        "room:landscape_balcony"
+      ],
+      "inputHash": "f9789423ed136daf0bdac576e42cd1637a37c9f7f0933cce938b8fc710659f5a",
+      "outputs": [
+        "studio_app/public/assets/full_a01/items/plant_tall_palm.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/items/plant_tall_palm.glb": "00346b69aa057679ac1a9501ff9a28cc36a4c634bba86ada9ed70c92d48ad09b"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T06:38:24.486664+00:00"
+    },
+    "servbalc_c09_utility_cab": {
+      "kind": "item_glb",
+      "definitionVersion": "1.0.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "9c120b4ea6bdfd2ebce60e489042700c0b2731cac9755a8c00e8bbb4d7eb86bf",
+      "dependentFiles": [
+        "outputs_3d/src_2026/09b_furn_helpers.js",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "room:service_balcony"
+      ],
+      "inputHash": "ea9d8e53d7db5330e9c46b8dc955cd0bd446d484a9eccfd0f490ccd5fb9bc65f",
+      "outputs": [
+        "studio_app/public/assets/full_a01/items/servbalc_c09_utility_cab.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/items/servbalc_c09_utility_cab.glb": "609e73aa225efcb9694f504a734a4037539f03daa68f908a771a20b33e3f7882"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T06:38:24.486664+00:00"
+    },
+    "servbalc_drying_rack": {
+      "kind": "item_glb",
+      "definitionVersion": "1.0.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "93e1a465409238a7b8670d62b2390f8898d421ccdf233db88448fd6556c21307",
+      "dependentFiles": [
+        "outputs_3d/src_2026/09b_furn_helpers.js",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "room:service_balcony"
+      ],
+      "inputHash": "dcffab8582a296f32765f8ee35a979fbdec0782830a10d221ea59df194f32270",
+      "outputs": [
+        "studio_app/public/assets/full_a01/items/servbalc_drying_rack.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/items/servbalc_drying_rack.glb": "5911503a0235053d6f500f66f437383d58dd55d8b093e24890e90154c71dec33"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T06:38:24.486664+00:00"
+    },
+    "servbalc_f09_washer_dryer": {
+      "kind": "item_glb",
+      "definitionVersion": "1.0.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "98ae51de33961b27a9aa8ef08ea895266132d960c0933441ca3cc2c19c6d612d",
+      "dependentFiles": [
+        "outputs_3d/src_2026/09b_furn_helpers.js",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "room:service_balcony",
+        "mep:F-15_manifold",
+        "mep:drain_serv_balc"
+      ],
+      "inputHash": "c78b2fbea7f47b66332841e78b29c00ac0e53fa4f2364fbf6cdf5663df68798d",
+      "outputs": [
+        "studio_app/public/assets/full_a01/items/servbalc_f09_washer_dryer.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/items/servbalc_f09_washer_dryer.glb": "8b1f1590ebb37a80d2a6d9c571126d34ba53a235a33548a29a128d69ab225284"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T06:38:24.486664+00:00"
+    },
+    "study_curtain_and_art": {
+      "kind": "item_glb",
+      "definitionVersion": "1.0.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "c23e345c878af426d4c5dd4c58a094655bd60e911f1f1b076faa40841ec1cf3c",
+      "dependentFiles": [
+        "outputs_3d/src_2026/09b_furn_helpers.js",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "room:study",
+        "opening:W_STUDY"
+      ],
+      "inputHash": "f45f3217d0dfcbd10280c1f436e861b4480000df36ff61a066098678bfc0b7be",
+      "outputs": [
+        "studio_app/public/assets/full_a01/items/study_curtain_and_art.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/items/study_curtain_and_art.glb": "701ee814505c15ec2d6be935466393a8480feb857e6b2c3fab2407fd78cfc26c"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T06:38:24.486664+00:00"
+    },
+    "study_f14_sofabed_folded": {
+      "kind": "item_glb",
+      "definitionVersion": "1.0.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "f6c9dc97a0ea00bef418cc9e4e5f9c6fba40d1dce5adfeb0e908e69dba25c0a1",
+      "dependentFiles": [
+        "outputs_3d/src_2026/09b_furn_helpers.js",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "room:study"
+      ],
+      "inputHash": "0715989e9efb45e5a42c25eec12a31feb4510e538f88f132a01a5d6d286f85b9",
+      "outputs": [
+        "studio_app/public/assets/full_a01/items/study_f14_sofabed_folded.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/items/study_f14_sofabed_folded.glb": "bc8c15d136dd50c5329d34ab3ce59896bf4c3c8be2a8e91f0dd6efdb43f9d9f3"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T06:38:24.486664+00:00"
+    },
+    "study_f14_sofabed_unfolded": {
+      "kind": "item_glb",
+      "definitionVersion": "1.0.0",
+      "generatorVersion": "a01.modular.v2.0",
+      "paramHash": "eeceb19fa4bd744b476411828fda084c4186ff83364404141ce849d7f978fabe",
+      "dependentFiles": [
+        "outputs_3d/src_2026/09b_furn_helpers.js",
+        "tools/modular_scene_cache.py"
+      ],
+      "dependentArchitectureIds": [
+        "room:study"
+      ],
+      "inputHash": "1416fe91bf5e1236bf26a5029d9e633a7f2cbd628249192cb035c6f5fe9e1c67",
+      "outputs": [
+        "studio_app/public/assets/full_a01/items/study_f14_sofabed_unfolded.glb"
+      ],
+      "outputSha256": {
+        "studio_app/public/assets/full_a01/items/study_f14_sofabed_unfolded.glb": "651904b32f094f16bbd85edc784661982834a6c2ffe9fac6ac03289737ea83e2"
+      },
+      "invalidated": false,
+      "builtAtUtc": "2026-12-06T06:38:24.486664+00:00"
+    }
+  }
+}

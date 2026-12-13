@@ -1,0 +1,409 @@
+{
+  "schemaVersion": "a01.scheme.v1",
+  "schemeId": "zc_01_c02_split",
+  "name": "ZCC-01 · C-02 独立长虹玻璃酒食高柜拆分",
+  "description": "将 C-02 北端 900mm 长虹玻璃高柜拆为独立柜体 cabinet:C-02-PANTRY，余下 2200mm 水吧主柜原位零漂移保留",
+  "status": "candidate",
+  "createdAtUtc": "2026-11-26T15:25:32.422Z",
+  "updatedAtUtc": "2026-11-26T15:25:32.422Z",
+  "author": "ai",
+  "tags": [
+    "zcc",
+    "zc_01",
+    "cabinet_split",
+    "c02"
+  ],
+  "renovationState": "confirmed_open_balcony",
+  "baselineDigest": "5f70f22a0255c891",
+  "schemeDigest": "cf0c47e02e192b1c",
+  "diff": {
+    "addedCabinets": {
+      "cabinet:C-02-PANTRY": {
+        "id": "cabinet:C-02-PANTRY",
+        "legacyCode": "C-02B",
+        "name": "餐厅北端独立长虹玻璃酒食高柜",
+        "roomId": "room:living_dining",
+        "pose": {
+          "xMm": 765,
+          "yMm": 172,
+          "zMm": 0,
+          "rotDeg": 90
+        },
+        "widthAnchor": "left",
+        "depthAnchor": "back",
+        "totalWidthMm": 920,
+        "primaryDepthMm": 418,
+        "totalHeightMm": 2371,
+        "fillersMm": {
+          "right": 20,
+          "left": 0,
+          "top": 0
+        },
+        "cutouts": [],
+        "modules": [
+          {
+            "id": "mod_c02_pantry",
+            "code": "C-02B",
+            "name": "长虹玻璃酒食高柜",
+            "kind": "wardrobe_module",
+            "localPose": {
+              "dxMm": 0,
+              "dyMm": -10,
+              "dzMm": 0,
+              "localRotDeg": 0
+            },
+            "widthMm": 900,
+            "widthConstraint": {
+              "mode": "proportional",
+              "minMm": 680,
+              "maxMm": 1200
+            },
+            "depthMm": 418,
+            "heightMm": 2371,
+            "carcass": {
+              "sideThickMm": 18,
+              "topBotThickMm": 18,
+              "backThickMm": 9,
+              "backRecessMm": 18,
+              "toeKickMm": 80,
+              "edgeBandingMm": 1.5,
+              "bodyMaterialId": "mat:wood_oak"
+            },
+            "front": {
+              "motion": "double_hinged",
+              "maxOpenAngleDeg": 105,
+              "openRatio": 0,
+              "materialId": "mat:glass_reeded",
+              "glassFrame": true,
+              "handleStyle": "matte_black",
+              "handleProtrusionMm": 14,
+              "hingeSpec": {
+                "modelLabel": "110° 全盖阻尼铰链 (标准基准)",
+                "doorThickMm": 18,
+                "hingeCupOffsetMm": 22,
+                "innerPivotInsetMm": 4,
+                "innerDrawerClearanceMm": 28
+              }
+            },
+            "interior": {
+              "kind": "leaf",
+              "id": "c02b_lf_vitrine",
+              "role": "open_niche",
+              "label": "发光层板展示/书格区",
+              "components": [
+                {
+                  "id": "c02b_sh",
+                  "kind": "shelf",
+                  "label": "展示层板×4",
+                  "shelfCount": 4,
+                  "adjustable": true,
+                  "materialId": "mat:wood_oak"
+                },
+                {
+                  "id": "c02b_led",
+                  "kind": "led_strip",
+                  "label": "3000K层板暖光灯带",
+                  "ledKelvin": 3000,
+                  "materialId": "mat:led_3000k"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "modifiedCabinets": {
+      "cabinet:C-02": {
+        "id": "cabinet:C-02",
+        "legacyCode": "C-02",
+        "name": "餐厅满墙水吧餐边柜组合",
+        "roomId": "room:living_dining",
+        "pose": {
+          "xMm": 2332,
+          "yMm": 172,
+          "zMm": 0,
+          "rotDeg": 90
+        },
+        "widthAnchor": "left",
+        "depthAnchor": "back",
+        "totalWidthMm": 2215,
+        "primaryDepthMm": 418,
+        "totalHeightMm": 2371,
+        "fillersMm": {
+          "right": 0,
+          "left": 15,
+          "top": 0
+        },
+        "cutouts": [],
+        "modules": [
+          {
+            "id": "mod_c02_bar_l",
+            "code": "C-02-L",
+            "name": "水吧中空餐边柜(左段)",
+            "kind": "wardrobe_module",
+            "localPose": {
+              "dxMm": 0,
+              "dyMm": 557.5,
+              "dzMm": 0,
+              "localRotDeg": 0
+            },
+            "widthMm": 1100,
+            "widthConstraint": {
+              "mode": "proportional",
+              "minMm": 800,
+              "maxMm": 1400
+            },
+            "depthMm": 418,
+            "heightMm": 2371,
+            "carcass": {
+              "sideThickMm": 18,
+              "topBotThickMm": 18,
+              "backThickMm": 9,
+              "backRecessMm": 18,
+              "toeKickMm": 80,
+              "edgeBandingMm": 1.5,
+              "bodyMaterialId": "mat:cab_body_warm"
+            },
+            "front": {
+              "motion": "double_hinged",
+              "maxOpenAngleDeg": 105,
+              "openRatio": 0,
+              "materialId": "mat:cab_matte_white",
+              "handleStyle": "j_pull",
+              "handleProtrusionMm": 0,
+              "hingeSpec": {
+                "modelLabel": "110° 全盖阻尼铰链 (标准基准)",
+                "doorThickMm": 18,
+                "hingeCupOffsetMm": 22,
+                "innerPivotInsetMm": 4,
+                "innerDrawerClearanceMm": 28
+              }
+            },
+            "interior": {
+              "kind": "split",
+              "id": "c02_l_root",
+              "axis": "horizontal",
+              "children": [
+                {
+                  "id": "c02_l_bot",
+                  "sizeMm": 800,
+                  "locked": true,
+                  "minMm": 720,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "lf_c02_l_bot",
+                    "role": "drawer_bank",
+                    "label": "下柜三层餐具抽屉组",
+                    "components": [
+                      {
+                        "id": "cmp_c02_drw",
+                        "kind": "drawer",
+                        "label": "餐具抽屉×3",
+                        "drawerCount": 3,
+                        "drawerPullOutMm": 350,
+                        "drawerOpenRatio": 0
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "c02_l_niche",
+                  "sizeMm": 520,
+                  "locked": true,
+                  "minMm": 420,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "lf_c02_l_niche",
+                    "role": "open_niche",
+                    "label": "咖啡水吧开放操作台 + 轨道插座",
+                    "components": [
+                      {
+                        "id": "cmp_c02_led",
+                        "kind": "led_strip",
+                        "label": "3000K水吧灯带",
+                        "ledKelvin": 3000,
+                        "materialId": "mat:led_3000k"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "c02_l_top",
+                  "sizeMm": 919,
+                  "locked": false,
+                  "minMm": 500,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "lf_c02_l_top",
+                    "role": "shelf_stack",
+                    "label": "上柜茶叶/杯具收纳区",
+                    "components": [
+                      {
+                        "id": "cmp_c02_sh1",
+                        "kind": "shelf",
+                        "label": "活动层板×2",
+                        "shelfCount": 2,
+                        "adjustable": true
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "id": "mod_c02_bar_r",
+            "code": "C-02-R",
+            "name": "水吧中空餐边柜(右段)",
+            "kind": "wardrobe_module",
+            "localPose": {
+              "dxMm": 0,
+              "dyMm": -542.5,
+              "dzMm": 0,
+              "localRotDeg": 0
+            },
+            "widthMm": 1100,
+            "widthConstraint": {
+              "mode": "proportional",
+              "minMm": 720,
+              "maxMm": 1140
+            },
+            "depthMm": 418,
+            "heightMm": 2371,
+            "carcass": {
+              "sideThickMm": 18,
+              "topBotThickMm": 18,
+              "backThickMm": 9,
+              "backRecessMm": 18,
+              "toeKickMm": 80,
+              "edgeBandingMm": 1.5,
+              "bodyMaterialId": "mat:cab_body_warm"
+            },
+            "front": {
+              "motion": "double_hinged",
+              "maxOpenAngleDeg": 105,
+              "openRatio": 0,
+              "materialId": "mat:cab_matte_white",
+              "handleStyle": "j_pull",
+              "handleProtrusionMm": 0,
+              "hingeSpec": {
+                "modelLabel": "110° 全盖阻尼铰链 (标准基准)",
+                "doorThickMm": 18,
+                "hingeCupOffsetMm": 22,
+                "innerPivotInsetMm": 4,
+                "innerDrawerClearanceMm": 28
+              }
+            },
+            "interior": {
+              "kind": "split",
+              "id": "c02_r_root",
+              "axis": "horizontal",
+              "children": [
+                {
+                  "id": "c02_r_bot",
+                  "sizeMm": 800,
+                  "locked": true,
+                  "minMm": 720,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "lf_c02_r_bot",
+                    "role": "shelf_stack",
+                    "label": "下柜小家电/零食储物仓",
+                    "components": [
+                      {
+                        "id": "cmp_c02_shb",
+                        "kind": "shelf",
+                        "label": "承重层板×1",
+                        "shelfCount": 1,
+                        "adjustable": true
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "c02_r_niche",
+                  "sizeMm": 520,
+                  "locked": true,
+                  "minMm": 420,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "lf_c02_r_niche",
+                    "role": "open_niche",
+                    "label": "水壶与茶盘开放水吧区",
+                    "components": [
+                      {
+                        "id": "cmp_c02_led2",
+                        "kind": "led_strip",
+                        "label": "3000K水吧灯带",
+                        "ledKelvin": 3000,
+                        "materialId": "mat:led_3000k"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "c02_r_top",
+                  "sizeMm": 919,
+                  "locked": false,
+                  "minMm": 500,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "lf_c02_r_top",
+                    "role": "shelf_stack",
+                    "label": "上柜备品储物仓",
+                    "components": [
+                      {
+                        "id": "cmp_c02_sh2",
+                        "kind": "shelf",
+                        "label": "活动层板×2",
+                        "shelfCount": 2,
+                        "adjustable": true
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "removedCabinetIds": [],
+    "addedFurniture": {},
+    "modifiedFurniture": {},
+    "removedFurnitureIds": [],
+    "materialOverrides": {
+      "cabinet:C-02-PANTRY": {
+        "materialMode": "shared_definition"
+      }
+    },
+    "definitionMaterials": {},
+    "customGroups": {
+      "group:room_c-02-pantry": {
+        "id": "group:room_c-02-pantry",
+        "name": "餐厅北端独立长虹玻璃酒食高柜",
+        "layerId": "L3_CUSTOM_CABINETRY",
+        "locked": false,
+        "userLocked": false,
+        "memberIds": [
+          "cabinet:C-02-PANTRY"
+        ],
+        "revision": 1
+      }
+    }
+  },
+  "metadata": {
+    "changedEntityIds": [
+      "cabinet:C-02",
+      "cabinet:C-02-PANTRY"
+    ],
+    "toolCallCount": 0,
+    "notes": [],
+    "validationSummary": {
+      "blockerCount": 1,
+      "warningCount": 12,
+      "hardGatePassed": false,
+      "readinessLevel": "GEOMETRY_VERIFIED"
+    }
+  }
+}

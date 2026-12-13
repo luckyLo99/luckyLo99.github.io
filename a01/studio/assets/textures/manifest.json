@@ -1,0 +1,366 @@
+{
+  "version": "1.0.0",
+  "unit": "meters",
+  "materials": {
+    "walnut_champagne": {
+      "id": "walnut_champagne",
+      "name": "香槟胡桃直纹木饰面 (实拍逆向)",
+      "source": "实拍图/校色_20261117/cabinet_closeup.jpg",
+      "resolution": 1024,
+      "realSizeMeters": 0.9,
+      "realSizeMetersXY": [
+        0.9,
+        0.9
+      ],
+      "albedo": "walnut_champagne_albedo.jpg",
+      "normal": "walnut_champagne_normal.jpg",
+      "roughnessMap": "walnut_champagne_roughness.jpg",
+      "roughness": 0.44,
+      "metalness": 0.02,
+      "clearcoat": 0.14,
+      "clearcoatRoughness": 0.36,
+      "normalScale": 0.45,
+      "maps": {
+        "albedo": "walnut_champagne_albedo.jpg",
+        "normal": "walnut_champagne_normal.jpg",
+        "roughness": "walnut_champagne_roughness.jpg"
+      },
+      "fileSizesKB": {
+        "albedo": 123.9,
+        "normal": 195.6,
+        "roughness": 79.4
+      },
+      "materialParams": {
+        "roughness": 0.44,
+        "metalness": 0.02,
+        "clearcoat": 0.14,
+        "clearcoatRoughness": 0.36,
+        "normalScale": [
+          0.45,
+          0.45
+        ],
+        "envMapIntensity": 0.25
+      }
+    },
+    "dark_marble_tile": {
+      "id": "dark_marble_tile",
+      "name": "深灰微晶大理石地砖 750x1500 (实拍逆向)",
+      "source": "实拍图/校色_20261117/floor_closeup.jpg",
+      "resolution": 2048,
+      "realSizeMeters": 3.0,
+      "realSizeMetersXY": [
+        3.0,
+        3.0
+      ],
+      "albedo": "dark_marble_tile_albedo.jpg",
+      "normal": "dark_marble_tile_normal.jpg",
+      "roughnessMap": "dark_marble_tile_roughness.jpg",
+      "roughness": 0.28,
+      "metalness": 0.02,
+      "clearcoat": 0.4,
+      "clearcoatRoughness": 0.12,
+      "normalScale": 0.35,
+      "maps": {
+        "albedo": "dark_marble_tile_albedo.jpg",
+        "normal": "dark_marble_tile_normal.jpg",
+        "roughness": "dark_marble_tile_roughness.jpg"
+      },
+      "fileSizesKB": {
+        "albedo": 397.5,
+        "normal": 110.3,
+        "roughness": 125.5
+      },
+      "materialParams": {
+        "roughness": 0.28,
+        "metalness": 0.02,
+        "clearcoat": 0.4,
+        "clearcoatRoughness": 0.12,
+        "normalScale": [
+          0.35,
+          0.35
+        ],
+        "envMapIntensity": 0.35
+      }
+    },
+    "oak_plank_floor": {
+      "id": "oak_plank_floor",
+      "name": "浅暖橡木错拼木地板 (实拍逆向)",
+      "source": "实拍图/IMG_20261108_033611.jpg + 033745.jpg",
+      "resolution": 2048,
+      "realSizeMeters": 1.6,
+      "realSizeMetersXY": [
+        1.6,
+        1.6
+      ],
+      "albedo": "oak_plank_floor_albedo.jpg",
+      "normal": "oak_plank_floor_normal.jpg",
+      "roughnessMap": "oak_plank_floor_roughness.jpg",
+      "roughness": 0.58,
+      "metalness": 0.0,
+      "clearcoat": 0.08,
+      "clearcoatRoughness": 0.42,
+      "normalScale": 0.55,
+      "maps": {
+        "albedo": "oak_plank_floor_albedo.jpg",
+        "normal": "oak_plank_floor_normal.jpg",
+        "roughness": "oak_plank_floor_roughness.jpg"
+      },
+      "fileSizesKB": {
+        "albedo": 439.4,
+        "normal": 513.0,
+        "roughness": 224.9
+      },
+      "materialParams": {
+        "roughness": 0.58,
+        "metalness": 0.0,
+        "clearcoat": 0.08,
+        "clearcoatRoughness": 0.42,
+        "normalScale": [
+          0.55,
+          0.55
+        ],
+        "envMapIntensity": 0.22
+      }
+    },
+    "ext_stone_paint": {
+      "id": "ext_stone_paint",
+      "name": "深咖外墙真石漆 (实拍逆向)",
+      "source": "实拍图/IMG_20261108_033346.jpg",
+      "resolution": 1024,
+      "realSizeMeters": 0.6,
+      "realSizeMetersXY": [
+        0.6,
+        0.6
+      ],
+      "albedo": "ext_stone_paint_albedo.jpg",
+      "normal": "ext_stone_paint_normal.jpg",
+      "roughnessMap": "ext_stone_paint_roughness.jpg",
+      "roughness": 0.9,
+      "metalness": 0.0,
+      "clearcoat": 0.0,
+      "clearcoatRoughness": 0.0,
+      "normalScale": 0.85,
+      "maps": {
+        "albedo": "ext_stone_paint_albedo.jpg",
+        "normal": "ext_stone_paint_normal.jpg",
+        "roughness": "ext_stone_paint_roughness.jpg"
+      },
+      "fileSizesKB": {
+        "albedo": 124.2,
+        "normal": 209.5,
+        "roughness": 50.7
+      },
+      "materialParams": {
+        "roughness": 0.9,
+        "metalness": 0.0,
+        "clearcoat": 0.0,
+        "clearcoatRoughness": 0.0,
+        "normalScale": [
+          0.85,
+          0.85
+        ],
+        "envMapIntensity": 0.16
+      }
+    },
+    "calacatta_tile": {
+      "id": "calacatta_tile",
+      "name": "鱼肚白墙砖与台面 400x800",
+      "source": "procedural-pbr",
+      "resolution": 2048,
+      "realSizeMeters": 1.6,
+      "realSizeMetersXY": [
+        1.6,
+        1.6
+      ],
+      "albedo": "calacatta_tile_albedo.jpg",
+      "normal": "calacatta_tile_normal.jpg",
+      "roughnessMap": "calacatta_tile_roughness.jpg",
+      "roughness": 0.26,
+      "metalness": 0.01,
+      "clearcoat": 0.35,
+      "clearcoatRoughness": 0.14,
+      "normalScale": 0.32,
+      "maps": {
+        "albedo": "calacatta_tile_albedo.jpg",
+        "normal": "calacatta_tile_normal.jpg",
+        "roughness": "calacatta_tile_roughness.jpg"
+      },
+      "fileSizesKB": {
+        "albedo": 212.4,
+        "normal": 107.4,
+        "roughness": 138.4
+      },
+      "materialParams": {
+        "roughness": 0.26,
+        "metalness": 0.01,
+        "clearcoat": 0.35,
+        "clearcoatRoughness": 0.14,
+        "normalScale": [
+          0.32,
+          0.32
+        ],
+        "envMapIntensity": 0.3
+      }
+    },
+    "wall_eggshell": {
+      "id": "wall_eggshell",
+      "name": "室内蛋壳光乳胶漆",
+      "source": "procedural-pbr",
+      "resolution": 1024,
+      "realSizeMeters": 0.5,
+      "realSizeMetersXY": [
+        0.5,
+        0.5
+      ],
+      "albedo": "wall_eggshell_albedo.jpg",
+      "normal": "wall_eggshell_normal.jpg",
+      "roughnessMap": "wall_eggshell_roughness.jpg",
+      "roughness": 0.82,
+      "metalness": 0.0,
+      "clearcoat": 0.0,
+      "clearcoatRoughness": 0.0,
+      "normalScale": 0.22,
+      "maps": {
+        "albedo": "wall_eggshell_albedo.jpg",
+        "normal": "wall_eggshell_normal.jpg",
+        "roughness": "wall_eggshell_roughness.jpg"
+      },
+      "fileSizesKB": {
+        "albedo": 28.2,
+        "normal": 217.0,
+        "roughness": 60.7
+      },
+      "materialParams": {
+        "roughness": 0.82,
+        "metalness": 0.0,
+        "clearcoat": 0.0,
+        "clearcoatRoughness": 0.0,
+        "normalScale": [
+          0.22,
+          0.22
+        ],
+        "envMapIntensity": 0.15
+      }
+    },
+    "boucle_linen": {
+      "id": "boucle_linen",
+      "name": "羊羔绒/粗纺亚麻软包织物",
+      "source": "procedural-pbr",
+      "resolution": 1024,
+      "realSizeMeters": 0.35,
+      "realSizeMetersXY": [
+        0.35,
+        0.35
+      ],
+      "albedo": "boucle_linen_albedo.jpg",
+      "normal": "boucle_linen_normal.jpg",
+      "roughnessMap": "boucle_linen_roughness.jpg",
+      "roughness": 0.9,
+      "metalness": 0.0,
+      "clearcoat": 0.0,
+      "clearcoatRoughness": 0.0,
+      "normalScale": 0.75,
+      "maps": {
+        "albedo": "boucle_linen_albedo.jpg",
+        "normal": "boucle_linen_normal.jpg",
+        "roughness": "boucle_linen_roughness.jpg"
+      },
+      "fileSizesKB": {
+        "albedo": 216.7,
+        "normal": 396.6,
+        "roughness": 129.3
+      },
+      "materialParams": {
+        "roughness": 0.9,
+        "metalness": 0.0,
+        "sheen": 0.65,
+        "sheenRoughness": 0.5,
+        "normalScale": [
+          0.75,
+          0.75
+        ],
+        "envMapIntensity": 0.16
+      }
+    },
+    "berber_rug": {
+      "id": "berber_rug",
+      "name": "剑麻羊毛圈绒地毯",
+      "source": "procedural-pbr",
+      "resolution": 1024,
+      "realSizeMeters": 0.5,
+      "realSizeMetersXY": [
+        0.5,
+        0.5
+      ],
+      "albedo": "berber_rug_albedo.jpg",
+      "normal": "berber_rug_normal.jpg",
+      "roughnessMap": "berber_rug_roughness.jpg",
+      "roughness": 0.92,
+      "metalness": 0.0,
+      "clearcoat": 0.0,
+      "clearcoatRoughness": 0.0,
+      "normalScale": 0.9,
+      "maps": {
+        "albedo": "berber_rug_albedo.jpg",
+        "normal": "berber_rug_normal.jpg",
+        "roughness": "berber_rug_roughness.jpg"
+      },
+      "fileSizesKB": {
+        "albedo": 168.8,
+        "normal": 325.1,
+        "roughness": 104.0
+      },
+      "materialParams": {
+        "roughness": 0.92,
+        "metalness": 0.0,
+        "sheen": 0.55,
+        "sheenRoughness": 0.6,
+        "normalScale": [
+          0.9,
+          0.9
+        ],
+        "envMapIntensity": 0.14
+      }
+    },
+    "brushed_metal": {
+      "id": "brushed_metal",
+      "name": "拉丝不锈钢/香槟金五金",
+      "source": "procedural-pbr",
+      "resolution": 1024,
+      "realSizeMeters": 0.4,
+      "realSizeMetersXY": [
+        0.4,
+        0.4
+      ],
+      "albedo": "brushed_metal_albedo.jpg",
+      "normal": "brushed_metal_normal.jpg",
+      "roughnessMap": "brushed_metal_roughness.jpg",
+      "roughness": 0.26,
+      "metalness": 0.88,
+      "clearcoat": 0.0,
+      "clearcoatRoughness": 0.0,
+      "normalScale": 0.3,
+      "maps": {
+        "albedo": "brushed_metal_albedo.jpg",
+        "normal": "brushed_metal_normal.jpg",
+        "roughness": "brushed_metal_roughness.jpg"
+      },
+      "fileSizesKB": {
+        "albedo": 99.9,
+        "normal": 198.3,
+        "roughness": 34.9
+      },
+      "materialParams": {
+        "roughness": 0.26,
+        "metalness": 0.88,
+        "clearcoat": 0.0,
+        "clearcoatRoughness": 0.0,
+        "normalScale": [
+          0.3,
+          0.3
+        ],
+        "envMapIntensity": 0.85
+      }
+    }
+  }
+}

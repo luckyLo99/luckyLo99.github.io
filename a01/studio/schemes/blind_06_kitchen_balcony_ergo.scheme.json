@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "a01.scheme.v1",
+  "schemeId": "blind_06_kitchen_balcony_ergo",
+  "name": "BAP-06 厨房零嵌冰箱齐平与生活阳台家政柜微让",
+  "description": "Blind Agent Test BAP-06: F-08 至 y=2529mm 消除缩进与插座遮挡，C-09.utility dy=-20mm，0 柜体几何编译",
+  "status": "candidate",
+  "createdAtUtc": "2026-11-27T05:53:52.832Z",
+  "updatedAtUtc": "2026-11-27T05:53:52.832Z",
+  "author": "ai",
+  "tags": [
+    "blind-test",
+    "bap-06",
+    "kitchen",
+    "service-balcony"
+  ],
+  "renovationState": "confirmed_open_balcony",
+  "baselineDigest": "5f70f22a0255c891",
+  "schemeDigest": "7f8d3e06655315f1",
+  "diff": {
+    "addedCabinets": {},
+    "modifiedCabinets": {},
+    "removedCabinetIds": [],
+    "addedFurniture": {},
+    "modifiedFurniture": {
+      "furniture:C-09.utility": {
+        "id": "furniture:C-09.utility",
+        "name": "生活阳台全铝防水家政高柜",
+        "shortName": "全铝防水柜",
+        "roomId": "room:service_balcony",
+        "category": "storage",
+        "mountType": "floor",
+        "glbSlug": "servbalc_c09_utility_cab",
+        "pose": {
+          "xMm": 8890,
+          "yMm": 3030,
+          "zMm": 2,
+          "rotDeg": 180
+        },
+        "dims": {
+          "widthMm": 580,
+          "depthMm": 540,
+          "heightMm": 2120
+        },
+        "skirtingOffsetMm": 0,
+        "wallSnapEnabled": true,
+        "locked": false,
+        "visible": true,
+        "ergonomicNote": "全铝蜂窝板防水防晒，紧邻洗烘塔收纳洗衣液与清洁工具。"
+      },
+      "furniture:F-08": {
+        "id": "furniture:F-08",
+        "name": "厨房零嵌十字四门冰箱 (830×600×1900)",
+        "shortName": "零嵌四门冰箱",
+        "roomId": "room:kitchen",
+        "category": "appliance",
+        "mountType": "floor",
+        "glbSlug": "kitchen_f08_fridge",
+        "pose": {
+          "xMm": 4867,
+          "yMm": 2529,
+          "zMm": 2,
+          "rotDeg": 90
+        },
+        "dims": {
+          "widthMm": 830,
+          "depthMm": 600,
+          "heightMm": 1900
+        },
+        "skirtingOffsetMm": 0,
+        "wallSnapEnabled": true,
+        "locked": false,
+        "visible": true,
+        "ergonomicNote": "厨房推拉门单扇最大净宽 712mm（入场前须核验拆外包装箱净厚），且建议前移与 2829mm 操作台齐平以利 >90° 开门。"
+      }
+    },
+    "removedFurnitureIds": [],
+    "materialOverrides": {},
+    "definitionMaterials": {},
+    "customGroups": {}
+  },
+  "metadata": {
+    "changedEntityIds": [
+      "furniture:C-09.utility",
+      "furniture:F-08"
+    ],
+    "toolCallCount": 2,
+    "notes": [],
+    "validationSummary": {
+      "blockerCount": 1,
+      "warningCount": 11,
+      "hardGatePassed": false,
+      "readinessLevel": "GEOMETRY_VERIFIED"
+    }
+  }
+}

@@ -1,0 +1,507 @@
+{
+  "schemaVersion": "a01.scheme.v1",
+  "schemes": [
+    {
+      "schemeId": "a01_redesign_c_daily",
+      "file": "a01_redesign_c_daily.scheme.json",
+      "name": "2026重设计主推（方案C·办公睡眠分离）",
+      "status": "candidate",
+      "tags": [
+        "唯一主推",
+        "方案C·办公睡眠分离",
+        "双闭门双27屏",
+        "单主茶几800×640",
+        "SD_BALCONY双态安全"
+      ],
+      "updatedAtUtc": "2026-12-06T02:27:39.738Z"
+    },
+    {
+      "schemeId": "a01_redesign_c_hotpot",
+      "file": "a01_redesign_c_hotpot.scheme.json",
+      "name": "方案C · 六人火锅聚餐态（2000×800展开）",
+      "status": "candidate",
+      "tags": [
+        "方案C·六人火锅",
+        "2000×800展开",
+        "端锅690mm",
+        "退椅640mm"
+      ],
+      "updatedAtUtc": "2026-12-06T02:27:40.017Z"
+    },
+    {
+      "schemeId": "a01_redesign_c_guest_open",
+      "file": "a01_redesign_c_guest_open.scheme.json",
+      "name": "方案C · 书房客床展开态（墨菲床1.25m）",
+      "status": "candidate",
+      "tags": [
+        "方案C·书房留宿",
+        "墨菲床展开1250mm",
+        "转椅自动避让"
+      ],
+      "updatedAtUtc": "2026-12-06T02:27:40.150Z"
+    },
+    {
+      "schemeId": "a01_redesign_b_care_switch",
+      "file": "a01_redesign_b_care_switch.scheme.json",
+      "name": "备选切换 · 方案B父母照护态（主卧套间）",
+      "status": "candidate",
+      "tags": [
+        "备选切换·方案B",
+        "父母主卧套间",
+        "助行器切换预案"
+      ],
+      "updatedAtUtc": "2026-12-06T02:27:40.275Z"
+    },
+    {
+      "schemeId": "a01_warm_work_kitchen",
+      "file": "a01_warm_work_kitchen.scheme.json",
+      "name": "泰蓉府 A01 · 日常主案",
+      "status": "candidate",
+      "tags": [
+        "双屏实摆示意",
+        "主卧后撤 740 mm",
+        "冰箱开门与散热待实演"
+      ],
+      "updatedAtUtc": "2026-12-02T01:46:06.874Z"
+    },
+    {
+      "schemeId": "a01_warm_dining_hotpot",
+      "file": "a01_warm_dining_hotpot.scheme.json",
+      "name": "泰蓉府 A01 · 六人聚餐（同版全屋）",
+      "status": "candidate",
+      "tags": [
+        "6 把餐椅同步后撤",
+        "端菜 690 mm",
+        "桌柜距 1019 mm"
+      ],
+      "updatedAtUtc": "2026-12-02T01:46:06.874Z"
+    },
+    {
+      "schemeId": "a01_warm_care_reserve",
+      "file": "a01_warm_care_reserve.scheme.json",
+      "name": "泰蓉府 A01 · 主卧照护（同版全屋）",
+      "status": "candidate",
+      "tags": [
+        "主卧照护预案",
+        "次卧单屏备用工位",
+        "沿用四人日常餐区"
+      ],
+      "updatedAtUtc": "2026-12-02T01:46:06.874Z"
+    },
+    {
+      "schemeId": "a01_warm_dining_daily",
+      "file": "a01_warm_dining_daily.scheme.json",
+      "name": "分项参考 · 四人餐区",
+      "status": "candidate",
+      "tags": [
+        "4 把餐椅同步后撤",
+        "端菜 690 mm",
+        "桌柜距 1019 mm"
+      ],
+      "updatedAtUtc": "2026-12-02T01:46:06.874Z"
+    },
+    {
+      "schemeId": "a01_warm_service_access",
+      "file": "a01_warm_service_access.scheme.json",
+      "name": "分项参考 · 生活阳台",
+      "status": "candidate",
+      "tags": [
+        "生活阳台可拆薄柜",
+        "柜体 600×480×1960 mm",
+        "设备与检修待现场联验"
+      ],
+      "updatedAtUtc": "2026-12-02T01:46:06.874Z"
+    },
+    {
+      "schemeId": "a01_care_mode_bedroom1_optimized",
+      "file": "a01_care_mode_bedroom1_optimized.scheme.json",
+      "name": "父母照护备选 A：现父母房床侧助行器优化版 (诚实揭示510mm走廊与350mm坐便边距)",
+      "status": "candidate",
+      "tags": [
+        "a01_final4",
+        "elderly_care",
+        "bedroom1",
+        "p01"
+      ],
+      "updatedAtUtc": "2026-11-27T10:29:29.127Z"
+    },
+    {
+      "schemeId": "a01_care_mode_master_suite",
+      "file": "a01_care_mode_master_suite.scheme.json",
+      "name": "父母照护备选 B：主卧套间直达主卫无障碍版 + 次卧2次级单屏工位",
+      "status": "candidate",
+      "tags": [
+        "a01_final4",
+        "elderly_care",
+        "master_suite",
+        "walker_accessible",
+        "bed2_secondary_wfh",
+        "p02",
+        "p04",
+        "p05"
+      ],
+      "updatedAtUtc": "2026-11-27T10:29:29.374Z"
+    },
+    {
+      "schemeId": "a01_final_chengdu_homelife",
+      "file": "a01_final_chengdu_homelife.scheme.json",
+      "name": "泰蓉府 A01 FINAL — 成都全屋定制与居家生活终稿方案",
+      "status": "candidate",
+      "tags": [
+        "a01_final",
+        "whole_house",
+        "chengdu",
+        "f06_b3_1",
+        "south_s2_1",
+        "double_track_sliding",
+        "wfh_study"
+      ],
+      "updatedAtUtc": "2026-11-27T10:29:28.992Z"
+    },
+    {
+      "schemeId": "a01_v3_1_chief_recommended",
+      "file": "a01_v3_1_chief_recommended.scheme.json",
+      "name": "泰蓉府 A01 V3.1 全屋统筹主推方案",
+      "status": "candidate",
+      "tags": [
+        "whole_house",
+        "recommended",
+        "v3_1",
+        "f06_b3_1",
+        "south_s2_1",
+        "kitchen_taupe"
+      ],
+      "updatedAtUtc": "2026-11-27T05:16:01.455Z"
+    },
+    {
+      "schemeId": "a01_v3_chief_recommended",
+      "file": "a01_v3_chief_recommended.scheme.json",
+      "name": "泰蓉府 A01 V3 全屋统筹主推方案",
+      "status": "candidate",
+      "tags": [
+        "whole_house",
+        "recommended",
+        "v3",
+        "f06_b3",
+        "south_s2"
+      ],
+      "updatedAtUtc": "2026-11-26T15:55:36.957Z"
+    },
+    {
+      "schemeId": "baseline_a01",
+      "file": "baseline_a01.scheme.json",
+      "name": "A01 Baseline Reference (Zero Diff)",
+      "status": "baseline",
+      "tags": [
+        "baseline",
+        "a01"
+      ],
+      "updatedAtUtc": "2026-11-26T00:00:00.000Z"
+    },
+    {
+      "schemeId": "f06_b2_end_tower",
+      "file": "f06_b2_end_tower.scheme.json",
+      "name": "F-06 方案 B2：走廊端 400mm 单塔 + 2840mm 连续悬浮低柜",
+      "status": "candidate",
+      "tags": [
+        "north_tv_wall",
+        "f06",
+        "candidate",
+        "v3"
+      ],
+      "updatedAtUtc": "2026-11-26T15:55:36.335Z"
+    },
+    {
+      "schemeId": "f06_b3_1_refined_rhythm",
+      "file": "f06_b3_1_refined_rhythm.scheme.json",
+      "name": "F-06 方案 B3.1（V3.1 精修）：功能对齐非对称韵律 + 连续悬浮洗地灯带",
+      "status": "candidate",
+      "tags": [
+        "north_tv_wall",
+        "f06",
+        "v3_1",
+        "priority"
+      ],
+      "updatedAtUtc": "2026-11-27T05:16:00.827Z"
+    },
+    {
+      "schemeId": "f06_b3_continuous_low",
+      "file": "f06_b3_continuous_low.scheme.json",
+      "name": "F-06 方案 B3（主推）：无高塔 3240mm 极简悬浮低柜通贯",
+      "status": "candidate",
+      "tags": [
+        "north_tv_wall",
+        "f06",
+        "priority",
+        "v3"
+      ],
+      "updatedAtUtc": "2026-11-26T15:55:36.443Z"
+    },
+    {
+      "schemeId": "f06_b4_light_floating_shelf",
+      "file": "f06_b4_light_floating_shelf.scheme.json",
+      "name": "F-06 方案 B4：3240mm 悬浮低柜 + 240mm 齐顶轻薄悬空吊柜",
+      "status": "candidate",
+      "tags": [
+        "north_tv_wall",
+        "f06",
+        "candidate",
+        "v3",
+        "rev2"
+      ],
+      "updatedAtUtc": "2026-11-26T15:55:36.494Z"
+    },
+    {
+      "schemeId": "master_v31_airy_bay_study",
+      "file": "master_v31_airy_bay_study.scheme.json",
+      "name": "主卧套间方案（V3.1 精修）：通透飘窗退让书桌 + C-04A 净高与衣帽间修复",
+      "status": "candidate",
+      "tags": [
+        "master_bedroom",
+        "c04a",
+        "bay_window",
+        "v3_1"
+      ],
+      "updatedAtUtc": "2026-11-27T05:16:01.216Z"
+    },
+    {
+      "schemeId": "south_s1_unified_850_datum",
+      "file": "south_s1_unified_850_datum.scheme.json",
+      "name": "南墙方案 S1：C-03/C-02 齐平 430mm 通贯 + 避开关高柜衔接",
+      "status": "candidate",
+      "tags": [
+        "south_wall",
+        "c02_c03",
+        "candidate",
+        "v3"
+      ],
+      "updatedAtUtc": "2026-11-26T15:55:36.586Z"
+    },
+    {
+      "schemeId": "south_s2_1_quiet_waterbar",
+      "file": "south_s2_1_quiet_waterbar.scheme.json",
+      "name": "南墙方案 S2.1（V3.1 精修）：静默免拉手背景 + 水吧主角 + C-03 集成家政仓",
+      "status": "candidate",
+      "tags": [
+        "south_wall",
+        "c02_c03",
+        "v3_1",
+        "priority"
+      ],
+      "updatedAtUtc": "2026-11-27T05:16:00.945Z"
+    },
+    {
+      "schemeId": "south_s2_low_bridge_breathing",
+      "file": "south_s2_low_bridge_breathing.scheme.json",
+      "name": "南墙方案 S2（主推）：850mm 矮台过渡衔接 + 全墙水平基准统一",
+      "status": "candidate",
+      "tags": [
+        "south_wall",
+        "c02_c03",
+        "priority",
+        "v3"
+      ],
+      "updatedAtUtc": "2026-11-26T15:55:36.673Z"
+    },
+    {
+      "schemeId": "south_s3_decoupled_breathing",
+      "file": "south_s3_decoupled_breathing.scheme.json",
+      "name": "南墙方案 S3：1040mm 建筑过门留白 + 紧凑水吧餐边柜",
+      "status": "candidate",
+      "tags": [
+        "south_wall",
+        "c02_c03",
+        "candidate",
+        "v3"
+      ],
+      "updatedAtUtc": "2026-11-26T15:55:36.756Z"
+    },
+    {
+      "schemeId": "study_dual_mode_guest_unfolded",
+      "file": "study_dual_mode_guest_unfolded.scheme.json",
+      "name": "书房办公↔留客真双模方案（客床展开态验证）",
+      "status": "candidate",
+      "tags": [
+        "study",
+        "dual_mode",
+        "guest_unfolded",
+        "gap4",
+        "v3"
+      ],
+      "updatedAtUtc": "2026-11-26T15:55:34.265Z"
+    },
+    {
+      "schemeId": "study_dual_mode_office",
+      "file": "study_dual_mode_office.scheme.json",
+      "name": "书房办公↔留客真双模方案（日常办公态）",
+      "status": "candidate",
+      "tags": [
+        "study",
+        "dual_mode",
+        "office",
+        "gap4",
+        "v3"
+      ],
+      "updatedAtUtc": "2026-11-26T15:55:34.199Z"
+    },
+    {
+      "schemeId": "study_v31_dual_purpose_refined",
+      "file": "study_v31_dual_purpose_refined.scheme.json",
+      "name": "书房方案 A（V3.1 精修）：90° 真双模办公↔1.44m 客床 + 260mm 轻薄吊柜",
+      "status": "candidate",
+      "tags": [
+        "study",
+        "dual_mode",
+        "v3_1",
+        "tradeoff_a"
+      ],
+      "updatedAtUtc": "2026-11-27T05:16:01.037Z"
+    },
+    {
+      "schemeId": "study_v31_spacious_office_daybed",
+      "file": "study_v31_spacious_office_daybed.scheme.json",
+      "name": "书房方案 B（V3.1 诚实取舍）：1.56m 宽适日常办公 + 轻盈阅读单人塌",
+      "status": "candidate",
+      "tags": [
+        "study",
+        "wfh_first",
+        "daybed",
+        "v3_1",
+        "tradeoff_b"
+      ],
+      "updatedAtUtc": "2026-11-27T05:16:01.130Z"
+    },
+    {
+      "schemeId": "zc_01_c02_split",
+      "file": "zc_01_c02_split.scheme.json",
+      "name": "ZCC-01 · C-02 独立长虹玻璃酒食高柜拆分",
+      "status": "candidate",
+      "tags": [
+        "zcc",
+        "zc_01",
+        "cabinet_split",
+        "c02"
+      ],
+      "updatedAtUtc": "2026-11-26T15:25:32.422Z"
+    },
+    {
+      "schemeId": "zc_02_c06_reorder",
+      "file": "zc_02_c06_reorder.scheme.json",
+      "name": "ZCC-02 · C-06 抽屉模块居中对称重排",
+      "status": "candidate",
+      "tags": [
+        "zcc",
+        "zc_02",
+        "module_reorder",
+        "c06"
+      ],
+      "updatedAtUtc": "2026-11-26T15:34:59.753Z"
+    },
+    {
+      "schemeId": "zc_03_dining_tv_axis",
+      "file": "zc_03_dining_tv_axis.scheme.json",
+      "name": "ZCC-03 · 餐桌椅编组东移 60mm + 沙发茶几视听对中",
+      "status": "candidate",
+      "tags": [
+        "zcc",
+        "zc_03",
+        "furniture_group",
+        "tv_axis"
+      ],
+      "updatedAtUtc": "2026-11-26T15:35:13.604Z"
+    },
+    {
+      "schemeId": "zc_04_cosmetic_materials",
+      "file": "zc_04_cosmetic_materials.scheme.json",
+      "name": "ZCC-04 · C-04C 奶杏肤感门板 + F-05 马鞍棕皮（零几何重建）",
+      "status": "candidate",
+      "tags": [
+        "zcc",
+        "zc_04",
+        "cosmetic_material",
+        "zero_rebuild"
+      ],
+      "updatedAtUtc": "2026-11-26T15:36:15.154Z"
+    },
+    {
+      "schemeId": "zc_05_f14b_reeded_sliding",
+      "file": "zc_05_f14b_reeded_sliding.scheme.json",
+      "name": "ZCC-05 · F-14B mod_f14b_1 极窄框长虹玻璃推拉门升级",
+      "status": "candidate",
+      "tags": [
+        "zcc",
+        "zc_05",
+        "structural_material",
+        "sliding_door",
+        "f14b"
+      ],
+      "updatedAtUtc": "2026-11-26T15:36:27.902Z"
+    },
+    {
+      "schemeId": "zc_06_c05_elderly_ergo",
+      "file": "zc_06_c05_elderly_ergo.scheme.json",
+      "name": "ZCC-06 · 父母房 C-05 适老黄金区重构",
+      "status": "candidate",
+      "tags": [
+        "zcc",
+        "zc_06",
+        "elderly_ergonomics",
+        "c05"
+      ],
+      "updatedAtUtc": "2026-11-26T15:36:41.041Z"
+    },
+    {
+      "schemeId": "zc_07_balcony_declutter",
+      "file": "zc_07_balcony_declutter.scheme.json",
+      "name": "ZCC-07 · 景观阳台留白减法与动线疏通",
+      "status": "candidate",
+      "tags": [
+        "zcc",
+        "zc_07",
+        "whitespace",
+        "balcony"
+      ],
+      "updatedAtUtc": "2026-11-26T15:36:57.138Z"
+    },
+    {
+      "schemeId": "zc_08_balc_bench_lock",
+      "file": "zc_08_balc_bench_lock.scheme.json",
+      "name": "ZCC-08 · 阳台东北段独立观景矮柜 + F-06 锁保护",
+      "status": "candidate",
+      "tags": [
+        "zcc",
+        "zc_08",
+        "instantiate_cabinet",
+        "lock_guard"
+      ],
+      "updatedAtUtc": "2026-11-26T15:37:52.520Z"
+    },
+    {
+      "schemeId": "zc_09_study_guest_mode",
+      "file": "zc_09_study_guest_mode.scheme.json",
+      "name": "ZCC-09 · 书房客房模式展开与吊柜客用分格（Round-2 验证）",
+      "status": "candidate",
+      "tags": [
+        "zcc",
+        "zc_09",
+        "dual_mode",
+        "study",
+        "round2"
+      ],
+      "updatedAtUtc": "2026-11-26T16:11:23.149Z"
+    },
+    {
+      "schemeId": "zc_10_master_bed2_refine",
+      "file": "zc_10_master_bed2_refine.scheme.json",
+      "name": "ZCC-10 · 主卧 C-04A 2684mm 净高收口 + 次卧2床头柜西移 25mm",
+      "status": "candidate",
+      "tags": [
+        "zcc",
+        "zc_10",
+        "persistence",
+        "undo_roundtrip"
+      ],
+      "updatedAtUtc": "2026-11-26T15:38:27.708Z"
+    }
+  ]
+}

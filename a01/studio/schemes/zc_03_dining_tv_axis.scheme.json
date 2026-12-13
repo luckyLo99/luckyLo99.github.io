@@ -1,0 +1,284 @@
+{
+  "schemaVersion": "a01.scheme.v1",
+  "schemeId": "zc_03_dining_tv_axis",
+  "name": "ZCC-03 · 餐桌椅编组东移 60mm + 沙发茶几视听对中",
+  "description": "餐桌与四把餐椅成组同步 +60mm 释放水吧操作距，沙发与茶几 centerX 精准对齐 75 寸电视真实中心 x=1850mm，并自检联动移让沙发旁胡桃木边几 F-05.side_table 消除 70mm 干涉",
+  "status": "candidate",
+  "createdAtUtc": "2026-11-26T15:35:13.604Z",
+  "updatedAtUtc": "2026-11-26T15:35:13.604Z",
+  "author": "ai",
+  "tags": [
+    "zcc",
+    "zc_03",
+    "furniture_group",
+    "tv_axis"
+  ],
+  "renovationState": "confirmed_open_balcony",
+  "baselineDigest": "5f70f22a0255c891",
+  "schemeDigest": "02e4aba9993ed1ca",
+  "diff": {
+    "addedCabinets": {},
+    "modifiedCabinets": {},
+    "removedCabinetIds": [],
+    "addedFurniture": {},
+    "modifiedFurniture": {
+      "furniture:F-01": {
+        "id": "furniture:F-01",
+        "name": "餐厅 1.6m 白蜡木 R60 圆角餐桌",
+        "shortName": "1.6m 实木餐桌",
+        "roomId": "room:living_dining",
+        "category": "table",
+        "mountType": "floor",
+        "glbSlug": "dining_f01_table",
+        "pose": {
+          "xMm": 2350,
+          "yMm": 1715,
+          "zMm": 2,
+          "rotDeg": 90
+        },
+        "dims": {
+          "widthMm": 1600,
+          "depthMm": 850,
+          "heightMm": 750
+        },
+        "skirtingOffsetMm": 0,
+        "wallSnapEnabled": false,
+        "locked": false,
+        "visible": true,
+        "ergonomicNote": "距餐边柜 C-02 净距 849mm（满足抽拉餐椅 >=800mm 舒适红线）。"
+      },
+      "furniture:F-02.chair_1": {
+        "id": "furniture:F-02.chair_1",
+        "name": "白蜡木亚麻餐椅 #1 (西侧靠北)",
+        "shortName": "餐椅 #1",
+        "roomId": "room:living_dining",
+        "category": "seating",
+        "mountType": "floor",
+        "glbSlug": "dining_chair_wishbone",
+        "pose": {
+          "xMm": 2000,
+          "yMm": 1060,
+          "zMm": 2,
+          "rotDeg": 90
+        },
+        "dims": {
+          "widthMm": 480,
+          "depthMm": 480,
+          "heightMm": 800
+        },
+        "skirtingOffsetMm": 12,
+        "wallSnapEnabled": false,
+        "locked": false,
+        "visible": true,
+        "ergonomicNote": "可自由拖出模拟落座净距与餐边柜过道宽度。"
+      },
+      "furniture:F-02.chair_2": {
+        "id": "furniture:F-02.chair_2",
+        "name": "白蜡木亚麻餐椅 #2 (西侧靠南)",
+        "shortName": "餐椅 #2",
+        "roomId": "room:living_dining",
+        "category": "seating",
+        "mountType": "floor",
+        "glbSlug": "dining_chair_wishbone",
+        "pose": {
+          "xMm": 2700,
+          "yMm": 1060,
+          "zMm": 2,
+          "rotDeg": 90
+        },
+        "dims": {
+          "widthMm": 480,
+          "depthMm": 480,
+          "heightMm": 800
+        },
+        "skirtingOffsetMm": 12,
+        "wallSnapEnabled": false,
+        "locked": false,
+        "visible": true,
+        "ergonomicNote": "可自由拖出模拟落座净距与入户玄关动线。"
+      },
+      "furniture:F-02.chair_3": {
+        "id": "furniture:F-02.chair_3",
+        "name": "白蜡木亚麻餐椅 #3 (东侧靠北)",
+        "shortName": "餐椅 #3",
+        "roomId": "room:living_dining",
+        "category": "seating",
+        "mountType": "floor",
+        "glbSlug": "dining_chair_wishbone",
+        "pose": {
+          "xMm": 2000,
+          "yMm": 2370,
+          "zMm": 2,
+          "rotDeg": 270
+        },
+        "dims": {
+          "widthMm": 480,
+          "depthMm": 480,
+          "heightMm": 800
+        },
+        "skirtingOffsetMm": 12,
+        "wallSnapEnabled": false,
+        "locked": false,
+        "visible": true,
+        "ergonomicNote": "东侧紧邻客餐厅主通道，建议保持靠桌收拢。"
+      },
+      "furniture:F-02.chair_4": {
+        "id": "furniture:F-02.chair_4",
+        "name": "白蜡木亚麻餐椅 #4 (东侧靠南)",
+        "shortName": "餐椅 #4",
+        "roomId": "room:living_dining",
+        "category": "seating",
+        "mountType": "floor",
+        "glbSlug": "dining_chair_wishbone",
+        "pose": {
+          "xMm": 2700,
+          "yMm": 2370,
+          "zMm": 2,
+          "rotDeg": 270
+        },
+        "dims": {
+          "widthMm": 480,
+          "depthMm": 480,
+          "heightMm": 800
+        },
+        "skirtingOffsetMm": 12,
+        "wallSnapEnabled": false,
+        "locked": false,
+        "visible": true,
+        "ergonomicNote": "靠近厨房门前交汇区，可拖拽核验上菜动线。"
+      },
+      "furniture:F-03": {
+        "id": "furniture:F-03",
+        "name": "客厅 2.3m 高脚亚麻直排三人沙发",
+        "shortName": "2.3m 亚麻沙发",
+        "roomId": "room:living_dining",
+        "category": "seating",
+        "mountType": "floor",
+        "glbSlug": "living_f03_sofa",
+        "pose": {
+          "xMm": 1850,
+          "yMm": 3925,
+          "zMm": 2,
+          "rotDeg": 90
+        },
+        "dims": {
+          "widthMm": 2300,
+          "depthMm": 950,
+          "heightMm": 830
+        },
+        "skirtingOffsetMm": 12,
+        "wallSnapEnabled": true,
+        "locked": false,
+        "visible": true,
+        "ergonomicNote": "140mm 高脚通透扫地机可进；距电视墙视距约 2.6m 匹配 75 寸电视。"
+      },
+      "furniture:F-04": {
+        "id": "furniture:F-04",
+        "name": "客厅跑道圆实木茶几 + 洞石花器",
+        "shortName": "跑道圆茶几",
+        "roomId": "room:living_dining",
+        "category": "table",
+        "mountType": "floor",
+        "glbSlug": "living_f04_coffee_table",
+        "pose": {
+          "xMm": 1850,
+          "yMm": 5080,
+          "zMm": 2,
+          "rotDeg": 90
+        },
+        "dims": {
+          "widthMm": 1100,
+          "depthMm": 520,
+          "heightMm": 450
+        },
+        "skirtingOffsetMm": 12,
+        "wallSnapEnabled": false,
+        "locked": false,
+        "visible": true,
+        "ergonomicNote": "距沙发前沿 420mm 黄金取物净距；距电视柜 878mm 宽敞通行。"
+      },
+      "furniture:F-05.side_table": {
+        "id": "furniture:F-05.side_table",
+        "name": "胡桃木 C 型沙发边几 (Ø420)",
+        "shortName": "胡桃木边几",
+        "roomId": "room:living_dining",
+        "category": "table",
+        "mountType": "floor",
+        "glbSlug": "living_f05_side_table",
+        "pose": {
+          "xMm": 440,
+          "yMm": 3920,
+          "zMm": 2,
+          "rotDeg": 0
+        },
+        "dims": {
+          "widthMm": 420,
+          "depthMm": 420,
+          "heightMm": 560
+        },
+        "skirtingOffsetMm": 12,
+        "wallSnapEnabled": false,
+        "locked": false,
+        "visible": true,
+        "ergonomicNote": "置于沙发扶手旁随手放茶杯与手机。"
+      }
+    },
+    "removedFurnitureIds": [],
+    "materialOverrides": {},
+    "definitionMaterials": {},
+    "customGroups": {
+      "group:furn_living_dining": {
+        "id": "group:furn_living_dining",
+        "name": "room:living_dining",
+        "layerId": "L4_MOVABLE_FURNITURE",
+        "locked": false,
+        "userLocked": false,
+        "memberIds": [
+          "furniture:F-01.pendant",
+          "furniture:F-03",
+          "furniture:F-04",
+          "furniture:F-04.rug",
+          "furniture:F-05.side_table",
+          "furniture:F-05.lounge_chair",
+          "furniture:F-06.plant"
+        ],
+        "revision": 1
+      },
+      "group:zc03_dining_set": {
+        "id": "group:zc03_dining_set",
+        "name": "餐厅餐桌椅联动编组 (F-01 + F-02×4)",
+        "layerId": "L4_MOVABLE_FURNITURE",
+        "locked": false,
+        "userLocked": false,
+        "memberIds": [
+          "furniture:F-01",
+          "furniture:F-02.chair_1",
+          "furniture:F-02.chair_2",
+          "furniture:F-02.chair_3",
+          "furniture:F-02.chair_4"
+        ],
+        "revision": 1
+      }
+    }
+  },
+  "metadata": {
+    "changedEntityIds": [
+      "furniture:F-01",
+      "furniture:F-02.chair_1",
+      "furniture:F-02.chair_2",
+      "furniture:F-02.chair_3",
+      "furniture:F-02.chair_4",
+      "furniture:F-03",
+      "furniture:F-04",
+      "furniture:F-05.side_table"
+    ],
+    "toolCallCount": 0,
+    "notes": [],
+    "validationSummary": {
+      "blockerCount": 1,
+      "warningCount": 12,
+      "hardGatePassed": false,
+      "readinessLevel": "GEOMETRY_VERIFIED"
+    }
+  }
+}

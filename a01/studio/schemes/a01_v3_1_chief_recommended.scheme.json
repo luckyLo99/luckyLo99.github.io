@@ -1,0 +1,3161 @@
+{
+  "schemaVersion": "a01.scheme.v1",
+  "schemeId": "a01_v3_1_chief_recommended",
+  "name": "泰蓉府 A01 V3.1 全屋统筹主推方案",
+  "description": "V3.1 全屋校准统筹版：北墙 F-06 B3.1（电视背板对齐韵律+全贯通2700K悬浮洗地灯+绿植入角）+ 南墙 S2.1（静默免拉手暖白背景+暖木水吧主角+C-03集成家政仓）+ 主卧通透退飘窗书桌（320mm窗帘呼吸缝+260mm薄吊柜+2640+40mm净高修复）+ 衣帽间 2290mm 避顶 + 父母房 C-05 黄金拿取优化（诚实分列结构走廊限制）+ 书房 90° 真双模 260mm 薄吊柜 + 厨房 C-07 暖灰褐吊柜与 F-08 齐平暖米灰和谐化。",
+  "status": "candidate",
+  "createdAtUtc": "2026-11-27T05:16:01.455Z",
+  "updatedAtUtc": "2026-11-27T05:16:01.455Z",
+  "author": "ai",
+  "tags": [
+    "whole_house",
+    "recommended",
+    "v3_1",
+    "f06_b3_1",
+    "south_s2_1",
+    "kitchen_taupe"
+  ],
+  "renovationState": "confirmed_open_balcony",
+  "baselineDigest": "5f70f22a0255c891",
+  "schemeDigest": "465498e21d6da8b2",
+  "diff": {
+    "addedCabinets": {
+      "cabinet:C-02-BRIDGE": {
+        "id": "cabinet:C-02-BRIDGE",
+        "legacyCode": "C-02-BR",
+        "name": "拆门位 850mm 静默矮台衔接柜 (零撞梁·全避开关)",
+        "roomId": "room:living_dining",
+        "pose": {
+          "xMm": 72,
+          "yMm": 172,
+          "zMm": 0,
+          "rotDeg": 90
+        },
+        "widthAnchor": "center",
+        "depthAnchor": "back",
+        "totalWidthMm": 465,
+        "primaryDepthMm": 418,
+        "totalHeightMm": 850,
+        "fillersMm": {
+          "left": 0,
+          "right": 0,
+          "top": 0
+        },
+        "cutouts": [],
+        "modules": [
+          {
+            "id": "mod_c02_bridge_low",
+            "code": "C-02-BR",
+            "name": "850mm 静默矮台过渡柜",
+            "kind": "wardrobe_module",
+            "localPose": {
+              "dxMm": 0,
+              "dyMm": 0,
+              "dzMm": 0,
+              "localRotDeg": 0
+            },
+            "widthMm": 465,
+            "widthConstraint": {
+              "mode": "proportional",
+              "minMm": 300,
+              "maxMm": 1600
+            },
+            "depthMm": 418,
+            "heightMm": 850,
+            "carcass": {
+              "sideThickMm": 18,
+              "topBotThickMm": 18,
+              "backThickMm": 9,
+              "backRecessMm": 18,
+              "toeKickMm": 80,
+              "edgeBandingMm": 1.5,
+              "bodyMaterialId": "mat:cab_body_warm"
+            },
+            "front": {
+              "motion": "hinged_left",
+              "maxOpenAngleDeg": 105,
+              "openRatio": 0,
+              "materialId": "mat:cab_matte_white",
+              "glassFrame": false,
+              "handleStyle": "j_pull",
+              "handleProtrusionMm": 0,
+              "hingeSpec": {
+                "modelLabel": "110° 全盖阻尼铰链 (标准基准)",
+                "doorThickMm": 18,
+                "hingeCupOffsetMm": 22,
+                "innerPivotInsetMm": 4,
+                "innerDrawerClearanceMm": 28
+              }
+            },
+            "interior": {
+              "kind": "leaf",
+              "id": "lf_mod_c02_bridge_low",
+              "role": "shelf_stack",
+              "label": "活动层板收纳区",
+              "components": [
+                {
+                  "id": "cmp_mod_c02_bridge_low_sh",
+                  "kind": "shelf",
+                  "label": "活动层板×1",
+                  "shelfCount": 1,
+                  "adjustable": true
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "modifiedCabinets": {
+      "cabinet:C-02": {
+        "id": "cabinet:C-02",
+        "legacyCode": "C-02",
+        "name": "餐厅满墙水吧餐边柜组合",
+        "roomId": "room:living_dining",
+        "pose": {
+          "xMm": 1872,
+          "yMm": 172,
+          "zMm": 0,
+          "rotDeg": 90
+        },
+        "widthAnchor": "left",
+        "depthAnchor": "back",
+        "totalWidthMm": 3135,
+        "primaryDepthMm": 418,
+        "totalHeightMm": 2350,
+        "fillersMm": {
+          "left": 15,
+          "right": 20,
+          "top": 0
+        },
+        "cutouts": [],
+        "modules": [
+          {
+            "id": "mod_c02_pantry",
+            "code": "C-02B",
+            "name": "静默免拉手餐厨备品高柜 (隐入背景)",
+            "kind": "wardrobe_module",
+            "localPose": {
+              "dxMm": 0,
+              "dyMm": 1097.5,
+              "dzMm": 0,
+              "localRotDeg": 0
+            },
+            "widthMm": 900,
+            "widthConstraint": {
+              "mode": "proportional",
+              "minMm": 680,
+              "maxMm": 1200
+            },
+            "depthMm": 418,
+            "heightMm": 2350,
+            "carcass": {
+              "sideThickMm": 18,
+              "topBotThickMm": 18,
+              "backThickMm": 9,
+              "backRecessMm": 18,
+              "toeKickMm": 80,
+              "edgeBandingMm": 1.5,
+              "bodyMaterialId": "mat:cab_body_warm"
+            },
+            "front": {
+              "motion": "double_hinged",
+              "maxOpenAngleDeg": 105,
+              "openRatio": 0,
+              "materialId": "mat:cab_matte_white",
+              "glassFrame": false,
+              "handleStyle": "push_rebound",
+              "handleProtrusionMm": 0,
+              "hingeSpec": {
+                "modelLabel": "110° 全盖阻尼铰链 (标准基准)",
+                "doorThickMm": 18,
+                "hingeCupOffsetMm": 22,
+                "innerPivotInsetMm": 4,
+                "innerDrawerClearanceMm": 28
+              }
+            },
+            "interior": {
+              "kind": "leaf",
+              "id": "c02b_lf_vitrine",
+              "role": "open_niche",
+              "label": "发光层板展示/书格区",
+              "components": [
+                {
+                  "id": "c02b_sh",
+                  "kind": "shelf",
+                  "label": "展示层板×4",
+                  "shelfCount": 4,
+                  "adjustable": true,
+                  "materialId": "mat:wood_oak"
+                },
+                {
+                  "id": "c02b_led",
+                  "kind": "led_strip",
+                  "label": "3000K层板暖光灯带",
+                  "ledKelvin": 3000,
+                  "materialId": "mat:led_3000k"
+                }
+              ]
+            }
+          },
+          {
+            "id": "mod_c02_bar_l",
+            "code": "C-02-L",
+            "name": "水吧视觉主角餐边柜 (左段·850-1400暖木开放龛)",
+            "kind": "wardrobe_module",
+            "localPose": {
+              "dxMm": 0,
+              "dyMm": 97.5,
+              "dzMm": 0,
+              "localRotDeg": 0
+            },
+            "widthMm": 1100,
+            "widthConstraint": {
+              "mode": "proportional",
+              "minMm": 800,
+              "maxMm": 1400
+            },
+            "depthMm": 418,
+            "heightMm": 2350,
+            "carcass": {
+              "sideThickMm": 18,
+              "topBotThickMm": 18,
+              "backThickMm": 9,
+              "backRecessMm": 18,
+              "toeKickMm": 80,
+              "edgeBandingMm": 1.5,
+              "bodyMaterialId": "mat:wood_natural_unified"
+            },
+            "front": {
+              "motion": "double_hinged",
+              "maxOpenAngleDeg": 105,
+              "openRatio": 0,
+              "materialId": "mat:cab_matte_white",
+              "handleStyle": "push_rebound",
+              "handleProtrusionMm": 0,
+              "hingeSpec": {
+                "modelLabel": "110° 全盖阻尼铰链 (标准基准)",
+                "doorThickMm": 18,
+                "hingeCupOffsetMm": 22,
+                "innerPivotInsetMm": 4,
+                "innerDrawerClearanceMm": 28
+              }
+            },
+            "interior": {
+              "kind": "split",
+              "id": "c02_l_root",
+              "axis": "horizontal",
+              "children": [
+                {
+                  "id": "c02_l_bot",
+                  "sizeMm": 734,
+                  "locked": true,
+                  "minMm": 720,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "lf_c02_l_bot",
+                    "role": "drawer_bank",
+                    "label": "下柜三层餐具抽屉组",
+                    "components": [
+                      {
+                        "id": "cmp_c02_drw",
+                        "kind": "drawer",
+                        "label": "餐具抽屉×3",
+                        "drawerCount": 3,
+                        "drawerPullOutMm": 350,
+                        "drawerOpenRatio": 0
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "c02_l_niche",
+                  "sizeMm": 550,
+                  "locked": true,
+                  "minMm": 420,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "lf_c02_l_niche",
+                    "role": "open_niche",
+                    "label": "咖啡水吧开放操作台 + 轨道插座",
+                    "components": [
+                      {
+                        "id": "cmp_c02_led",
+                        "kind": "led_strip",
+                        "label": "3000K水吧灯带",
+                        "ledKelvin": 3000,
+                        "materialId": "mat:led_3000k"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "c02_l_top",
+                  "sizeMm": 919,
+                  "locked": false,
+                  "minMm": 500,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "lf_c02_l_top",
+                    "role": "shelf_stack",
+                    "label": "上柜茶叶/杯具收纳区",
+                    "components": [
+                      {
+                        "id": "cmp_c02_sh1",
+                        "kind": "shelf",
+                        "label": "活动层板×2",
+                        "shelfCount": 2,
+                        "adjustable": true
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "id": "mod_c02_bar_r",
+            "code": "C-02-R",
+            "name": "水吧视觉主角餐边柜 (右段·850-1400暖木开放龛)",
+            "kind": "wardrobe_module",
+            "localPose": {
+              "dxMm": 0,
+              "dyMm": -1002.5,
+              "dzMm": 0,
+              "localRotDeg": 0
+            },
+            "widthMm": 1100,
+            "widthConstraint": {
+              "mode": "proportional",
+              "minMm": 720,
+              "maxMm": 1140
+            },
+            "depthMm": 418,
+            "heightMm": 2350,
+            "carcass": {
+              "sideThickMm": 18,
+              "topBotThickMm": 18,
+              "backThickMm": 9,
+              "backRecessMm": 18,
+              "toeKickMm": 80,
+              "edgeBandingMm": 1.5,
+              "bodyMaterialId": "mat:wood_natural_unified"
+            },
+            "front": {
+              "motion": "double_hinged",
+              "maxOpenAngleDeg": 105,
+              "openRatio": 0,
+              "materialId": "mat:cab_matte_white",
+              "handleStyle": "push_rebound",
+              "handleProtrusionMm": 0,
+              "hingeSpec": {
+                "modelLabel": "110° 全盖阻尼铰链 (标准基准)",
+                "doorThickMm": 18,
+                "hingeCupOffsetMm": 22,
+                "innerPivotInsetMm": 4,
+                "innerDrawerClearanceMm": 28
+              }
+            },
+            "interior": {
+              "kind": "split",
+              "id": "c02_r_root",
+              "axis": "horizontal",
+              "children": [
+                {
+                  "id": "c02_r_bot",
+                  "sizeMm": 734,
+                  "locked": true,
+                  "minMm": 720,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "lf_c02_r_bot",
+                    "role": "shelf_stack",
+                    "label": "下柜小家电/零食储物仓",
+                    "components": [
+                      {
+                        "id": "cmp_c02_shb",
+                        "kind": "shelf",
+                        "label": "承重层板×1",
+                        "shelfCount": 1,
+                        "adjustable": true
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "c02_r_niche",
+                  "sizeMm": 550,
+                  "locked": true,
+                  "minMm": 420,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "lf_c02_r_niche",
+                    "role": "open_niche",
+                    "label": "水壶与茶盘开放水吧区",
+                    "components": [
+                      {
+                        "id": "cmp_c02_led2",
+                        "kind": "led_strip",
+                        "label": "3000K水吧灯带",
+                        "ledKelvin": 3000,
+                        "materialId": "mat:led_3000k"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "c02_r_top",
+                  "sizeMm": 919,
+                  "locked": false,
+                  "minMm": 500,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "lf_c02_r_top",
+                    "role": "shelf_stack",
+                    "label": "上柜备品储物仓",
+                    "components": [
+                      {
+                        "id": "cmp_c02_sh2",
+                        "kind": "shelf",
+                        "label": "活动层板×2",
+                        "shelfCount": 2,
+                        "adjustable": true
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "cabinet:C-03": {
+        "id": "cabinet:C-03",
+        "legacyCode": "C-03",
+        "name": "景观阳台家政扫地机高柜",
+        "roomId": "room:landscape_balcony",
+        "pose": {
+          "xMm": -790,
+          "yMm": 186,
+          "zMm": 0,
+          "rotDeg": 90
+        },
+        "widthAnchor": "center",
+        "depthAnchor": "back",
+        "totalWidthMm": 1260,
+        "primaryDepthMm": 450,
+        "totalHeightMm": 2350,
+        "fillersMm": {
+          "left": 0,
+          "right": 40,
+          "top": 0
+        },
+        "cutouts": [],
+        "modules": [
+          {
+            "id": "mod_c03_tall",
+            "code": "C-03-L",
+            "name": "静默免拉手家政工具通顶柜 (吸尘器充电/备品)",
+            "kind": "wardrobe_module",
+            "localPose": {
+              "dxMm": 0,
+              "dyMm": 285,
+              "dzMm": 0,
+              "localRotDeg": 0
+            },
+            "widthMm": 610,
+            "widthConstraint": {
+              "mode": "proportional",
+              "minMm": 450,
+              "maxMm": 800
+            },
+            "depthMm": 450,
+            "heightMm": 2350,
+            "carcass": {
+              "sideThickMm": 18,
+              "topBotThickMm": 18,
+              "backThickMm": 9,
+              "backRecessMm": 18,
+              "toeKickMm": 80,
+              "edgeBandingMm": 1.5,
+              "bodyMaterialId": "mat:cab_body_warm"
+            },
+            "front": {
+              "motion": "hinged_right",
+              "maxOpenAngleDeg": 105,
+              "openRatio": 0,
+              "materialId": "mat:cab_matte_white",
+              "handleStyle": "push_rebound",
+              "handleProtrusionMm": 0,
+              "hingeSpec": {
+                "modelLabel": "110° 全盖阻尼铰链 (标准基准)",
+                "doorThickMm": 18,
+                "hingeCupOffsetMm": 22,
+                "innerPivotInsetMm": 4,
+                "innerDrawerClearanceMm": 28
+              },
+              "glassFrame": false
+            },
+            "interior": {
+              "kind": "split",
+              "id": "c03_l_root",
+              "axis": "horizontal",
+              "children": [
+                {
+                  "id": "c03_l_long",
+                  "sizeMm": 1791,
+                  "locked": false,
+                  "minMm": 950,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "c03_l_lf_long",
+                    "role": "hanging_long",
+                    "label": "长衣/大衣通挂区",
+                    "components": [
+                      {
+                        "id": "c03_l_cmp_rod",
+                        "kind": "hanging_rod",
+                        "label": "加厚挂衣杆",
+                        "rodDropFromTopMm": 65,
+                        "materialId": "mat:metal_bronze"
+                      },
+                      {
+                        "id": "c03_l_cmp_sh",
+                        "kind": "shelf",
+                        "label": "底部鞋盒隔板",
+                        "shelfCount": 1,
+                        "adjustable": true
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "c03_l_top",
+                  "sizeMm": 440,
+                  "locked": false,
+                  "minMm": 300,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "c03_l_lf_top",
+                    "role": "luggage_bay",
+                    "label": "换季大件顶仓",
+                    "components": []
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "id": "mod_c03_robot_upper",
+            "code": "C-03-R",
+            "name": "家政集成设备仓上柜 (散热百叶+抽拉水箱托盘+扫拖基站位+可拆检修背板)",
+            "kind": "overhead_module",
+            "localPose": {
+              "dxMm": 0,
+              "dyMm": -325,
+              "dzMm": 850,
+              "localRotDeg": 0
+            },
+            "widthMm": 610,
+            "widthConstraint": {
+              "mode": "remainder",
+              "minMm": 450,
+              "maxMm": 800
+            },
+            "depthMm": 450,
+            "heightMm": 1500,
+            "carcass": {
+              "sideThickMm": 18,
+              "topBotThickMm": 18,
+              "backThickMm": 9,
+              "backRecessMm": 18,
+              "toeKickMm": 0,
+              "edgeBandingMm": 1.5,
+              "bodyMaterialId": "mat:cab_body_warm"
+            },
+            "front": {
+              "motion": "hinged_left",
+              "maxOpenAngleDeg": 105,
+              "openRatio": 0,
+              "materialId": "mat:cab_matte_white",
+              "handleStyle": "push_rebound",
+              "handleProtrusionMm": 0,
+              "hingeSpec": {
+                "modelLabel": "110° 全盖阻尼铰链 (标准基准)",
+                "doorThickMm": 18,
+                "hingeCupOffsetMm": 22,
+                "innerPivotInsetMm": 4,
+                "innerDrawerClearanceMm": 28
+              },
+              "glassFrame": false
+            },
+            "interior": {
+              "kind": "leaf",
+              "id": "c03_r_lf_vitrine",
+              "role": "open_niche",
+              "label": "发光层板展示/书格区",
+              "components": [
+                {
+                  "id": "c03_r_sh",
+                  "kind": "shelf",
+                  "label": "展示层板×3",
+                  "shelfCount": 3,
+                  "adjustable": true,
+                  "materialId": "mat:wood_oak"
+                },
+                {
+                  "id": "c03_r_led",
+                  "kind": "led_strip",
+                  "label": "3000K层板暖光灯带",
+                  "ledKelvin": 3000,
+                  "materialId": "mat:led_3000k"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "cabinet:C-04A": {
+        "id": "cabinet:C-04A",
+        "legacyCode": "C-04A + F-10",
+        "name": "主卧西共墙通顶衣柜 + 一体化书桌吊柜组合",
+        "roomId": "room:master_bedroom",
+        "pose": {
+          "xMm": 5770,
+          "yMm": 9861,
+          "zMm": 0,
+          "rotDeg": 90
+        },
+        "widthAnchor": "right",
+        "depthAnchor": "back",
+        "totalWidthMm": 2780,
+        "primaryDepthMm": 600,
+        "totalHeightMm": 2640,
+        "fillersMm": {
+          "left": 0,
+          "right": 40,
+          "top": 40
+        },
+        "cutouts": [
+          {
+            "id": "cutout:master_south_beam",
+            "label": "主卧南向窗帘盒跌级梁避让 (x=7300..7400, z=2371..2700)",
+            "x0Mm": -300,
+            "x1Mm": 30,
+            "y0Mm": -1510,
+            "y1Mm": -1410,
+            "z0Mm": 2371,
+            "z1Mm": 2700
+          }
+        ],
+        "modules": [
+          {
+            "id": "mod_c04a_1",
+            "code": "C-04A-M1",
+            "name": "北侧长衣+顶仓模块",
+            "kind": "wardrobe_module",
+            "localPose": {
+              "dxMm": 0,
+              "dyMm": 1110,
+              "dzMm": 0,
+              "localRotDeg": 0
+            },
+            "widthMm": 480,
+            "widthConstraint": {
+              "mode": "proportional",
+              "minMm": 340,
+              "maxMm": 650
+            },
+            "depthMm": 600,
+            "heightMm": 2640,
+            "carcass": {
+              "sideThickMm": 18,
+              "topBotThickMm": 18,
+              "backThickMm": 9,
+              "backRecessMm": 18,
+              "toeKickMm": 80,
+              "edgeBandingMm": 1.5,
+              "bodyMaterialId": "mat:cab_body_warm"
+            },
+            "front": {
+              "motion": "hinged_right",
+              "maxOpenAngleDeg": 110,
+              "openRatio": 0,
+              "materialId": "mat:cab_matte_white",
+              "handleStyle": "bronze_long",
+              "handleProtrusionMm": 22,
+              "hingeSpec": {
+                "modelLabel": "110° 全盖阻尼铰链 (标准基准)",
+                "doorThickMm": 18,
+                "hingeCupOffsetMm": 22,
+                "innerPivotInsetMm": 4,
+                "innerDrawerClearanceMm": 28
+              }
+            },
+            "interior": {
+              "kind": "split",
+              "id": "sp_m1_root",
+              "axis": "horizontal",
+              "children": [
+                {
+                  "id": "sp_m1_bot",
+                  "sizeMm": 520,
+                  "locked": false,
+                  "minMm": 320,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "lf_m1_shoe_box",
+                    "role": "shelf_stack",
+                    "label": "下层隔板/收纳箱区",
+                    "components": [
+                      {
+                        "id": "cmp_m1_sh1",
+                        "kind": "shelf",
+                        "label": "活动层板",
+                        "shelfCount": 1,
+                        "adjustable": true
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "sp_m1_mid",
+                  "sizeMm": 1480,
+                  "locked": true,
+                  "minMm": 1350,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "lf_m1_long",
+                    "role": "hanging_long",
+                    "label": "长衣悬挂区 (大衣/连衣裙)",
+                    "components": [
+                      {
+                        "id": "cmp_m1_rod",
+                        "kind": "hanging_rod",
+                        "label": "铝镁合金挂衣杆",
+                        "rodDropFromTopMm": 65,
+                        "materialId": "mat:metal_bronze"
+                      },
+                      {
+                        "id": "cmp_m1_led",
+                        "kind": "led_strip",
+                        "label": "3000K感应衣杆灯",
+                        "ledKelvin": 3000,
+                        "materialId": "mat:led_3000k"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "sp_m1_top",
+                  "sizeMm": 584,
+                  "locked": false,
+                  "minMm": 360,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "lf_m1_top",
+                    "role": "luggage_bay",
+                    "label": "顶部换季被褥/登机箱仓",
+                    "components": []
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "id": "mod_c04a_2",
+            "code": "C-04A-M2",
+            "name": "中段内抽屉+短衣模块",
+            "kind": "wardrobe_module",
+            "localPose": {
+              "dxMm": 0,
+              "dyMm": 620,
+              "dzMm": 0,
+              "localRotDeg": 0
+            },
+            "widthMm": 500,
+            "widthConstraint": {
+              "mode": "locked",
+              "minMm": 450,
+              "maxMm": 700
+            },
+            "depthMm": 600,
+            "heightMm": 2640,
+            "carcass": {
+              "sideThickMm": 18,
+              "topBotThickMm": 18,
+              "backThickMm": 9,
+              "backRecessMm": 18,
+              "toeKickMm": 80,
+              "edgeBandingMm": 1.5,
+              "bodyMaterialId": "mat:cab_body_warm"
+            },
+            "front": {
+              "motion": "hinged_left",
+              "maxOpenAngleDeg": 110,
+              "openRatio": 0,
+              "materialId": "mat:cab_matte_white",
+              "handleStyle": "bronze_long",
+              "handleProtrusionMm": 22,
+              "hingeSpec": {
+                "modelLabel": "110° 全盖阻尼铰链 (标准基准)",
+                "doorThickMm": 18,
+                "hingeCupOffsetMm": 22,
+                "innerPivotInsetMm": 4,
+                "innerDrawerClearanceMm": 28
+              }
+            },
+            "interior": {
+              "kind": "split",
+              "id": "sp_m2_root",
+              "axis": "horizontal",
+              "children": [
+                {
+                  "id": "sp_m2_drw",
+                  "sizeMm": 660,
+                  "locked": true,
+                  "minMm": 480,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "lf_m2_drawers",
+                    "role": "drawer_bank",
+                    "label": "3层静音内抽屉组 (内衣/袜子/配件)",
+                    "components": [
+                      {
+                        "id": "cmp_m2_drw",
+                        "kind": "drawer",
+                        "label": "三节阻尼托底轨内抽",
+                        "drawerCount": 3,
+                        "isInnerDrawer": true,
+                        "drawerPullOutMm": 420,
+                        "drawerOpenRatio": 0,
+                        "materialId": "mat:wood_ash"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "sp_m2_short",
+                  "sizeMm": 1120,
+                  "locked": false,
+                  "minMm": 900,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "lf_m2_short",
+                    "role": "hanging_short",
+                    "label": "短衣/衬衫悬挂区",
+                    "components": [
+                      {
+                        "id": "cmp_m2_rod",
+                        "kind": "hanging_rod",
+                        "label": "短衣挂衣杆",
+                        "rodDropFromTopMm": 65,
+                        "materialId": "mat:metal_bronze"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "sp_m2_top",
+                  "sizeMm": 804,
+                  "locked": false,
+                  "minMm": 360,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "lf_m2_top",
+                    "role": "shelf_stack",
+                    "label": "上层叠衣+被褥区",
+                    "components": [
+                      {
+                        "id": "cmp_m2_sh",
+                        "kind": "shelf",
+                        "label": "中隔板",
+                        "shelfCount": 1,
+                        "adjustable": true
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "id": "mod_c04a_3",
+            "code": "C-04A-M3",
+            "name": "南侧叠衣+开放格模块",
+            "kind": "wardrobe_module",
+            "localPose": {
+              "dxMm": 0,
+              "dyMm": 170,
+              "dzMm": 0,
+              "localRotDeg": 0
+            },
+            "widthMm": 400,
+            "widthConstraint": {
+              "mode": "proportional",
+              "minMm": 320,
+              "maxMm": 600
+            },
+            "depthMm": 600,
+            "heightMm": 2640,
+            "carcass": {
+              "sideThickMm": 18,
+              "topBotThickMm": 18,
+              "backThickMm": 9,
+              "backRecessMm": 18,
+              "toeKickMm": 80,
+              "edgeBandingMm": 1.5,
+              "bodyMaterialId": "mat:cab_body_warm"
+            },
+            "front": {
+              "motion": "hinged_left",
+              "maxOpenAngleDeg": 110,
+              "openRatio": 0,
+              "materialId": "mat:cab_matte_white",
+              "handleStyle": "bronze_long",
+              "handleProtrusionMm": 22,
+              "hingeSpec": {
+                "modelLabel": "110° 全盖阻尼铰链 (标准基准)",
+                "doorThickMm": 18,
+                "hingeCupOffsetMm": 22,
+                "innerPivotInsetMm": 4,
+                "innerDrawerClearanceMm": 28
+              }
+            },
+            "interior": {
+              "kind": "split",
+              "id": "sp_m3_root",
+              "axis": "horizontal",
+              "children": [
+                {
+                  "id": "sp_m3_bot",
+                  "sizeMm": 860,
+                  "locked": false,
+                  "minMm": 420,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "lf_m3_basket",
+                    "role": "pullout_basket",
+                    "label": "双层抽拉裤架/叠衣格",
+                    "components": [
+                      {
+                        "id": "cmp_m3_bsk",
+                        "kind": "basket",
+                        "label": "静音阻尼裤架",
+                        "drawerCount": 2,
+                        "isInnerDrawer": true,
+                        "drawerPullOutMm": 400,
+                        "drawerOpenRatio": 0
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "sp_m3_mid",
+                  "sizeMm": 1140,
+                  "locked": false,
+                  "minMm": 600,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "lf_m3_shelves",
+                    "role": "shelf_stack",
+                    "label": "高频叠衣活动层板区",
+                    "components": [
+                      {
+                        "id": "cmp_m3_sh",
+                        "kind": "shelf",
+                        "label": "活动层板×3",
+                        "shelfCount": 3,
+                        "adjustable": true
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "sp_m3_top",
+                  "sizeMm": 584,
+                  "locked": false,
+                  "minMm": 320,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "lf_m3_top",
+                    "role": "luggage_bay",
+                    "label": "顶部换季储物仓",
+                    "components": []
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "id": "mod_f10_desk",
+            "code": "F-10-DESK",
+            "name": "1.6m 白蜡木错深一体化书桌",
+            "kind": "desk_module",
+            "localPose": {
+              "dxMm": 0,
+              "dyMm": -710,
+              "dzMm": 0,
+              "localRotDeg": 0
+            },
+            "widthMm": 1360,
+            "widthConstraint": {
+              "mode": "proportional",
+              "minMm": 1100,
+              "maxMm": 1850
+            },
+            "depthMm": 600,
+            "heightMm": 750,
+            "carcass": {
+              "sideThickMm": 36,
+              "topBotThickMm": 32,
+              "backThickMm": 0,
+              "backRecessMm": 55,
+              "toeKickMm": 0,
+              "edgeBandingMm": 0,
+              "bodyMaterialId": "mat:wood_natural_unified"
+            },
+            "front": {
+              "motion": "open",
+              "maxOpenAngleDeg": 0,
+              "openRatio": 0,
+              "materialId": "mat:wood_natural_unified",
+              "handleStyle": "j_pull",
+              "handleProtrusionMm": 0,
+              "hingeSpec": {
+                "modelLabel": "110° 全盖阻尼铰链 (标准基准)",
+                "doorThickMm": 18,
+                "hingeCupOffsetMm": 22,
+                "innerPivotInsetMm": 4,
+                "innerDrawerClearanceMm": 28
+              },
+              "glassFrame": false
+            },
+            "interior": {
+              "kind": "leaf",
+              "id": "lf_desk_knee",
+              "role": "desk_knee",
+              "label": "书桌腿部与工学椅推进净空区 (净高718mm)",
+              "components": [
+                {
+                  "id": "cmp_desk_top",
+                  "kind": "desk_top",
+                  "label": "FAS级白蜡木实木桌面(32mm)",
+                  "materialId": "mat:wood_ash"
+                },
+                {
+                  "id": "cmp_desk_leg",
+                  "kind": "desk_leg",
+                  "label": "哑光黑钢双框桌架+理线槽",
+                  "materialId": "mat:metal_black"
+                }
+              ]
+            }
+          },
+          {
+            "id": "mod_c04d_hutch",
+            "code": "C-04D-HUTCH",
+            "name": "轻薄 260mm 退飘窗悬空吊柜 (预留 320mm 窗帘与采光呼吸缝)",
+            "kind": "overhead_module",
+            "localPose": {
+              "dxMm": -166,
+              "dyMm": -712,
+              "dzMm": 1480,
+              "localRotDeg": 0
+            },
+            "widthMm": 1356,
+            "widthConstraint": {
+              "mode": "proportional",
+              "minMm": 1096,
+              "maxMm": 1846
+            },
+            "widthLinkedToModuleId": "mod_f10_desk",
+            "depthMm": 260,
+            "heightMm": 1160,
+            "carcass": {
+              "sideThickMm": 18,
+              "topBotThickMm": 18,
+              "backThickMm": 9,
+              "backRecessMm": 14,
+              "toeKickMm": 0,
+              "edgeBandingMm": 1.5,
+              "bodyMaterialId": "mat:cab_body_warm"
+            },
+            "front": {
+              "motion": "double_hinged",
+              "maxOpenAngleDeg": 105,
+              "openRatio": 0,
+              "materialId": "mat:cab_matte_white",
+              "handleStyle": "push_rebound",
+              "handleProtrusionMm": 0,
+              "hingeSpec": {
+                "modelLabel": "110° 全盖阻尼铰链 (标准基准)",
+                "doorThickMm": 18,
+                "hingeCupOffsetMm": 22,
+                "innerPivotInsetMm": 4,
+                "innerDrawerClearanceMm": 28
+              }
+            },
+            "interior": {
+              "kind": "split",
+              "id": "sp_hutch_root",
+              "axis": "horizontal",
+              "children": [
+                {
+                  "id": "sp_hutch_open",
+                  "sizeMm": 340,
+                  "locked": true,
+                  "minMm": 280,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "lf_hutch_open",
+                    "role": "open_niche",
+                    "label": "底部白蜡木开放书格 + 3000K桌面补光灯带",
+                    "components": [
+                      {
+                        "id": "cmp_hutch_led",
+                        "kind": "led_strip",
+                        "label": "底部3000K防眩光灯带",
+                        "ledKelvin": 3000,
+                        "materialId": "mat:led_3000k"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "sp_hutch_upper",
+                  "sizeMm": 899,
+                  "locked": false,
+                  "minMm": 450,
+                  "node": {
+                    "kind": "split",
+                    "id": "sp_hutch_v",
+                    "axis": "vertical",
+                    "children": [
+                      {
+                        "id": "sp_hutch_v1",
+                        "sizeMm": 780,
+                        "locked": false,
+                        "minMm": 360,
+                        "node": {
+                          "kind": "leaf",
+                          "id": "lf_hutch_l",
+                          "role": "shelf_stack",
+                          "label": "封闭书籍/数码盒收纳仓(左)",
+                          "components": [
+                            {
+                              "id": "cmp_hl_sh",
+                              "kind": "shelf",
+                              "label": "活动层板×2",
+                              "shelfCount": 2,
+                              "adjustable": true
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "id": "sp_hutch_v2",
+                        "sizeMm": 780,
+                        "locked": false,
+                        "minMm": 360,
+                        "node": {
+                          "kind": "leaf",
+                          "id": "lf_hutch_r",
+                          "role": "shelf_stack",
+                          "label": "封闭书籍/收藏仓(右·含梁避让)",
+                          "components": [
+                            {
+                              "id": "cmp_hr_sh",
+                              "kind": "shelf",
+                              "label": "活动层板×2",
+                              "shelfCount": 2,
+                              "adjustable": true
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "cabinet:C-04B": {
+        "id": "cabinet:C-04B",
+        "legacyCode": "C-04B",
+        "name": "衣帽间北排长虹玻璃衣柜",
+        "roomId": "room:walkin_closet",
+        "pose": {
+          "xMm": 3730,
+          "yMm": 13301,
+          "zMm": 0,
+          "rotDeg": 270
+        },
+        "widthAnchor": "center",
+        "depthAnchor": "back",
+        "totalWidthMm": 1100,
+        "primaryDepthMm": 520,
+        "totalHeightMm": 2290,
+        "fillersMm": {
+          "left": 40,
+          "right": 40,
+          "top": 0
+        },
+        "cutouts": [],
+        "modules": [
+          {
+            "id": "mod_c04b_1",
+            "code": "C-04B-M1",
+            "name": "衣帽间抽屉短衣柜",
+            "kind": "wardrobe_module",
+            "localPose": {
+              "dxMm": 0,
+              "dyMm": 255,
+              "dzMm": 0,
+              "localRotDeg": 0
+            },
+            "widthMm": 510,
+            "widthConstraint": {
+              "mode": "proportional",
+              "minMm": 380,
+              "maxMm": 700
+            },
+            "depthMm": 520,
+            "heightMm": 2290,
+            "carcass": {
+              "sideThickMm": 18,
+              "topBotThickMm": 18,
+              "backThickMm": 9,
+              "backRecessMm": 18,
+              "toeKickMm": 80,
+              "edgeBandingMm": 1.5,
+              "bodyMaterialId": "mat:cab_body_warm"
+            },
+            "front": {
+              "motion": "hinged_left",
+              "maxOpenAngleDeg": 105,
+              "openRatio": 0,
+              "materialId": "mat:cab_matte_white",
+              "handleStyle": "champagne",
+              "handleProtrusionMm": 18,
+              "hingeSpec": {
+                "modelLabel": "110° 全盖阻尼铰链 (标准基准)",
+                "doorThickMm": 18,
+                "hingeCupOffsetMm": 22,
+                "innerPivotInsetMm": 4,
+                "innerDrawerClearanceMm": 28
+              }
+            },
+            "interior": {
+              "kind": "split",
+              "id": "c04b_m1_root",
+              "axis": "horizontal",
+              "children": [
+                {
+                  "id": "c04b_m1_drw",
+                  "sizeMm": 560,
+                  "locked": false,
+                  "minMm": 380,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "c04b_m1_lf_drw",
+                    "role": "drawer_bank",
+                    "label": "静音三层内抽屉组",
+                    "components": [
+                      {
+                        "id": "c04b_m1_cmp_drw",
+                        "kind": "drawer",
+                        "label": "三节阻尼内抽×3",
+                        "drawerCount": 3,
+                        "isInnerDrawer": true,
+                        "drawerPullOutMm": 400,
+                        "drawerOpenRatio": 0,
+                        "materialId": "mat:wood_ash"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "c04b_m1_hang",
+                  "sizeMm": 1214,
+                  "locked": false,
+                  "minMm": 680,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "c04b_m1_lf_hang",
+                    "role": "hanging_short",
+                    "label": "短衣/外套悬挂区",
+                    "components": [
+                      {
+                        "id": "c04b_m1_cmp_rod",
+                        "kind": "hanging_rod",
+                        "label": "金属挂衣杆",
+                        "rodDropFromTopMm": 65,
+                        "materialId": "mat:metal_champagne"
+                      },
+                      {
+                        "id": "c04b_m1_cmp_led",
+                        "kind": "led_strip",
+                        "label": "3000K竖向感应灯带",
+                        "ledKelvin": 3000,
+                        "materialId": "mat:led_3000k"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "c04b_m1_top",
+                  "sizeMm": 440,
+                  "locked": false,
+                  "minMm": 300,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "c04b_m1_lf_top",
+                    "role": "luggage_bay",
+                    "label": "换季被褥顶仓",
+                    "components": []
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "id": "mod_c04b_2",
+            "code": "C-04B-M2",
+            "name": "长虹玻璃发光精品衣柜",
+            "kind": "wardrobe_module",
+            "localPose": {
+              "dxMm": 0,
+              "dyMm": -255,
+              "dzMm": 0,
+              "localRotDeg": 0
+            },
+            "widthMm": 510,
+            "widthConstraint": {
+              "mode": "remainder",
+              "minMm": 380,
+              "maxMm": 700
+            },
+            "depthMm": 520,
+            "heightMm": 2290,
+            "carcass": {
+              "sideThickMm": 18,
+              "topBotThickMm": 18,
+              "backThickMm": 9,
+              "backRecessMm": 18,
+              "toeKickMm": 80,
+              "edgeBandingMm": 1.5,
+              "bodyMaterialId": "mat:wood_natural_unified"
+            },
+            "front": {
+              "motion": "hinged_right",
+              "maxOpenAngleDeg": 105,
+              "openRatio": 0,
+              "materialId": "mat:glass_reeded",
+              "glassFrame": true,
+              "handleStyle": "matte_black",
+              "handleProtrusionMm": 16,
+              "hingeSpec": {
+                "modelLabel": "110° 全盖阻尼铰链 (标准基准)",
+                "doorThickMm": 18,
+                "hingeCupOffsetMm": 22,
+                "innerPivotInsetMm": 4,
+                "innerDrawerClearanceMm": 28
+              }
+            },
+            "interior": {
+              "kind": "leaf",
+              "id": "c04b_m2_lf_vitrine",
+              "role": "open_niche",
+              "label": "发光层板展示/书格区",
+              "components": [
+                {
+                  "id": "c04b_m2_sh",
+                  "kind": "shelf",
+                  "label": "展示层板×4",
+                  "shelfCount": 4,
+                  "adjustable": true,
+                  "materialId": "mat:wood_oak"
+                },
+                {
+                  "id": "c04b_m2_led",
+                  "kind": "led_strip",
+                  "label": "3000K层板暖光灯带",
+                  "ledKelvin": 3000,
+                  "materialId": "mat:led_3000k"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "cabinet:C-04C": {
+        "id": "cabinet:C-04C",
+        "legacyCode": "C-04C",
+        "name": "衣帽间南排通顶大衣柜",
+        "roomId": "room:walkin_closet",
+        "pose": {
+          "xMm": 3730,
+          "yMm": 11586,
+          "zMm": 0,
+          "rotDeg": 90
+        },
+        "widthAnchor": "center",
+        "depthAnchor": "back",
+        "totalWidthMm": 1100,
+        "primaryDepthMm": 550,
+        "totalHeightMm": 2290,
+        "fillersMm": {
+          "left": 40,
+          "right": 40,
+          "top": 0
+        },
+        "cutouts": [],
+        "modules": [
+          {
+            "id": "mod_c04c_1",
+            "code": "C-04C-M1",
+            "name": "南排长衣大衣柜",
+            "kind": "wardrobe_module",
+            "localPose": {
+              "dxMm": 0,
+              "dyMm": 255,
+              "dzMm": 0,
+              "localRotDeg": 0
+            },
+            "widthMm": 510,
+            "widthConstraint": {
+              "mode": "proportional",
+              "minMm": 380,
+              "maxMm": 700
+            },
+            "depthMm": 550,
+            "heightMm": 2290,
+            "carcass": {
+              "sideThickMm": 18,
+              "topBotThickMm": 18,
+              "backThickMm": 9,
+              "backRecessMm": 18,
+              "toeKickMm": 80,
+              "edgeBandingMm": 1.5,
+              "bodyMaterialId": "mat:cab_body_warm"
+            },
+            "front": {
+              "motion": "hinged_left",
+              "maxOpenAngleDeg": 105,
+              "openRatio": 0,
+              "materialId": "mat:cab_matte_white",
+              "handleStyle": "j_pull",
+              "handleProtrusionMm": 0,
+              "hingeSpec": {
+                "modelLabel": "110° 全盖阻尼铰链 (标准基准)",
+                "doorThickMm": 18,
+                "hingeCupOffsetMm": 22,
+                "innerPivotInsetMm": 4,
+                "innerDrawerClearanceMm": 28
+              }
+            },
+            "interior": {
+              "kind": "split",
+              "id": "c04c_m1_root",
+              "axis": "horizontal",
+              "children": [
+                {
+                  "id": "c04c_m1_long",
+                  "sizeMm": 1792,
+                  "locked": false,
+                  "minMm": 950,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "c04c_m1_lf_long",
+                    "role": "hanging_long",
+                    "label": "长衣/大衣通挂区",
+                    "components": [
+                      {
+                        "id": "c04c_m1_cmp_rod",
+                        "kind": "hanging_rod",
+                        "label": "加厚挂衣杆",
+                        "rodDropFromTopMm": 65,
+                        "materialId": "mat:metal_bronze"
+                      },
+                      {
+                        "id": "c04c_m1_cmp_sh",
+                        "kind": "shelf",
+                        "label": "底部鞋盒隔板",
+                        "shelfCount": 1,
+                        "adjustable": true
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "c04c_m1_top",
+                  "sizeMm": 440,
+                  "locked": false,
+                  "minMm": 300,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "c04c_m1_lf_top",
+                    "role": "luggage_bay",
+                    "label": "换季大件顶仓",
+                    "components": []
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "id": "mod_c04c_2",
+            "code": "C-04C-M2",
+            "name": "南排叠衣收纳柜",
+            "kind": "wardrobe_module",
+            "localPose": {
+              "dxMm": 0,
+              "dyMm": -255,
+              "dzMm": 0,
+              "localRotDeg": 0
+            },
+            "widthMm": 510,
+            "widthConstraint": {
+              "mode": "remainder",
+              "minMm": 380,
+              "maxMm": 700
+            },
+            "depthMm": 550,
+            "heightMm": 2290,
+            "carcass": {
+              "sideThickMm": 18,
+              "topBotThickMm": 18,
+              "backThickMm": 9,
+              "backRecessMm": 18,
+              "toeKickMm": 80,
+              "edgeBandingMm": 1.5,
+              "bodyMaterialId": "mat:cab_body_warm"
+            },
+            "front": {
+              "motion": "hinged_right",
+              "maxOpenAngleDeg": 105,
+              "openRatio": 0,
+              "materialId": "mat:cab_matte_white",
+              "handleStyle": "j_pull",
+              "handleProtrusionMm": 0,
+              "hingeSpec": {
+                "modelLabel": "110° 全盖阻尼铰链 (标准基准)",
+                "doorThickMm": 18,
+                "hingeCupOffsetMm": 22,
+                "innerPivotInsetMm": 4,
+                "innerDrawerClearanceMm": 28
+              }
+            },
+            "interior": {
+              "kind": "split",
+              "id": "c04c_m2_root",
+              "axis": "horizontal",
+              "children": [
+                {
+                  "id": "c04c_m2_drw",
+                  "sizeMm": 560,
+                  "locked": false,
+                  "minMm": 380,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "c04c_m2_lf_drw",
+                    "role": "drawer_bank",
+                    "label": "静音三层内抽屉组",
+                    "components": [
+                      {
+                        "id": "c04c_m2_cmp_drw",
+                        "kind": "drawer",
+                        "label": "三节阻尼内抽×3",
+                        "drawerCount": 3,
+                        "isInnerDrawer": true,
+                        "drawerPullOutMm": 400,
+                        "drawerOpenRatio": 0,
+                        "materialId": "mat:wood_ash"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "c04c_m2_hang",
+                  "sizeMm": 1214,
+                  "locked": false,
+                  "minMm": 680,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "c04c_m2_lf_hang",
+                    "role": "hanging_short",
+                    "label": "短衣/外套悬挂区",
+                    "components": [
+                      {
+                        "id": "c04c_m2_cmp_rod",
+                        "kind": "hanging_rod",
+                        "label": "金属挂衣杆",
+                        "rodDropFromTopMm": 65,
+                        "materialId": "mat:metal_champagne"
+                      },
+                      {
+                        "id": "c04c_m2_cmp_led",
+                        "kind": "led_strip",
+                        "label": "3000K竖向感应灯带",
+                        "ledKelvin": 3000,
+                        "materialId": "mat:led_3000k"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "c04c_m2_top",
+                  "sizeMm": 440,
+                  "locked": false,
+                  "minMm": 300,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "c04c_m2_lf_top",
+                    "role": "luggage_bay",
+                    "label": "换季被褥顶仓",
+                    "components": []
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "cabinet:C-05": {
+        "id": "cabinet:C-05",
+        "legacyCode": "C-05",
+        "name": "父母房适老静音衣柜 (含避床头柜分体门)",
+        "roomId": "room:bedroom1",
+        "pose": {
+          "xMm": 4680,
+          "yMm": 8768,
+          "zMm": 0,
+          "rotDeg": 0
+        },
+        "widthAnchor": "right",
+        "depthAnchor": "back",
+        "totalWidthMm": 1385,
+        "primaryDepthMm": 600,
+        "totalHeightMm": 2350,
+        "fillersMm": {
+          "left": 0,
+          "right": 40,
+          "top": 0
+        },
+        "cutouts": [],
+        "modules": [
+          {
+            "id": "mod_c05_3",
+            "code": "C-05-M3",
+            "name": "靠床头侧上下分体门衣柜 (520mm以上平开避床头柜)",
+            "kind": "wardrobe_module",
+            "localPose": {
+              "dxMm": 0,
+              "dyMm": 428.5,
+              "dzMm": 0,
+              "localRotDeg": 0
+            },
+            "widthMm": 448,
+            "widthConstraint": {
+              "mode": "proportional",
+              "minMm": 360,
+              "maxMm": 620
+            },
+            "depthMm": 600,
+            "heightMm": 2350,
+            "carcass": {
+              "sideThickMm": 18,
+              "topBotThickMm": 18,
+              "backThickMm": 9,
+              "backRecessMm": 18,
+              "toeKickMm": 80,
+              "edgeBandingMm": 1.5,
+              "bodyMaterialId": "mat:cab_body_warm"
+            },
+            "front": {
+              "motion": "double_hinged",
+              "maxOpenAngleDeg": 105,
+              "openRatio": 0,
+              "materialId": "mat:cab_matte_white",
+              "handleStyle": "j_pull",
+              "handleProtrusionMm": 0,
+              "hingeSpec": {
+                "modelLabel": "110° 全盖阻尼铰链 (标准基准)",
+                "doorThickMm": 18,
+                "hingeCupOffsetMm": 22,
+                "innerPivotInsetMm": 4,
+                "innerDrawerClearanceMm": 28
+              }
+            },
+            "interior": {
+              "kind": "split",
+              "id": "c05_m3_root",
+              "axis": "horizontal",
+              "children": [
+                {
+                  "id": "c05_m3_niche",
+                  "sizeMm": 460,
+                  "locked": true,
+                  "minMm": 420,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "lf_c05_m3_niche",
+                    "role": "open_niche",
+                    "label": "床头侧开放避让龛 (避让床头柜并随手置物)",
+                    "components": [
+                      {
+                        "id": "cmp_c05_m3_led",
+                        "kind": "led_strip",
+                        "label": "2700K柔光起夜灯带",
+                        "ledKelvin": 2700,
+                        "materialId": "mat:led_3000k"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "c05_m3_hang",
+                  "sizeMm": 1168,
+                  "locked": false,
+                  "minMm": 850,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "lf_c05_m3_hang",
+                    "role": "hanging_short",
+                    "label": "上段平开挂衣区 (门底高596mm越过床头柜)",
+                    "components": [
+                      {
+                        "id": "cmp_c05_m3_rod",
+                        "kind": "hanging_rod",
+                        "label": "静音挂衣杆",
+                        "rodDropFromTopMm": 65,
+                        "materialId": "mat:metal_champagne"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "c05_m3_top",
+                  "sizeMm": 550,
+                  "locked": false,
+                  "minMm": 300,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "lf_c05_m3_top",
+                    "role": "luggage_bay",
+                    "label": "顶层换季被褥仓",
+                    "components": []
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "id": "mod_c05_2",
+            "code": "C-05-M2",
+            "name": "中段免弯腰抽屉短衣柜",
+            "kind": "wardrobe_module",
+            "localPose": {
+              "dxMm": 0,
+              "dyMm": -20,
+              "dzMm": 0,
+              "localRotDeg": 0
+            },
+            "widthMm": 449,
+            "widthConstraint": {
+              "mode": "proportional",
+              "minMm": 360,
+              "maxMm": 620
+            },
+            "depthMm": 600,
+            "heightMm": 2350,
+            "carcass": {
+              "sideThickMm": 18,
+              "topBotThickMm": 18,
+              "backThickMm": 9,
+              "backRecessMm": 18,
+              "toeKickMm": 80,
+              "edgeBandingMm": 1.5,
+              "bodyMaterialId": "mat:cab_body_warm"
+            },
+            "front": {
+              "motion": "hinged_left",
+              "maxOpenAngleDeg": 105,
+              "openRatio": 0,
+              "materialId": "mat:cab_matte_white",
+              "handleStyle": "j_pull",
+              "handleProtrusionMm": 0,
+              "hingeSpec": {
+                "modelLabel": "110° 全盖阻尼铰链 (标准基准)",
+                "doorThickMm": 18,
+                "hingeCupOffsetMm": 22,
+                "innerPivotInsetMm": 4,
+                "innerDrawerClearanceMm": 28
+              }
+            },
+            "interior": {
+              "kind": "split",
+              "id": "c05_m2_root",
+              "axis": "horizontal",
+              "children": [
+                {
+                  "id": "c05_m2_drw",
+                  "sizeMm": 420,
+                  "locked": false,
+                  "minMm": 380,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "c05_m2_lf_drw",
+                    "role": "drawer_bank",
+                    "label": "静音三层内抽屉组",
+                    "components": [
+                      {
+                        "id": "c05_m2_cmp_drw",
+                        "kind": "drawer",
+                        "label": "三节阻尼内抽×3",
+                        "drawerCount": 3,
+                        "isInnerDrawer": true,
+                        "drawerPullOutMm": 400,
+                        "drawerOpenRatio": 0,
+                        "materialId": "mat:wood_ash"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "c05_m2_hang",
+                  "sizeMm": 1208,
+                  "locked": false,
+                  "minMm": 680,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "c05_m2_lf_hang",
+                    "role": "hanging_short",
+                    "label": "短衣/外套悬挂区",
+                    "components": [
+                      {
+                        "id": "c05_m2_cmp_rod",
+                        "kind": "hanging_rod",
+                        "label": "金属挂衣杆",
+                        "rodDropFromTopMm": 65,
+                        "materialId": "mat:metal_champagne"
+                      },
+                      {
+                        "id": "c05_m2_cmp_led",
+                        "kind": "led_strip",
+                        "label": "3000K竖向感应灯带",
+                        "ledKelvin": 3000,
+                        "materialId": "mat:led_3000k"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "c05_m2_top",
+                  "sizeMm": 550,
+                  "locked": false,
+                  "minMm": 300,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "c05_m2_lf_top",
+                    "role": "luggage_bay",
+                    "label": "换季被褥顶仓",
+                    "components": []
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "id": "mod_c05_1",
+            "code": "C-05-M1",
+            "name": "靠门侧长衣柜 (含底感应夜灯)",
+            "kind": "wardrobe_module",
+            "localPose": {
+              "dxMm": 0,
+              "dyMm": -468.5,
+              "dzMm": 0,
+              "localRotDeg": 0
+            },
+            "widthMm": 448,
+            "widthConstraint": {
+              "mode": "remainder",
+              "minMm": 360,
+              "maxMm": 620
+            },
+            "depthMm": 600,
+            "heightMm": 2350,
+            "carcass": {
+              "sideThickMm": 18,
+              "topBotThickMm": 18,
+              "backThickMm": 9,
+              "backRecessMm": 18,
+              "toeKickMm": 80,
+              "edgeBandingMm": 1.5,
+              "bodyMaterialId": "mat:cab_body_warm"
+            },
+            "front": {
+              "motion": "hinged_left",
+              "maxOpenAngleDeg": 105,
+              "openRatio": 0,
+              "materialId": "mat:cab_matte_white",
+              "handleStyle": "j_pull",
+              "handleProtrusionMm": 0,
+              "hingeSpec": {
+                "modelLabel": "110° 全盖阻尼铰链 (标准基准)",
+                "doorThickMm": 18,
+                "hingeCupOffsetMm": 22,
+                "innerPivotInsetMm": 4,
+                "innerDrawerClearanceMm": 28
+              }
+            },
+            "interior": {
+              "kind": "split",
+              "id": "c05_m1_root",
+              "axis": "horizontal",
+              "children": [
+                {
+                  "id": "c05_m1_long",
+                  "sizeMm": 1638,
+                  "locked": false,
+                  "minMm": 950,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "c05_m1_lf_long",
+                    "role": "hanging_long",
+                    "label": "长衣/大衣通挂区",
+                    "components": [
+                      {
+                        "id": "c05_m1_cmp_rod",
+                        "kind": "hanging_rod",
+                        "label": "加厚挂衣杆",
+                        "rodDropFromTopMm": 65,
+                        "materialId": "mat:metal_bronze"
+                      },
+                      {
+                        "id": "c05_m1_cmp_sh",
+                        "kind": "shelf",
+                        "label": "底部鞋盒隔板",
+                        "shelfCount": 1,
+                        "adjustable": true
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "c05_m1_top",
+                  "sizeMm": 560,
+                  "locked": false,
+                  "minMm": 300,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "c05_m1_lf_top",
+                    "role": "luggage_bay",
+                    "label": "换季大件顶仓",
+                    "components": []
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "cabinet:F-06": {
+        "id": "cabinet:F-06",
+        "legacyCode": "F-06",
+        "name": "客厅满墙悬浮电视柜组合",
+        "roomId": "room:living_dining",
+        "pose": {
+          "xMm": 1500,
+          "yMm": 6378,
+          "zMm": 0,
+          "rotDeg": 270
+        },
+        "widthAnchor": "center",
+        "depthAnchor": "back",
+        "totalWidthMm": 3240,
+        "primaryDepthMm": 360,
+        "totalHeightMm": 540,
+        "fillersMm": {
+          "left": 0,
+          "right": 0,
+          "top": 0
+        },
+        "cutouts": [],
+        "modules": [
+          {
+            "id": "mod_f06_low_console",
+            "code": "F-06-SVC",
+            "name": "过道端弱电光猫检修单柜 (420mm·齐背板右沿)",
+            "kind": "overhead_module",
+            "localPose": {
+              "dxMm": 0,
+              "dyMm": 1410,
+              "dzMm": 180,
+              "localRotDeg": 0
+            },
+            "widthMm": 420,
+            "widthConstraint": {
+              "mode": "proportional",
+              "minMm": 420,
+              "maxMm": 2200
+            },
+            "depthMm": 360,
+            "heightMm": 360,
+            "carcass": {
+              "sideThickMm": 18,
+              "topBotThickMm": 18,
+              "backThickMm": 9,
+              "backRecessMm": 18,
+              "toeKickMm": 0,
+              "edgeBandingMm": 1.5,
+              "bodyMaterialId": "mat:wood_natural_unified"
+            },
+            "front": {
+              "motion": "hinged_right",
+              "maxOpenAngleDeg": 90,
+              "openRatio": 0,
+              "materialId": "mat:cab_matte_white",
+              "handleStyle": "push_rebound",
+              "handleProtrusionMm": 0,
+              "hingeSpec": {
+                "modelLabel": "110° 全盖阻尼铰链 (标准基准)",
+                "doorThickMm": 18,
+                "hingeCupOffsetMm": 22,
+                "innerPivotInsetMm": 4,
+                "innerDrawerClearanceMm": 28
+              },
+              "glassFrame": false
+            },
+            "interior": {
+              "kind": "leaf",
+              "id": "lf_f06_low",
+              "role": "appliance_bay",
+              "label": "路由器/游戏主机/机顶盒散热暗仓",
+              "components": [
+                {
+                  "id": "cmp_f06_low_led",
+                  "kind": "led_strip",
+                  "label": "底部悬浮2700K洗地灯带",
+                  "ledKelvin": 2700,
+                  "materialId": "mat:led_3000k"
+                }
+              ]
+            },
+            "bottomLedStrip": true
+          },
+          {
+            "id": "mod_f06_b31_av2",
+            "code": "F-06-AV2",
+            "name": "电视主位路由主机散热仓 (840mm·右半幅)",
+            "kind": "overhead_module",
+            "localPose": {
+              "dxMm": 0,
+              "dyMm": 780,
+              "dzMm": 180,
+              "localRotDeg": 0
+            },
+            "widthMm": 840,
+            "widthConstraint": {
+              "mode": "proportional",
+              "minMm": 300,
+              "maxMm": 1200
+            },
+            "bottomLedStrip": true,
+            "depthMm": 360,
+            "heightMm": 360,
+            "carcass": {
+              "sideThickMm": 18,
+              "topBotThickMm": 18,
+              "backThickMm": 9,
+              "backRecessMm": 18,
+              "toeKickMm": 0,
+              "edgeBandingMm": 1.5,
+              "bodyMaterialId": "mat:wood_natural_unified"
+            },
+            "front": {
+              "motion": "flip_up",
+              "maxOpenAngleDeg": 105,
+              "openRatio": 0,
+              "materialId": "mat:cab_matte_white",
+              "glassFrame": false,
+              "handleStyle": "j_pull",
+              "handleProtrusionMm": 0,
+              "hingeSpec": {
+                "modelLabel": "110° 全盖阻尼铰链 (标准基准)",
+                "doorThickMm": 18,
+                "hingeCupOffsetMm": 22,
+                "innerPivotInsetMm": 4,
+                "innerDrawerClearanceMm": 28
+              }
+            },
+            "interior": {
+              "kind": "leaf",
+              "id": "lf_mod_f06_b31_av2",
+              "role": "appliance_bay",
+              "label": "电器设备仓",
+              "components": []
+            }
+          },
+          {
+            "id": "mod_f06_b31_av1",
+            "code": "F-06-AV1",
+            "name": "电视主位功放影音散热仓 (840mm·左半幅)",
+            "kind": "overhead_module",
+            "localPose": {
+              "dxMm": 0,
+              "dyMm": -60,
+              "dzMm": 180,
+              "localRotDeg": 0
+            },
+            "widthMm": 840,
+            "widthConstraint": {
+              "mode": "proportional",
+              "minMm": 300,
+              "maxMm": 1200
+            },
+            "bottomLedStrip": true,
+            "depthMm": 360,
+            "heightMm": 360,
+            "carcass": {
+              "sideThickMm": 18,
+              "topBotThickMm": 18,
+              "backThickMm": 9,
+              "backRecessMm": 18,
+              "toeKickMm": 0,
+              "edgeBandingMm": 1.5,
+              "bodyMaterialId": "mat:wood_natural_unified"
+            },
+            "front": {
+              "motion": "flip_up",
+              "maxOpenAngleDeg": 105,
+              "openRatio": 0,
+              "materialId": "mat:cab_matte_white",
+              "glassFrame": false,
+              "handleStyle": "j_pull",
+              "handleProtrusionMm": 0,
+              "hingeSpec": {
+                "modelLabel": "110° 全盖阻尼铰链 (标准基准)",
+                "doorThickMm": 18,
+                "hingeCupOffsetMm": 22,
+                "innerPivotInsetMm": 4,
+                "innerDrawerClearanceMm": 28
+              }
+            },
+            "interior": {
+              "kind": "leaf",
+              "id": "lf_mod_f06_b31_av1",
+              "role": "appliance_bay",
+              "label": "电器设备仓",
+              "components": []
+            }
+          },
+          {
+            "id": "mod_f06_b31_b2",
+            "code": "F-06-B2",
+            "name": "客厅过渡悬浮抽屉 #2 (570mm·齐背板左沿)",
+            "kind": "overhead_module",
+            "localPose": {
+              "dxMm": 0,
+              "dyMm": -765,
+              "dzMm": 180,
+              "localRotDeg": 0
+            },
+            "widthMm": 570,
+            "widthConstraint": {
+              "mode": "proportional",
+              "minMm": 300,
+              "maxMm": 1200
+            },
+            "bottomLedStrip": true,
+            "depthMm": 360,
+            "heightMm": 360,
+            "carcass": {
+              "sideThickMm": 18,
+              "topBotThickMm": 18,
+              "backThickMm": 9,
+              "backRecessMm": 18,
+              "toeKickMm": 0,
+              "edgeBandingMm": 1.5,
+              "bodyMaterialId": "mat:wood_natural_unified"
+            },
+            "front": {
+              "motion": "flip_up",
+              "maxOpenAngleDeg": 105,
+              "openRatio": 0,
+              "materialId": "mat:cab_matte_white",
+              "glassFrame": false,
+              "handleStyle": "push_rebound",
+              "handleProtrusionMm": 0,
+              "hingeSpec": {
+                "modelLabel": "110° 全盖阻尼铰链 (标准基准)",
+                "doorThickMm": 18,
+                "hingeCupOffsetMm": 22,
+                "innerPivotInsetMm": 4,
+                "innerDrawerClearanceMm": 28
+              }
+            },
+            "interior": {
+              "kind": "leaf",
+              "id": "lf_mod_f06_b31_b2",
+              "role": "drawer_bank",
+              "label": "2层阻尼抽屉组",
+              "components": [
+                {
+                  "id": "cmp_mod_f06_b31_b2_drw",
+                  "kind": "drawer",
+                  "label": "阻尼抽屉×2",
+                  "drawerCount": 2,
+                  "isInnerDrawer": true,
+                  "drawerPullOutMm": 380,
+                  "drawerOpenRatio": 0,
+                  "materialId": "mat:wood_ash"
+                }
+              ]
+            }
+          },
+          {
+            "id": "mod_f06_b31_b1",
+            "code": "F-06-B1",
+            "name": "阳台端悬浮收尾抽屉 #1 (570mm)",
+            "kind": "overhead_module",
+            "localPose": {
+              "dxMm": 0,
+              "dyMm": -1335,
+              "dzMm": 180,
+              "localRotDeg": 0
+            },
+            "widthMm": 570,
+            "widthConstraint": {
+              "mode": "proportional",
+              "minMm": 300,
+              "maxMm": 1200
+            },
+            "bottomLedStrip": true,
+            "depthMm": 360,
+            "heightMm": 360,
+            "carcass": {
+              "sideThickMm": 18,
+              "topBotThickMm": 18,
+              "backThickMm": 9,
+              "backRecessMm": 18,
+              "toeKickMm": 0,
+              "edgeBandingMm": 1.5,
+              "bodyMaterialId": "mat:wood_natural_unified"
+            },
+            "front": {
+              "motion": "flip_up",
+              "maxOpenAngleDeg": 105,
+              "openRatio": 0,
+              "materialId": "mat:cab_matte_white",
+              "glassFrame": false,
+              "handleStyle": "push_rebound",
+              "handleProtrusionMm": 0,
+              "hingeSpec": {
+                "modelLabel": "110° 全盖阻尼铰链 (标准基准)",
+                "doorThickMm": 18,
+                "hingeCupOffsetMm": 22,
+                "innerPivotInsetMm": 4,
+                "innerDrawerClearanceMm": 28
+              }
+            },
+            "interior": {
+              "kind": "leaf",
+              "id": "lf_mod_f06_b31_b1",
+              "role": "drawer_bank",
+              "label": "2层阻尼抽屉组",
+              "components": [
+                {
+                  "id": "cmp_mod_f06_b31_b1_drw",
+                  "kind": "drawer",
+                  "label": "阻尼抽屉×2",
+                  "drawerCount": 2,
+                  "isInnerDrawer": true,
+                  "drawerPullOutMm": 380,
+                  "drawerOpenRatio": 0,
+                  "materialId": "mat:wood_ash"
+                }
+              ]
+            }
+          }
+        ],
+        "bottomLedStrip": true
+      },
+      "cabinet:F-14": {
+        "id": "cabinet:F-14",
+        "legacyCode": "F-14",
+        "name": "书房 1.56m 实木书桌与悬空书柜组合",
+        "roomId": "room:study",
+        "pose": {
+          "xMm": 2800,
+          "yMm": 11140,
+          "zMm": 0,
+          "rotDeg": 180
+        },
+        "widthAnchor": "center",
+        "depthAnchor": "back",
+        "totalWidthMm": 1230,
+        "primaryDepthMm": 560,
+        "totalHeightMm": 2366,
+        "fillersMm": {
+          "left": 0,
+          "right": 0,
+          "top": 0
+        },
+        "cutouts": [],
+        "modules": [
+          {
+            "id": "mod_f14_desk",
+            "code": "F-14-DESK",
+            "name": "1.56m 白蜡木书桌",
+            "kind": "desk_module",
+            "localPose": {
+              "dxMm": 45,
+              "dyMm": 0,
+              "dzMm": 0,
+              "localRotDeg": 0
+            },
+            "widthMm": 1230,
+            "widthConstraint": {
+              "mode": "proportional",
+              "minMm": 1100,
+              "maxMm": 1900
+            },
+            "depthMm": 650,
+            "heightMm": 750,
+            "carcass": {
+              "sideThickMm": 36,
+              "topBotThickMm": 32,
+              "backThickMm": 0,
+              "backRecessMm": 55,
+              "toeKickMm": 0,
+              "edgeBandingMm": 0,
+              "bodyMaterialId": "mat:wood_natural_unified"
+            },
+            "front": {
+              "motion": "open",
+              "maxOpenAngleDeg": 0,
+              "openRatio": 0,
+              "materialId": "mat:wood_natural_unified",
+              "handleStyle": "j_pull",
+              "handleProtrusionMm": 0,
+              "hingeSpec": {
+                "modelLabel": "110° 全盖阻尼铰链 (标准基准)",
+                "doorThickMm": 18,
+                "hingeCupOffsetMm": 22,
+                "innerPivotInsetMm": 4,
+                "innerDrawerClearanceMm": 28
+              },
+              "glassFrame": false
+            },
+            "interior": {
+              "kind": "leaf",
+              "id": "lf_f14_knee",
+              "role": "desk_knee",
+              "label": "书房双人/单人腿部净空区",
+              "components": [
+                {
+                  "id": "cmp_f14_top",
+                  "kind": "desk_top",
+                  "label": "FAS白蜡木桌面(32mm)",
+                  "materialId": "mat:wood_ash"
+                },
+                {
+                  "id": "cmp_f14_leg",
+                  "kind": "desk_leg",
+                  "label": "哑光黑钢双框桌架",
+                  "materialId": "mat:metal_black"
+                }
+              ]
+            }
+          },
+          {
+            "id": "mod_f14_hutch",
+            "code": "F-14-HUTCH",
+            "name": "轻薄 260mm 悬空书柜吊柜 (无压头遮光)",
+            "kind": "overhead_module",
+            "localPose": {
+              "dxMm": -146,
+              "dyMm": -2,
+              "dzMm": 1480,
+              "localRotDeg": 0
+            },
+            "widthMm": 1226,
+            "widthConstraint": {
+              "mode": "proportional",
+              "minMm": 1100,
+              "maxMm": 1900
+            },
+            "widthLinkedToModuleId": "mod_f14_desk",
+            "depthMm": 260,
+            "heightMm": 886,
+            "carcass": {
+              "sideThickMm": 18,
+              "topBotThickMm": 18,
+              "backThickMm": 9,
+              "backRecessMm": 18,
+              "toeKickMm": 0,
+              "edgeBandingMm": 1.5,
+              "bodyMaterialId": "mat:cab_body_warm"
+            },
+            "front": {
+              "motion": "double_hinged",
+              "maxOpenAngleDeg": 105,
+              "openRatio": 0,
+              "materialId": "mat:cab_matte_white",
+              "handleStyle": "push_rebound",
+              "handleProtrusionMm": 0,
+              "hingeSpec": {
+                "modelLabel": "110° 全盖阻尼铰链 (标准基准)",
+                "doorThickMm": 18,
+                "hingeCupOffsetMm": 22,
+                "innerPivotInsetMm": 4,
+                "innerDrawerClearanceMm": 28
+              }
+            },
+            "interior": {
+              "kind": "split",
+              "id": "f14_hutch_vsplit",
+              "axis": "vertical",
+              "children": [
+                {
+                  "id": "f14_hutch_col_l",
+                  "sizeMm": 753,
+                  "locked": false,
+                  "minMm": 450,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "f14_hutch_l_lf_vitrine",
+                    "role": "open_niche",
+                    "label": "发光层板展示/书格区",
+                    "components": [
+                      {
+                        "id": "f14_hutch_l_sh",
+                        "kind": "shelf",
+                        "label": "展示层板×2",
+                        "shelfCount": 2,
+                        "adjustable": true,
+                        "materialId": "mat:wood_oak"
+                      },
+                      {
+                        "id": "f14_hutch_l_led",
+                        "kind": "led_strip",
+                        "label": "3000K层板暖光灯带",
+                        "ledKelvin": 3000,
+                        "materialId": "mat:led_3000k"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "f14_hutch_col_r",
+                  "sizeMm": 753,
+                  "locked": false,
+                  "minMm": 450,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "f14_hutch_r_lf_vitrine",
+                    "role": "open_niche",
+                    "label": "发光层板展示/书格区",
+                    "components": [
+                      {
+                        "id": "f14_hutch_r_sh",
+                        "kind": "shelf",
+                        "label": "展示层板×2",
+                        "shelfCount": 2,
+                        "adjustable": true,
+                        "materialId": "mat:wood_oak"
+                      },
+                      {
+                        "id": "f14_hutch_r_led",
+                        "kind": "led_strip",
+                        "label": "3000K层板暖光灯带",
+                        "ledKelvin": 3000,
+                        "materialId": "mat:led_3000k"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "cabinet:F-14B": {
+        "id": "cabinet:F-14B",
+        "legacyCode": "F-14B",
+        "name": "书房东墙长虹玻璃衣书柜",
+        "roomId": "room:study",
+        "pose": {
+          "xMm": 1985,
+          "yMm": 9786,
+          "zMm": 0,
+          "rotDeg": 90
+        },
+        "widthAnchor": "left",
+        "depthAnchor": "back",
+        "totalWidthMm": 680,
+        "primaryDepthMm": 450,
+        "totalHeightMm": 2366,
+        "fillersMm": {
+          "left": 0,
+          "right": 0,
+          "top": 0
+        },
+        "cutouts": [],
+        "modules": [
+          {
+            "id": "mod_f14b_1",
+            "code": "F-14B-M1",
+            "name": "客卧备品挂衣柜",
+            "kind": "wardrobe_module",
+            "localPose": {
+              "dxMm": 0,
+              "dyMm": 170,
+              "dzMm": 0,
+              "localRotDeg": 0
+            },
+            "widthMm": 340,
+            "widthConstraint": {
+              "mode": "proportional",
+              "minMm": 300,
+              "maxMm": 600
+            },
+            "depthMm": 450,
+            "heightMm": 2366,
+            "carcass": {
+              "sideThickMm": 18,
+              "topBotThickMm": 18,
+              "backThickMm": 9,
+              "backRecessMm": 18,
+              "toeKickMm": 80,
+              "edgeBandingMm": 1.5,
+              "bodyMaterialId": "mat:cab_body_warm"
+            },
+            "front": {
+              "motion": "sliding",
+              "maxOpenAngleDeg": 0,
+              "openRatio": 0,
+              "materialId": "mat:cab_matte_white",
+              "handleStyle": "push_rebound",
+              "handleProtrusionMm": 0,
+              "hingeSpec": {
+                "modelLabel": "110° 全盖阻尼铰链 (标准基准)",
+                "doorThickMm": 18,
+                "hingeCupOffsetMm": 22,
+                "innerPivotInsetMm": 4,
+                "innerDrawerClearanceMm": 28
+              }
+            },
+            "interior": {
+              "kind": "split",
+              "id": "f14b_m1_root",
+              "axis": "horizontal",
+              "children": [
+                {
+                  "id": "f14b_m1_long",
+                  "sizeMm": 1792,
+                  "locked": false,
+                  "minMm": 950,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "f14b_m1_lf_long",
+                    "role": "hanging_long",
+                    "label": "长衣/大衣通挂区",
+                    "components": [
+                      {
+                        "id": "f14b_m1_cmp_rod",
+                        "kind": "hanging_rod",
+                        "label": "加厚挂衣杆",
+                        "rodDropFromTopMm": 65,
+                        "materialId": "mat:metal_bronze"
+                      },
+                      {
+                        "id": "f14b_m1_cmp_sh",
+                        "kind": "shelf",
+                        "label": "底部鞋盒隔板",
+                        "shelfCount": 1,
+                        "adjustable": true
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "f14b_m1_top",
+                  "sizeMm": 440,
+                  "locked": false,
+                  "minMm": 300,
+                  "node": {
+                    "kind": "leaf",
+                    "id": "f14b_m1_lf_top",
+                    "role": "luggage_bay",
+                    "label": "换季大件顶仓",
+                    "components": []
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "id": "mod_f14b_2",
+            "code": "F-14B-M2",
+            "name": "长虹玻璃发光藏书柜",
+            "kind": "wardrobe_module",
+            "localPose": {
+              "dxMm": 0,
+              "dyMm": -170,
+              "dzMm": 0,
+              "localRotDeg": 0
+            },
+            "widthMm": 340,
+            "widthConstraint": {
+              "mode": "remainder",
+              "minMm": 300,
+              "maxMm": 600
+            },
+            "depthMm": 450,
+            "heightMm": 2366,
+            "carcass": {
+              "sideThickMm": 18,
+              "topBotThickMm": 18,
+              "backThickMm": 9,
+              "backRecessMm": 18,
+              "toeKickMm": 80,
+              "edgeBandingMm": 1.5,
+              "bodyMaterialId": "mat:wood_natural_unified"
+            },
+            "front": {
+              "motion": "sliding",
+              "maxOpenAngleDeg": 0,
+              "openRatio": 0,
+              "materialId": "mat:glass_reeded",
+              "glassFrame": true,
+              "handleStyle": "push_rebound",
+              "handleProtrusionMm": 14,
+              "hingeSpec": {
+                "modelLabel": "110° 全盖阻尼铰链 (标准基准)",
+                "doorThickMm": 18,
+                "hingeCupOffsetMm": 22,
+                "innerPivotInsetMm": 4,
+                "innerDrawerClearanceMm": 28
+              }
+            },
+            "interior": {
+              "kind": "leaf",
+              "id": "f14b_m2_lf_vitrine",
+              "role": "open_niche",
+              "label": "发光层板展示/书格区",
+              "components": [
+                {
+                  "id": "f14b_m2_sh",
+                  "kind": "shelf",
+                  "label": "展示层板×4",
+                  "shelfCount": 4,
+                  "adjustable": true,
+                  "materialId": "mat:wood_oak"
+                },
+                {
+                  "id": "f14b_m2_led",
+                  "kind": "led_strip",
+                  "label": "3000K层板暖光灯带",
+                  "ledKelvin": 3000,
+                  "materialId": "mat:led_3000k"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "removedCabinetIds": [],
+    "addedFurniture": {},
+    "modifiedFurniture": {
+      "furniture:C-02.niche_props": {
+        "id": "furniture:C-02.niche_props",
+        "name": "餐边水吧咖啡机·温控壶·陶瓷对杯",
+        "shortName": "水吧咖啡机",
+        "roomId": "room:living_dining",
+        "category": "appliance",
+        "mountType": "wall",
+        "glbSlug": "dining_c02_niche_props",
+        "pose": {
+          "xMm": 2340,
+          "yMm": 172,
+          "zMm": 850,
+          "rotDeg": 90
+        },
+        "dims": {
+          "widthMm": 1760,
+          "depthMm": 280,
+          "heightMm": 380
+        },
+        "isDecorLayer": true,
+        "companionCabinetId": "cabinet:C-02",
+        "skirtingOffsetMm": 0,
+        "wallSnapEnabled": false,
+        "locked": false,
+        "visible": true,
+        "ergonomicNote": "嵌入 C-02 水吧 900mm 高开放台面，接电力轨道取电。"
+      },
+      "furniture:C-03.dehumidifier": {
+        "id": "furniture:C-03.dehumidifier",
+        "name": "阳台静音除湿机 (C-03底仓)",
+        "shortName": "静音除湿机",
+        "roomId": "room:landscape_balcony",
+        "category": "appliance",
+        "mountType": "floor",
+        "glbSlug": "balc_dehumidifier",
+        "pose": {
+          "xMm": -635,
+          "yMm": 190,
+          "zMm": 2,
+          "rotDeg": 90
+        },
+        "dims": {
+          "widthMm": 260,
+          "depthMm": 260,
+          "heightMm": 556
+        },
+        "skirtingOffsetMm": 0,
+        "wallSnapEnabled": false,
+        "locked": false,
+        "visible": true,
+        "ergonomicNote": "收纳于 C-03 右下 740mm 高无底板开放设备仓。"
+      },
+      "furniture:C-03.robot_vac": {
+        "id": "furniture:C-03.robot_vac",
+        "name": "全能基站扫拖机器人 (C-03底仓)",
+        "shortName": "扫拖机器人",
+        "roomId": "room:landscape_balcony",
+        "category": "appliance",
+        "mountType": "floor",
+        "glbSlug": "balc_robot_vac",
+        "pose": {
+          "xMm": -330,
+          "yMm": 190,
+          "zMm": 2,
+          "rotDeg": 90
+        },
+        "dims": {
+          "widthMm": 330,
+          "depthMm": 330,
+          "heightMm": 264
+        },
+        "skirtingOffsetMm": 0,
+        "wallSnapEnabled": false,
+        "locked": false,
+        "visible": true,
+        "ergonomicNote": "阳台地轨已拆平零高差，扫地机可无障碍通扫全屋。"
+      },
+      "furniture:C-05B.console": {
+        "id": "furniture:C-05B.console",
+        "name": "父母房入户大圆角防撞矮柜 (高920mm)",
+        "shortName": "适老圆角矮柜",
+        "roomId": "room:bedroom1",
+        "category": "storage",
+        "mountType": "floor",
+        "glbSlug": "bed1_c05b_console",
+        "pose": {
+          "xMm": 4535,
+          "yMm": 7922,
+          "zMm": 2,
+          "rotDeg": 0
+        },
+        "dims": {
+          "widthMm": 295,
+          "depthMm": 300,
+          "heightMm": 920
+        },
+        "skirtingOffsetMm": 12,
+        "wallSnapEnabled": true,
+        "locked": false,
+        "visible": true,
+        "ergonomicNote": "高 920mm 低于 1300mm 入口开关面板，R36 大圆角防止长辈夜间磕碰。"
+      },
+      "furniture:F-06.plant": {
+        "id": "furniture:F-06.plant",
+        "name": "客厅洞石盆散尾葵大型绿植",
+        "shortName": "客厅绿植",
+        "roomId": "room:living_dining",
+        "category": "decor",
+        "mountType": "floor",
+        "glbSlug": "plant_tall_palm",
+        "pose": {
+          "xMm": -1080,
+          "yMm": 6160,
+          "zMm": 2,
+          "rotDeg": 0
+        },
+        "dims": {
+          "widthMm": 460,
+          "depthMm": 460,
+          "heightMm": 1420
+        },
+        "skirtingOffsetMm": 20,
+        "wallSnapEnabled": false,
+        "locked": false,
+        "visible": true,
+        "ergonomicNote": "已优化摆位至 [320, 5940]，叶片与电视柜及北侧门垛零穿模。"
+      },
+      "furniture:F-07.chair": {
+        "id": "furniture:F-07.chair",
+        "name": "景观阳台藤编白蜡木阅读椅",
+        "shortName": "藤编阅读椅",
+        "roomId": "room:landscape_balcony",
+        "category": "seating",
+        "mountType": "floor",
+        "glbSlug": "balc_f07_chair",
+        "pose": {
+          "xMm": -860,
+          "yMm": 4880,
+          "zMm": 2,
+          "rotDeg": 65
+        },
+        "dims": {
+          "widthMm": 620,
+          "depthMm": 620,
+          "heightMm": 745
+        },
+        "skirtingOffsetMm": 12,
+        "wallSnapEnabled": false,
+        "locked": false,
+        "visible": true,
+        "ergonomicNote": "北向采光休闲品茗角，背靠栏杆安全净距充足。"
+      },
+      "furniture:F-07.lamp": {
+        "id": "furniture:F-07.lamp",
+        "name": "全光谱护眼落地阅读灯",
+        "shortName": "落地阅读灯",
+        "roomId": "room:landscape_balcony",
+        "category": "lighting",
+        "mountType": "floor",
+        "glbSlug": "balc_f07_lamp",
+        "pose": {
+          "xMm": -1210,
+          "yMm": 6100,
+          "zMm": 2,
+          "rotDeg": 0
+        },
+        "dims": {
+          "widthMm": 290,
+          "depthMm": 290,
+          "heightMm": 1575
+        },
+        "skirtingOffsetMm": 12,
+        "wallSnapEnabled": false,
+        "locked": false,
+        "visible": false,
+        "ergonomicNote": "独立底座直径 230mm，不与绿植干涉。"
+      },
+      "furniture:F-07.plant": {
+        "id": "furniture:F-07.plant",
+        "name": "景观阳台散尾葵盆栽",
+        "shortName": "阳台绿植",
+        "roomId": "room:landscape_balcony",
+        "category": "decor",
+        "mountType": "floor",
+        "glbSlug": "plant_tall_palm",
+        "pose": {
+          "xMm": -520,
+          "yMm": 6220,
+          "zMm": 2,
+          "rotDeg": 45
+        },
+        "dims": {
+          "widthMm": 460,
+          "depthMm": 460,
+          "heightMm": 1400
+        },
+        "skirtingOffsetMm": 12,
+        "wallSnapEnabled": false,
+        "locked": false,
+        "visible": false,
+        "ergonomicNote": "已避让落地灯与茶几，独立成景。"
+      },
+      "furniture:F-07.table": {
+        "id": "furniture:F-07.table",
+        "name": "景观阳台 Ø500 实木小圆茶几 + 功夫茶具",
+        "shortName": "阳台小茶几",
+        "roomId": "room:landscape_balcony",
+        "category": "table",
+        "mountType": "floor",
+        "glbSlug": "balc_f07_table",
+        "pose": {
+          "xMm": -860,
+          "yMm": 5540,
+          "zMm": 2,
+          "rotDeg": 0
+        },
+        "dims": {
+          "widthMm": 500,
+          "depthMm": 500,
+          "heightMm": 588
+        },
+        "skirtingOffsetMm": 12,
+        "wallSnapEnabled": false,
+        "locked": false,
+        "visible": true,
+        "ergonomicNote": "圆润无棱角，适配阳台阅读与手冲茶场景。"
+      },
+      "furniture:F-08": {
+        "id": "furniture:F-08",
+        "name": "厨房零嵌十字四门冰箱 (830×600×1900)",
+        "shortName": "零嵌四门冰箱",
+        "roomId": "room:kitchen",
+        "category": "appliance",
+        "mountType": "floor",
+        "glbSlug": "kitchen_f08_fridge",
+        "pose": {
+          "xMm": 4867,
+          "yMm": 2529,
+          "zMm": 2,
+          "rotDeg": 90
+        },
+        "dims": {
+          "widthMm": 830,
+          "depthMm": 600,
+          "heightMm": 1900
+        },
+        "skirtingOffsetMm": 0,
+        "wallSnapEnabled": true,
+        "locked": false,
+        "visible": true,
+        "ergonomicNote": "厨房推拉门单扇最大净宽 712mm（入场前须核验拆外包装箱净厚），且建议前移与 2829mm 操作台齐平以利 >90° 开门。"
+      },
+      "furniture:F-10.chair": {
+        "id": "furniture:F-10.chair",
+        "name": "主卧人体工学网布转椅",
+        "shortName": "主卧工学椅",
+        "roomId": "room:master_bedroom",
+        "category": "seating",
+        "mountType": "floor",
+        "glbSlug": "ergo_task_chair",
+        "pose": {
+          "xMm": 6480,
+          "yMm": 10460,
+          "zMm": 2,
+          "rotDeg": 270
+        },
+        "dims": {
+          "widthMm": 620,
+          "depthMm": 560,
+          "heightMm": 1180
+        },
+        "skirtingOffsetMm": 12,
+        "wallSnapEnabled": false,
+        "locked": false,
+        "visible": true,
+        "ergonomicNote": "扶手高 660mm <= 书桌底 718mm，可完全推入桌下释放床尾主通道。"
+      },
+      "furniture:F-10.props": {
+        "id": "furniture:F-10.props",
+        "name": "主卧书桌 27寸显示器 + 屏幕挂灯 + 台灯",
+        "shortName": "主卧桌面设备",
+        "roomId": "room:master_bedroom",
+        "category": "appliance",
+        "mountType": "wall",
+        "glbSlug": "desk_workstation_props",
+        "pose": {
+          "xMm": 6480,
+          "yMm": 9861,
+          "zMm": 750,
+          "rotDeg": 90
+        },
+        "dims": {
+          "widthMm": 1240,
+          "depthMm": 480,
+          "heightMm": 520
+        },
+        "isDecorLayer": true,
+        "companionCabinetId": "cabinet:C-04A",
+        "skirtingOffsetMm": 0,
+        "wallSnapEnabled": false,
+        "locked": false,
+        "visible": true,
+        "ergonomicNote": "随主卧 F-10 书桌自动联动。"
+      },
+      "furniture:F-14.chair": {
+        "id": "furniture:F-14.chair",
+        "name": "书房人体工学网布转椅",
+        "shortName": "书房工学椅",
+        "roomId": "room:study",
+        "category": "seating",
+        "mountType": "floor",
+        "glbSlug": "ergo_task_chair",
+        "pose": {
+          "xMm": 2260,
+          "yMm": 11140,
+          "zMm": 2,
+          "rotDeg": 0
+        },
+        "dims": {
+          "widthMm": 620,
+          "depthMm": 560,
+          "heightMm": 1180
+        },
+        "skirtingOffsetMm": 12,
+        "wallSnapEnabled": false,
+        "locked": false,
+        "visible": true,
+        "ergonomicNote": "当书房折叠沙发床展开为客床时，可将工学椅推入桌下或移至东侧空位。"
+      },
+      "furniture:F-14.props": {
+        "id": "furniture:F-14.props",
+        "name": "书房桌面显示器 + 护眼灯 + 藏书",
+        "shortName": "书房桌面设备",
+        "roomId": "room:study",
+        "category": "appliance",
+        "mountType": "wall",
+        "glbSlug": "desk_workstation_props",
+        "pose": {
+          "xMm": 2800,
+          "yMm": 11225,
+          "zMm": 750,
+          "rotDeg": 180
+        },
+        "dims": {
+          "widthMm": 1160,
+          "depthMm": 460,
+          "heightMm": 520
+        },
+        "isDecorLayer": true,
+        "companionCabinetId": "cabinet:F-14",
+        "skirtingOffsetMm": 0,
+        "wallSnapEnabled": false,
+        "locked": false,
+        "visible": true,
+        "ergonomicNote": "随书房 F-14 书桌联动。"
+      },
+      "furniture:F-14.sofabed": {
+        "id": "furniture:F-14.sofabed",
+        "name": "书房 1.9m 燕麦亚麻推拉折叠沙发床",
+        "shortName": "折叠沙发床",
+        "roomId": "room:study",
+        "category": "bed",
+        "mountType": "floor",
+        "glbSlug": "study_f14_sofabed_folded",
+        "unfoldedGlbSlug": "study_f14_sofabed_unfolded",
+        "pose": {
+          "xMm": 570,
+          "yMm": 10800,
+          "zMm": 2,
+          "rotDeg": 0
+        },
+        "dims": {
+          "widthMm": 1900,
+          "depthMm": 840,
+          "heightMm": 760
+        },
+        "unfoldedDims": {
+          "widthMm": 1900,
+          "depthMm": 1440,
+          "heightMm": 760,
+          "forwardShiftMm": 300
+        },
+        "stateVariant": "folded",
+        "skirtingOffsetMm": 12,
+        "wallSnapEnabled": true,
+        "locked": false,
+        "visible": true,
+        "ergonomicNote": "支持一键切换「日常沙发态 (深840mm)」与「展开客床态 (深1440mm)」实时验证书房碰撞！注意背墙 [1950,11761] 插座被靠背遮挡。"
+      }
+    },
+    "removedFurnitureIds": [],
+    "materialOverrides": {
+      "cabinet:C-02": {
+        "materialMode": "single_instance_override",
+        "materialOverrideId": "mat:wood_natural_unified"
+      },
+      "cabinet:C-02-BRIDGE": {
+        "materialMode": "shared_definition"
+      },
+      "cabinet:C-03": {
+        "materialMode": "single_instance_override",
+        "materialOverrideId": "mat:cab_body_warm"
+      },
+      "cabinet:C-04A": {
+        "materialMode": "single_instance_override",
+        "materialOverrideId": "mat:wood_natural_unified"
+      },
+      "cabinet:C-04B": {
+        "materialMode": "single_instance_override",
+        "materialOverrideId": "mat:wood_natural_unified"
+      },
+      "cabinet:F-06": {
+        "materialMode": "single_instance_override",
+        "materialOverrideId": "mat:wood_natural_unified"
+      },
+      "cabinet:F-14": {
+        "materialMode": "single_instance_override",
+        "materialOverrideId": "mat:wood_natural_unified"
+      },
+      "cabinet:F-14B": {
+        "materialMode": "single_instance_override",
+        "materialOverrideId": "mat:wood_natural_unified"
+      },
+      "furniture:C-07.overheads": {
+        "materialMode": "single_instance_override",
+        "materialOverrideId": "mat:kitchen_taupe_cabinet"
+      },
+      "furniture:F-08": {
+        "materialMode": "single_instance_override",
+        "materialOverrideId": "mat:kitchen_warm_greige_appliance"
+      }
+    },
+    "definitionMaterials": {},
+    "customGroups": {
+      "group:room_c-02-bridge": {
+        "id": "group:room_c-02-bridge",
+        "name": "拆门位 850mm 静默矮台衔接柜 (零撞梁·全避开关)",
+        "layerId": "L3_CUSTOM_CABINETRY",
+        "locked": false,
+        "userLocked": false,
+        "memberIds": [
+          "cabinet:C-02-BRIDGE"
+        ],
+        "revision": 1
+      }
+    }
+  },
+  "metadata": {
+    "changedEntityIds": [
+      "cabinet:C-02",
+      "cabinet:C-02-BRIDGE",
+      "cabinet:C-03",
+      "cabinet:C-04A",
+      "cabinet:C-04B",
+      "cabinet:C-04C",
+      "cabinet:C-05",
+      "cabinet:F-06",
+      "cabinet:F-14",
+      "cabinet:F-14B",
+      "furniture:C-02.niche_props",
+      "furniture:C-03.dehumidifier",
+      "furniture:C-03.robot_vac",
+      "furniture:C-05B.console",
+      "furniture:C-07.overheads",
+      "furniture:F-06.plant",
+      "furniture:F-07.chair",
+      "furniture:F-07.lamp",
+      "furniture:F-07.plant",
+      "furniture:F-07.table",
+      "furniture:F-08",
+      "furniture:F-10.chair",
+      "furniture:F-10.props",
+      "furniture:F-14.chair",
+      "furniture:F-14.props",
+      "furniture:F-14.sofabed"
+    ],
+    "toolCallCount": 85,
+    "notes": [],
+    "validationSummary": {
+      "blockerCount": 0,
+      "warningCount": 9,
+      "hardGatePassed": true,
+      "readinessLevel": "GEOMETRY_VERIFIED"
+    }
+  }
+}

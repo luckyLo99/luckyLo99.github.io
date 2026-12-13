@@ -1,0 +1,153 @@
+{
+  "schemaVersion": "a01.scheme.v1",
+  "schemeId": "blind_03_reading_nook_group",
+  "name": "BAP-03 客厅阅读角编组联动与茶几精准对中",
+  "description": "Blind Agent Test BAP-03: group:bap03_reading_nook 同步 +80mm，F-04 与 F-03 中心偏差 0mm，0 柜体几何编译",
+  "status": "candidate",
+  "createdAtUtc": "2026-11-27T05:47:58.399Z",
+  "updatedAtUtc": "2026-11-27T05:47:58.399Z",
+  "author": "ai",
+  "tags": [
+    "blind-test",
+    "bap-03",
+    "living-room"
+  ],
+  "renovationState": "confirmed_open_balcony",
+  "baselineDigest": "5f70f22a0255c891",
+  "schemeDigest": "d4c7f20addef8ebd",
+  "diff": {
+    "addedCabinets": {},
+    "modifiedCabinets": {},
+    "removedCabinetIds": [],
+    "addedFurniture": {},
+    "modifiedFurniture": {
+      "furniture:F-04": {
+        "id": "furniture:F-04",
+        "name": "客厅跑道圆实木茶几 + 洞石花器",
+        "shortName": "跑道圆茶几",
+        "roomId": "room:living_dining",
+        "category": "table",
+        "mountType": "floor",
+        "glbSlug": "living_f04_coffee_table",
+        "pose": {
+          "xMm": 1970,
+          "yMm": 5080,
+          "zMm": 2,
+          "rotDeg": 90
+        },
+        "dims": {
+          "widthMm": 1100,
+          "depthMm": 520,
+          "heightMm": 450
+        },
+        "skirtingOffsetMm": 12,
+        "wallSnapEnabled": false,
+        "locked": false,
+        "visible": true,
+        "ergonomicNote": "距沙发前沿 420mm 黄金取物净距；距电视柜 878mm 宽敞通行。"
+      },
+      "furniture:F-05.lounge_chair": {
+        "id": "furniture:F-05.lounge_chair",
+        "name": "马鞍皮白蜡木单人休闲椅",
+        "shortName": "马鞍皮单椅",
+        "roomId": "room:living_dining",
+        "category": "seating",
+        "mountType": "floor",
+        "glbSlug": "living_f05_lounge_chair",
+        "pose": {
+          "xMm": 820,
+          "yMm": 5310,
+          "zMm": 2,
+          "rotDeg": 55
+        },
+        "dims": {
+          "widthMm": 660,
+          "depthMm": 660,
+          "heightMm": 740
+        },
+        "skirtingOffsetMm": 12,
+        "wallSnapEnabled": false,
+        "locked": false,
+        "visible": true,
+        "ergonomicNote": "面向客厅对话中心斜向 55° 摆放，不挡景观阳台通廊。"
+      },
+      "furniture:F-05.side_table": {
+        "id": "furniture:F-05.side_table",
+        "name": "胡桃木 C 型沙发边几 (Ø420)",
+        "shortName": "胡桃木边几",
+        "roomId": "room:living_dining",
+        "category": "table",
+        "mountType": "floor",
+        "glbSlug": "living_f05_side_table",
+        "pose": {
+          "xMm": 640,
+          "yMm": 3920,
+          "zMm": 2,
+          "rotDeg": 0
+        },
+        "dims": {
+          "widthMm": 420,
+          "depthMm": 420,
+          "heightMm": 560
+        },
+        "skirtingOffsetMm": 12,
+        "wallSnapEnabled": false,
+        "locked": false,
+        "visible": true,
+        "ergonomicNote": "置于沙发扶手旁随手放茶杯与手机。"
+      }
+    },
+    "removedFurnitureIds": [],
+    "materialOverrides": {},
+    "definitionMaterials": {},
+    "customGroups": {
+      "group:bap03_reading_nook": {
+        "id": "group:bap03_reading_nook",
+        "name": "客厅阅读角联动编组",
+        "layerId": "L4_MOVABLE_FURNITURE",
+        "locked": false,
+        "userLocked": false,
+        "memberIds": [
+          "furniture:F-05.lounge_chair",
+          "furniture:F-05.side_table"
+        ],
+        "revision": 1
+      },
+      "group:furn_living_dining": {
+        "id": "group:furn_living_dining",
+        "name": "room:living_dining",
+        "layerId": "L4_MOVABLE_FURNITURE",
+        "locked": false,
+        "userLocked": false,
+        "memberIds": [
+          "furniture:F-01",
+          "furniture:F-02.chair_1",
+          "furniture:F-02.chair_2",
+          "furniture:F-02.chair_3",
+          "furniture:F-02.chair_4",
+          "furniture:F-01.pendant",
+          "furniture:F-03",
+          "furniture:F-04",
+          "furniture:F-04.rug",
+          "furniture:F-06.plant"
+        ],
+        "revision": 1
+      }
+    }
+  },
+  "metadata": {
+    "changedEntityIds": [
+      "furniture:F-04",
+      "furniture:F-05.lounge_chair",
+      "furniture:F-05.side_table"
+    ],
+    "toolCallCount": 3,
+    "notes": [],
+    "validationSummary": {
+      "blockerCount": 1,
+      "warningCount": 13,
+      "hardGatePassed": false,
+      "readinessLevel": "GEOMETRY_VERIFIED"
+    }
+  }
+}

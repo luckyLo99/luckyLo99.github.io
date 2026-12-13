@@ -1,0 +1,8538 @@
+{
+  "schemaVersion": "a01.architecture.v4.0",
+  "groundTruthSchemaVersion": "a01.ground_truth.v3.1",
+  "generatedAtUtc": "2026-12-12T07:29:22.605655+00:00",
+  "scope": "full_apartment_12_rooms",
+  "outerContourMm": [
+    [
+      -1620,
+      -239
+    ],
+    [
+      5880,
+      -239
+    ],
+    [
+      5880,
+      2111
+    ],
+    [
+      9080,
+      2111
+    ],
+    [
+      9080,
+      2311
+    ],
+    [
+      9230,
+      2311
+    ],
+    [
+      9230,
+      4061
+    ],
+    [
+      7680,
+      4061
+    ],
+    [
+      7680,
+      7061
+    ],
+    [
+      8380,
+      7061
+    ],
+    [
+      8380,
+      12961
+    ],
+    [
+      7680,
+      12961
+    ],
+    [
+      7680,
+      13761
+    ],
+    [
+      -120,
+      13761
+    ],
+    [
+      -120,
+      6761
+    ],
+    [
+      -1620,
+      6761
+    ]
+  ],
+  "bayAlcoves": [
+    {
+      "id": "bay_bedroom1",
+      "name": "次卧1飘窗",
+      "polygon": [
+        [
+          8260,
+          7161
+        ],
+        [
+          8260,
+          9461
+        ],
+        [
+          7680,
+          9461
+        ],
+        [
+          7680,
+          7161
+        ]
+      ]
+    },
+    {
+      "id": "bay_master",
+      "name": "主卧飘窗",
+      "polygon": [
+        [
+          7680,
+          12861
+        ],
+        [
+          7680,
+          9561
+        ],
+        [
+          8260,
+          9561
+        ],
+        [
+          8260,
+          12861
+        ]
+      ]
+    }
+  ],
+  "cameraPresets": {
+    "overview": {
+      "label": "全屋鸟瞰",
+      "posMm": [
+        12600,
+        6850,
+        13600
+      ],
+      "targetMm": [
+        3450,
+        7050,
+        450
+      ],
+      "fov": 45
+    },
+    "foyer": {
+      "label": "入户玄关",
+      "posMm": [
+        5180,
+        260,
+        1520
+      ],
+      "targetMm": [
+        3620,
+        2160,
+        1180
+      ],
+      "fov": 68
+    },
+    "living_dining": {
+      "label": "客餐厅",
+      "posMm": [
+        3960,
+        6020,
+        2080
+      ],
+      "targetMm": [
+        1880,
+        4150,
+        560
+      ],
+      "fov": 58
+    },
+    "landscape_balcony": {
+      "label": "景观阳台",
+      "posMm": [
+        -680,
+        720,
+        1520
+      ],
+      "targetMm": [
+        -820,
+        3900,
+        980
+      ],
+      "fov": 66
+    },
+    "kitchen": {
+      "label": "厨房",
+      "posMm": [
+        6650,
+        3420,
+        1480
+      ],
+      "targetMm": [
+        4680,
+        3320,
+        1120
+      ],
+      "fov": 66
+    },
+    "service_balcony": {
+      "label": "生活阳台",
+      "posMm": [
+        7960,
+        3580,
+        1540
+      ],
+      "targetMm": [
+        8780,
+        2860,
+        940
+      ],
+      "fov": 74
+    },
+    "guest_bath_dry": {
+      "label": "客卫干区",
+      "posMm": [
+        4880,
+        6280,
+        1460
+      ],
+      "targetMm": [
+        4880,
+        4880,
+        1120
+      ],
+      "fov": 68
+    },
+    "guest_bath_wet": {
+      "label": "客卫湿区",
+      "posMm": [
+        5650,
+        6120,
+        1480
+      ],
+      "targetMm": [
+        6850,
+        5200,
+        1050
+      ],
+      "fov": 68
+    },
+    "corridor": {
+      "label": "过道",
+      "posMm": [
+        3730,
+        7250,
+        1460
+      ],
+      "targetMm": [
+        3730,
+        10600,
+        1250
+      ],
+      "fov": 64
+    },
+    "bedroom1": {
+      "label": "父母房(次卧1)",
+      "posMm": [
+        4780,
+        7120,
+        1780
+      ],
+      "targetMm": [
+        6850,
+        8680,
+        760
+      ],
+      "fov": 58
+    },
+    "bedroom2": {
+      "label": "次卧2",
+      "posMm": [
+        1980,
+        9020,
+        1580
+      ],
+      "targetMm": [
+        1820,
+        7380,
+        980
+      ],
+      "fov": 74
+    },
+    "study": {
+      "label": "多功能书房",
+      "posMm": [
+        2880,
+        10240,
+        1580
+      ],
+      "targetMm": [
+        1180,
+        10740,
+        820
+      ],
+      "fov": 64
+    },
+    "walkin_closet": {
+      "label": "主卧衣帽间",
+      "posMm": [
+        4120,
+        12420,
+        1520
+      ],
+      "targetMm": [
+        3350,
+        12420,
+        1150
+      ],
+      "fov": 68
+    },
+    "master_bedroom": {
+      "label": "主卧",
+      "posMm": [
+        4920,
+        12880,
+        1820
+      ],
+      "targetMm": [
+        7200,
+        10750,
+        960
+      ],
+      "fov": 58
+    },
+    "master_bath": {
+      "label": "主卫",
+      "posMm": [
+        2720,
+        12360,
+        1480
+      ],
+      "targetMm": [
+        1150,
+        13080,
+        1050
+      ],
+      "fov": 68
+    }
+  },
+  "groundTruthStates": {
+    "schemaVersion": "a01.ground_truth.v3.1",
+    "as_built_observed": {
+      "state_kind": "AS_BUILT_OBSERVED",
+      "summary": "现状精装交付实测与现场实拍确认事实基线（严禁混入未完工的改造或找平目标）",
+      "sd_balcony_opening": {
+        "id": "SD_BALCONY",
+        "wall_id": "W_EXT_LIV_W",
+        "status": "PRESENT_IN_AS_BUILT_DELIVERY",
+        "bbox_mm": [
+          -120,
+          -39,
+          80,
+          6561
+        ],
+        "measured_width_mm": 6577,
+        "measured_head_mm": 2367,
+        "evidence_status": "MEASURED",
+        "note": "2026-11-22 现状实测仍保留6扇铝合金推拉门与地轨（固定边扇各1175mm+4扇滑动，中央净宽2030mm）；拆后梁底净高、梁宽(200 vs 240-300mm)与两侧墙垛共面度均须拆除后现场复尺"
+      },
+      "solid_bay_windows": {
+        "opening_ids": [
+          "BW_MASTER",
+          "BW_BED1"
+        ],
+        "sill_height_mm": 600,
+        "structural_solid_concrete": true,
+        "demolishable": false,
+        "internal_storage_volume_m3": 0.0,
+        "evidence_status": "SITE_PHOTO_CONFIRMED",
+        "note": "现场照片实拍确认主卧与父母房飘窗为不可拆除实心混凝土台（600mm高+大理石台面），内部储物恒为0m³"
+      },
+      "west_balcony_solid_wall": {
+        "wall_id": "W_EXT_LB_S",
+        "thickness_mm": 200,
+        "has_window": false,
+        "evidence_status": "SITE_PHOTO_CONFIRMED",
+        "note": "建筑CAD与现场实拍确认景观阳台西端墙(y=-239..-39)为200mm实心剪力墙，绝无外窗"
+      },
+      "unmeasured_site_unknowns": [
+        "SD_BALCONY拆除底轨后的底槽深度及客厅/阳台两侧地砖实际标高差（UNKNOWN，待拆轨实测）",
+        "beam:sd_balcony_header实际梁宽与梁底实测复尺及两侧墙面共面度（PENDING_MEASUREMENT）",
+        "客卫干湿区门槛石实测高差（UNKNOWN，待现场实测）"
+      ]
+    },
+    "proposed_renovation": {
+      "state_kind": "PROPOSED_RENOVATION",
+      "summary": "设计备选改造项（未最终锁定施工，须视现场复尺与结构核验后决策）",
+      "candidates": [
+        {
+          "id": "prop:f06_balcony_extension",
+          "label": "F-06 悬浮电视低柜沿东墙跨原推拉门位置延伸至阳台(x=-120)",
+          "requires_site_remeasure": true,
+          "note": "跨原门垛段(x=-120..+80)严禁假定纯悬挑锚固，须核验基层承载并预留隐蔽内退钢架落地支撑"
+        },
+        {
+          "id": "prop:south_wall_c02_c03_bridge",
+          "label": "餐边柜 C-02 与阳台家政柜 C-03 衔接形式（S1满高联接 vs S2 850mm矮台联接）",
+          "requires_site_remeasure": true,
+          "note": "S2 850mm矮台对2367mm顶梁宽度误差免疫；S1顶通方案须在拆门后复核梁宽及墙面共面度"
+        }
+      ]
+    },
+    "confirmed_renovation": {
+      "state_kind": "CONFIRMED_RENOVATION",
+      "summary": "业主已确认纳入施工范围的改造项（属于待执行改造计划，并非现状交付已完成状态）",
+      "zero_wall_demolition": true,
+      "zero_new_masonry_walls": true,
+      "remove_opening_ids": [
+        "SD_BALCONY"
+      ],
+      "retain_opening_ids": [
+        "SD_KITCHEN"
+      ],
+      "sd_balcony_removal": {
+        "id": "SD_BALCONY",
+        "wall_id": "W_EXT_LIV_W",
+        "keep_jamb_piers": [
+          "y<=-39 (西端实墙垛,图下-Y)",
+          "y>=6561 (东端承重脊墙,图上+Y)"
+        ],
+        "keep_header_beam_id": "beam:sd_balcony_header",
+        "header_beam_bottom_mm": 2367,
+        "requires_post_demo_remeasure": true,
+        "note": "已确认拆改范围：计划拆除原6扇阳台推拉门扇与地轨，完整保留两侧墙垛与z=2367mm原始顶梁，实现客餐厅与景观阳台空间贯通"
+      }
+    },
+    "target_construction_detail": {
+      "state_kind": "TARGET_CONSTRUCTION_DETAIL",
+      "summary": "目标施工工艺做法与完工验收指标（严禁当作现状已测事实引用）",
+      "sd_balcony_floor_track_repair": {
+        "evidence_status": "TARGET_CONSTRUCTION_DETAIL",
+        "target_level_diff_mm": 0.0,
+        "target_stone_trim_width_mm": 200,
+        "material": "与客餐厅同色系云多拉深灰微晶石/大理石收口条",
+        "spec": "【目标施工做法】拆除底轨后聚合物防水砂浆找平，嵌入200mm宽云多拉深灰石材平齐收口条，以0.0mm零高差无绊脚、扫拖机顺畅通行为竣工验收目标"
+      },
+      "sd_balcony_jamb_and_lintel_finish": {
+        "evidence_status": "TARGET_CONSTRUCTION_DETAIL",
+        "spec": "【目标施工做法】两侧墙垛及z=2.367m梁底贴PVC阳角防裂护角条+耐水腻子+暖白乳胶漆极简平收，不包厚重门套、不贴积灰岩板；西端y=-39补齐连续40mm哑光黑金属踢脚线"
+      }
+    }
+  },
+  "baselineProvenance": {
+    "hardGlbFile": "泰蓉府A01_2026成都自然风_硬装拆推拉门收口1比1.glb",
+    "hardGlbSha256": "ffbff082caf6d67424bb92d730971437b30c7535e66319ac883ccd6ab70d4a5e",
+    "unitV2Sha256": "019a2dda7a5f3d449d11f92add8e220c3085c5e3753b5106cdd0fb7a28f59319",
+    "designConfigSha256": "2cf8405b210ec26863bb4c334fe355cff1ef71dc94820b87caf0900e4158e564",
+    "measureKvSource": "local_audit_v4_snapshot",
+    "measureKvRevision": 4,
+    "measureKvUpdatedAt": "2026-11-28T13:57:00.000Z",
+    "measureKvConfirmedCount": 110
+  },
+  "rooms": [
+    {
+      "id": "room:foyer",
+      "legacyId": "foyer",
+      "name": "入户玄关",
+      "polygonMm": [
+        [
+          4280,
+          -39
+        ],
+        [
+          5680,
+          -39
+        ],
+        [
+          5680,
+          1911
+        ],
+        [
+          4280,
+          1911
+        ]
+      ],
+      "areaM2": 2.73,
+      "ceilingHeightMm": 2370,
+      "floorType": "pub",
+      "isSubZoneOf": "room:living_dining",
+      "cameraPreset": {
+        "label": "入户玄关",
+        "posMm": [
+          5180,
+          260,
+          1520
+        ],
+        "targetMm": [
+          3620,
+          2160,
+          1180
+        ],
+        "fov": 68
+      }
+    },
+    {
+      "id": "room:living_dining",
+      "legacyId": "living_dining",
+      "name": "客餐厅",
+      "polygonMm": [
+        [
+          4280,
+          1911
+        ],
+        [
+          4280,
+          6561
+        ],
+        [
+          80,
+          6561
+        ],
+        [
+          80,
+          -39
+        ],
+        [
+          5680,
+          -39
+        ],
+        [
+          5680,
+          1911
+        ]
+      ],
+      "bboxMm": [
+        80,
+        -39,
+        5680,
+        6561
+      ],
+      "areaM2": 30.45,
+      "ceilingHeightMm": 2695,
+      "floorType": "pub",
+      "cameraPreset": {
+        "label": "客餐厅",
+        "posMm": [
+          3960,
+          6020,
+          2080
+        ],
+        "targetMm": [
+          1880,
+          4150,
+          560
+        ],
+        "fov": 58
+      }
+    },
+    {
+      "id": "room:landscape_balcony",
+      "legacyId": "landscape_balcony",
+      "name": "景观阳台",
+      "polygonMm": [
+        [
+          -120,
+          -39
+        ],
+        [
+          -120,
+          6561
+        ],
+        [
+          -1420,
+          6561
+        ],
+        [
+          -1420,
+          -39
+        ]
+      ],
+      "bboxMm": [
+        -1420,
+        -39,
+        -120,
+        6561
+      ],
+      "areaM2": 8.58,
+      "ceilingHeightMm": 2732,
+      "floorType": "balc",
+      "cameraPreset": {
+        "label": "景观阳台",
+        "posMm": [
+          -680,
+          720,
+          1520
+        ],
+        "targetMm": [
+          -820,
+          3900,
+          980
+        ],
+        "fov": 66
+      }
+    },
+    {
+      "id": "room:corridor",
+      "legacyId": "corridor",
+      "name": "过道",
+      "polygonMm": [
+        [
+          3180,
+          11211
+        ],
+        [
+          3180,
+          6761
+        ],
+        [
+          4280,
+          6761
+        ],
+        [
+          4280,
+          11211
+        ]
+      ],
+      "bboxMm": [
+        3180,
+        6761,
+        4280,
+        11211
+      ],
+      "areaM2": 4.895,
+      "ceilingHeightMm": 2366,
+      "floorType": "pub",
+      "cameraPreset": {
+        "label": "过道",
+        "posMm": [
+          3730,
+          7250,
+          1460
+        ],
+        "targetMm": [
+          3730,
+          10600,
+          1250
+        ],
+        "fov": 64
+      }
+    },
+    {
+      "id": "room:bedroom2",
+      "legacyId": "bedroom2",
+      "name": "次卧2",
+      "polygonMm": [
+        [
+          80,
+          9461
+        ],
+        [
+          80,
+          6761
+        ],
+        [
+          2980,
+          6761
+        ],
+        [
+          2980,
+          9461
+        ]
+      ],
+      "bboxMm": [
+        80,
+        6761,
+        2980,
+        9461
+      ],
+      "areaM2": 7.83,
+      "ceilingHeightMm": 2700,
+      "floorType": "wood",
+      "cameraPreset": {
+        "label": "次卧2",
+        "posMm": [
+          1980,
+          9020,
+          1580
+        ],
+        "targetMm": [
+          1820,
+          7380,
+          980
+        ],
+        "fov": 74
+      }
+    },
+    {
+      "id": "room:study",
+      "legacyId": "study",
+      "name": "书房",
+      "polygonMm": [
+        [
+          80,
+          11761
+        ],
+        [
+          80,
+          9561
+        ],
+        [
+          3080,
+          9561
+        ],
+        [
+          3080,
+          11761
+        ]
+      ],
+      "bboxMm": [
+        80,
+        9561,
+        3080,
+        11761
+      ],
+      "areaM2": 6.6,
+      "ceilingHeightMm": 2700,
+      "floorType": "wood",
+      "cameraPreset": {
+        "label": "多功能书房",
+        "posMm": [
+          2880,
+          10240,
+          1580
+        ],
+        "targetMm": [
+          1180,
+          10740,
+          820
+        ],
+        "fov": 64
+      }
+    },
+    {
+      "id": "room:master_bath",
+      "legacyId": "master_bath",
+      "name": "主卫",
+      "polygonMm": [
+        [
+          3080,
+          11861
+        ],
+        [
+          3080,
+          13561
+        ],
+        [
+          1030,
+          13561
+        ],
+        [
+          1030,
+          13361
+        ],
+        [
+          80,
+          13361
+        ],
+        [
+          80,
+          11861
+        ]
+      ],
+      "bboxMm": [
+        80,
+        11861,
+        3080,
+        13561
+      ],
+      "areaM2": 4.91,
+      "ceilingHeightMm": 2370,
+      "floorType": "wet",
+      "cameraPreset": {
+        "label": "主卫",
+        "posMm": [
+          2720,
+          12360,
+          1480
+        ],
+        "targetMm": [
+          1150,
+          13080,
+          1050
+        ],
+        "fov": 68
+      }
+    },
+    {
+      "id": "room:walkin_closet",
+      "legacyId": "walkin_closet",
+      "name": "主卧衣帽间",
+      "polygonMm": [
+        [
+          4280,
+          11311
+        ],
+        [
+          4280,
+          13561
+        ],
+        [
+          3180,
+          13561
+        ],
+        [
+          3180,
+          11311
+        ]
+      ],
+      "bboxMm": [
+        3180,
+        11311,
+        4280,
+        13561
+      ],
+      "areaM2": 2.475,
+      "ceilingHeightMm": 2366,
+      "floorType": "wood",
+      "cameraPreset": {
+        "label": "主卧衣帽间",
+        "posMm": [
+          4120,
+          12420,
+          1520
+        ],
+        "targetMm": [
+          3350,
+          12420,
+          1150
+        ],
+        "fov": 68
+      }
+    },
+    {
+      "id": "room:master_bedroom",
+      "legacyId": "master_bedroom",
+      "name": "主卧",
+      "polygonMm": [
+        [
+          7480,
+          9561
+        ],
+        [
+          7480,
+          13561
+        ],
+        [
+          4380,
+          13561
+        ],
+        [
+          4380,
+          9561
+        ]
+      ],
+      "bboxMm": [
+        4380,
+        9561,
+        7480,
+        13561
+      ],
+      "areaM2": 12.4,
+      "ceilingHeightMm": 2700,
+      "floorType": "wood",
+      "cameraPreset": {
+        "label": "主卧",
+        "posMm": [
+          4920,
+          12880,
+          1820
+        ],
+        "targetMm": [
+          7200,
+          10750,
+          960
+        ],
+        "fov": 58
+      }
+    },
+    {
+      "id": "room:bedroom1",
+      "legacyId": "bedroom1",
+      "name": "次卧1",
+      "polygonMm": [
+        [
+          4380,
+          9461
+        ],
+        [
+          4380,
+          6761
+        ],
+        [
+          7480,
+          6761
+        ],
+        [
+          7480,
+          9461
+        ]
+      ],
+      "bboxMm": [
+        4380,
+        6761,
+        7480,
+        9461
+      ],
+      "areaM2": 8.37,
+      "ceilingHeightMm": 2700,
+      "floorType": "wood",
+      "cameraPreset": {
+        "label": "父母房(次卧1)",
+        "posMm": [
+          4780,
+          7120,
+          1780
+        ],
+        "targetMm": [
+          6850,
+          8680,
+          760
+        ],
+        "fov": 58
+      }
+    },
+    {
+      "id": "room:guest_bath_dry",
+      "legacyId": "guest_bath_dry",
+      "name": "客卫干区",
+      "polygonMm": [
+        [
+          5380,
+          4761
+        ],
+        [
+          5380,
+          6561
+        ],
+        [
+          4380,
+          6561
+        ],
+        [
+          4380,
+          4761
+        ]
+      ],
+      "bboxMm": [
+        4380,
+        4761,
+        5380,
+        6561
+      ],
+      "areaM2": 1.8,
+      "ceilingHeightMm": 2366,
+      "floorType": "wet",
+      "cameraPreset": {
+        "label": "客卫干区",
+        "posMm": [
+          4880,
+          6280,
+          1460
+        ],
+        "targetMm": [
+          4880,
+          4880,
+          1120
+        ],
+        "fov": 68
+      }
+    },
+    {
+      "id": "room:guest_bath_wet",
+      "legacyId": "guest_bath_wet",
+      "name": "客卫湿区",
+      "polygonMm": [
+        [
+          7480,
+          4761
+        ],
+        [
+          7480,
+          6561
+        ],
+        [
+          5480,
+          6561
+        ],
+        [
+          5480,
+          4761
+        ]
+      ],
+      "bboxMm": [
+        5480,
+        4761,
+        7480,
+        6561
+      ],
+      "areaM2": 3.6,
+      "ceilingHeightMm": 2370,
+      "floorType": "wet",
+      "cameraPreset": {
+        "label": "客卫湿区",
+        "posMm": [
+          5650,
+          6120,
+          1480
+        ],
+        "targetMm": [
+          6850,
+          5200,
+          1050
+        ],
+        "fov": 68
+      }
+    },
+    {
+      "id": "room:kitchen",
+      "legacyId": "kitchen",
+      "name": "厨房",
+      "polygonMm": [
+        [
+          4380,
+          4111
+        ],
+        [
+          4380,
+          2111
+        ],
+        [
+          5680,
+          2111
+        ],
+        [
+          5680,
+          2311
+        ],
+        [
+          7480,
+          2311
+        ],
+        [
+          7480,
+          4661
+        ],
+        [
+          4830,
+          4661
+        ],
+        [
+          4830,
+          4111
+        ]
+      ],
+      "bboxMm": [
+        4380,
+        2111,
+        7480,
+        4661
+      ],
+      "areaM2": 7.298,
+      "ceilingHeightMm": 2370,
+      "floorType": "wet",
+      "cameraPreset": {
+        "label": "厨房",
+        "posMm": [
+          6650,
+          3420,
+          1480
+        ],
+        "targetMm": [
+          4680,
+          3320,
+          1120
+        ],
+        "fov": 66
+      }
+    },
+    {
+      "id": "room:service_balcony",
+      "legacyId": "service_balcony",
+      "name": "生活阳台",
+      "polygonMm": [
+        [
+          7680,
+          2311
+        ],
+        [
+          9180,
+          2311
+        ],
+        [
+          9180,
+          4011
+        ],
+        [
+          7680,
+          4011
+        ]
+      ],
+      "bboxMm": [
+        7680,
+        2311,
+        9180,
+        4011
+      ],
+      "areaM2": 2.55,
+      "ceilingHeightMm": 2700,
+      "floorType": "serv",
+      "cameraPreset": {
+        "label": "生活阳台",
+        "posMm": [
+          7960,
+          3580,
+          1540
+        ],
+        "targetMm": [
+          8780,
+          2860,
+          940
+        ],
+        "fov": 74
+      }
+    }
+  ],
+  "walls": [
+    {
+      "id": "wall:W_EXT_LB_S",
+      "legacyId": "W_EXT_LB_S",
+      "name": "景观阳台南墙",
+      "kind": "exterior",
+      "orientation": "H",
+      "polygonMm": [
+        [
+          -20,
+          -39
+        ],
+        [
+          -1620,
+          -39
+        ],
+        [
+          -1620,
+          -239
+        ],
+        [
+          -20,
+          -239
+        ]
+      ],
+      "bboxMm": [
+        -1620,
+        -239,
+        -20,
+        -39
+      ],
+      "p0Mm": [
+        -1620,
+        -139
+      ],
+      "p1Mm": [
+        -20,
+        -139
+      ],
+      "thicknessMm": 200,
+      "loadBearing": true,
+      "demolishable": false,
+      "isPerimeter": true,
+      "inwardNormal": [
+        0.0,
+        1.0
+      ],
+      "groundTruthState": "AS_BUILT_OBSERVED",
+      "engineeringNote": "建筑外围护结构墙/飘窗梁墙 · 严禁拆改，外窗100%外平开"
+    },
+    {
+      "id": "wall:W_EXT_LB_SW",
+      "legacyId": "W_EXT_LB_SW",
+      "name": "景观阳台西南角柱",
+      "kind": "exterior",
+      "orientation": "V",
+      "polygonMm": [
+        [
+          -1420,
+          -39
+        ],
+        [
+          -1420,
+          461
+        ],
+        [
+          -1620,
+          461
+        ],
+        [
+          -1620,
+          -39
+        ]
+      ],
+      "bboxMm": [
+        -1620,
+        -39,
+        -1420,
+        461
+      ],
+      "p0Mm": [
+        -1520,
+        -39
+      ],
+      "p1Mm": [
+        -1520,
+        461
+      ],
+      "thicknessMm": 200,
+      "loadBearing": true,
+      "demolishable": false,
+      "isPerimeter": true,
+      "inwardNormal": [
+        1.0,
+        0.0
+      ],
+      "groundTruthState": "AS_BUILT_OBSERVED",
+      "engineeringNote": "建筑外围护结构墙/飘窗梁墙 · 严禁拆改，外窗100%外平开"
+    },
+    {
+      "id": "wall:W_EXT_LB_W",
+      "legacyId": "W_EXT_LB_W",
+      "name": "景观阳台西窗墙",
+      "kind": "exterior",
+      "orientation": "V",
+      "polygonMm": [
+        [
+          -1420,
+          461
+        ],
+        [
+          -1420,
+          6761
+        ],
+        [
+          -1620,
+          6761
+        ],
+        [
+          -1620,
+          461
+        ]
+      ],
+      "bboxMm": [
+        -1620,
+        461,
+        -1420,
+        6761
+      ],
+      "p0Mm": [
+        -1520,
+        461
+      ],
+      "p1Mm": [
+        -1520,
+        6761
+      ],
+      "thicknessMm": 200,
+      "loadBearing": true,
+      "demolishable": false,
+      "isPerimeter": true,
+      "inwardNormal": [
+        1.0,
+        0.0
+      ],
+      "groundTruthState": "AS_BUILT_OBSERVED",
+      "engineeringNote": "建筑外围护结构墙/飘窗梁墙 · 严禁拆改，外窗100%外平开"
+    },
+    {
+      "id": "wall:W_EXT_LB_N",
+      "legacyId": "W_EXT_LB_N",
+      "name": "景观阳台北窗墙",
+      "kind": "exterior",
+      "orientation": "H",
+      "polygonMm": [
+        [
+          -170,
+          6561
+        ],
+        [
+          -170,
+          6761
+        ],
+        [
+          -1420,
+          6761
+        ],
+        [
+          -1420,
+          6561
+        ]
+      ],
+      "bboxMm": [
+        -1420,
+        6561,
+        -170,
+        6761
+      ],
+      "p0Mm": [
+        -1420,
+        6661
+      ],
+      "p1Mm": [
+        -170,
+        6661
+      ],
+      "thicknessMm": 200,
+      "loadBearing": true,
+      "demolishable": false,
+      "isPerimeter": true,
+      "inwardNormal": [
+        0.0,
+        -1.0
+      ],
+      "groundTruthState": "AS_BUILT_OBSERVED",
+      "engineeringNote": "建筑外围护结构墙/飘窗梁墙 · 严禁拆改，外窗100%外平开"
+    },
+    {
+      "id": "wall:W_EXT_LB_NE",
+      "legacyId": "W_EXT_LB_NE",
+      "name": "景观阳台北角柱",
+      "kind": "exterior",
+      "orientation": "V",
+      "polygonMm": [
+        [
+          -120,
+          6561
+        ],
+        [
+          -120,
+          6761
+        ],
+        [
+          -170,
+          6761
+        ],
+        [
+          -170,
+          6561
+        ]
+      ],
+      "bboxMm": [
+        -170,
+        6561,
+        -120,
+        6761
+      ],
+      "p0Mm": [
+        -145,
+        6561
+      ],
+      "p1Mm": [
+        -145,
+        6761
+      ],
+      "thicknessMm": 50,
+      "loadBearing": true,
+      "demolishable": false,
+      "isPerimeter": true,
+      "inwardNormal": [
+        1.0,
+        0.0
+      ],
+      "groundTruthState": "AS_BUILT_OBSERVED",
+      "engineeringNote": "建筑外围护结构墙/飘窗梁墙 · 严禁拆改，外窗100%外平开"
+    },
+    {
+      "id": "wall:W_EXT_LIV_W",
+      "legacyId": "W_EXT_LIV_W",
+      "name": "客厅西分户玻璃墙",
+      "kind": "interior",
+      "orientation": "V",
+      "polygonMm": [
+        [
+          80,
+          -39
+        ],
+        [
+          80,
+          6561
+        ],
+        [
+          -120,
+          6561
+        ],
+        [
+          -120,
+          -39
+        ]
+      ],
+      "bboxMm": [
+        -120,
+        -39,
+        80,
+        6561
+      ],
+      "p0Mm": [
+        -20,
+        -39
+      ],
+      "p1Mm": [
+        -20,
+        6561
+      ],
+      "thicknessMm": 200,
+      "loadBearing": false,
+      "demolishable": false,
+      "isPerimeter": false,
+      "inwardNormal": null,
+      "groundTruthState": "CONFIRMED_RENOVATION",
+      "engineeringNote": "【现状/AS_BUILT_OBSERVED】原6扇阳台推拉门扇与地轨及2367mm顶梁尚在；【已确认改造/CONFIRMED_RENOVATION】计划拆除门扇与地轨、保留两侧墙垛与2367mm顶梁；【施工目标/TARGET_CONSTRUCTION_DETAIL】拆轨后聚合物防水砂浆找平并嵌入200mm深灰石材收口条（设计验收目标0.0mm零高差）"
+    },
+    {
+      "id": "wall:W_EXT_WEST",
+      "legacyId": "W_EXT_WEST",
+      "name": "西外墙(次卧2/书房/主卫)",
+      "kind": "exterior",
+      "orientation": "V",
+      "polygonMm": [
+        [
+          80,
+          6561
+        ],
+        [
+          80,
+          13761
+        ],
+        [
+          -120,
+          13761
+        ],
+        [
+          -120,
+          6561
+        ]
+      ],
+      "bboxMm": [
+        -120,
+        6561,
+        80,
+        13761
+      ],
+      "p0Mm": [
+        -20,
+        6561
+      ],
+      "p1Mm": [
+        -20,
+        13761
+      ],
+      "thicknessMm": 200,
+      "loadBearing": true,
+      "demolishable": false,
+      "isPerimeter": true,
+      "inwardNormal": [
+        1.0,
+        0.0
+      ],
+      "groundTruthState": "AS_BUILT_OBSERVED",
+      "engineeringNote": "建筑外围护结构墙/飘窗梁墙 · 严禁拆改，外窗100%外平开"
+    },
+    {
+      "id": "wall:W_EXT_LIV_S",
+      "legacyId": "W_EXT_LIV_S",
+      "name": "客厅南外墙(含入户门)",
+      "kind": "shear",
+      "orientation": "H",
+      "polygonMm": [
+        [
+          5880,
+          -239
+        ],
+        [
+          5880,
+          -39
+        ],
+        [
+          -20,
+          -39
+        ],
+        [
+          -20,
+          -239
+        ]
+      ],
+      "bboxMm": [
+        -20,
+        -239,
+        5880,
+        -39
+      ],
+      "p0Mm": [
+        -20,
+        -139
+      ],
+      "p1Mm": [
+        5880,
+        -139
+      ],
+      "thicknessMm": 200,
+      "loadBearing": true,
+      "demolishable": false,
+      "isPerimeter": true,
+      "inwardNormal": [
+        0.0,
+        1.0
+      ],
+      "groundTruthState": "AS_BUILT_OBSERVED",
+      "engineeringNote": "200mm 钢筋混凝土承重剪力墙 · 严禁拆改、严禁横向开槽或打穿配筋"
+    },
+    {
+      "id": "wall:W_EXT_KIT_E_EL",
+      "legacyId": "W_EXT_KIT_E_EL",
+      "name": "厨房东转角南外墙",
+      "kind": "shear",
+      "orientation": "V",
+      "polygonMm": [
+        [
+          5880,
+          -39
+        ],
+        [
+          5880,
+          2111
+        ],
+        [
+          5680,
+          2111
+        ],
+        [
+          5680,
+          -39
+        ]
+      ],
+      "bboxMm": [
+        5680,
+        -39,
+        5880,
+        2111
+      ],
+      "p0Mm": [
+        5780,
+        -39
+      ],
+      "p1Mm": [
+        5780,
+        2111
+      ],
+      "thicknessMm": 200,
+      "loadBearing": true,
+      "demolishable": false,
+      "isPerimeter": true,
+      "inwardNormal": [
+        -1.0,
+        0.0
+      ],
+      "groundTruthState": "AS_BUILT_OBSERVED",
+      "engineeringNote": "200mm 钢筋混凝土承重剪力墙 · 严禁拆改、严禁横向开槽或打穿配筋"
+    },
+    {
+      "id": "wall:W_EXT_KIT_S",
+      "legacyId": "W_EXT_KIT_S",
+      "name": "厨房及生活阳台南墙",
+      "kind": "shear",
+      "orientation": "H",
+      "polygonMm": [
+        [
+          9230,
+          2111
+        ],
+        [
+          9230,
+          2311
+        ],
+        [
+          5680,
+          2311
+        ],
+        [
+          5680,
+          2111
+        ]
+      ],
+      "bboxMm": [
+        5680,
+        2111,
+        9230,
+        2311
+      ],
+      "p0Mm": [
+        5680,
+        2211
+      ],
+      "p1Mm": [
+        9230,
+        2211
+      ],
+      "thicknessMm": 200,
+      "loadBearing": true,
+      "demolishable": false,
+      "isPerimeter": true,
+      "inwardNormal": [
+        0.0,
+        1.0
+      ],
+      "groundTruthState": "AS_BUILT_OBSERVED",
+      "engineeringNote": "200mm 钢筋混凝土承重剪力墙 · 严禁拆改、严禁横向开槽或打穿配筋"
+    },
+    {
+      "id": "wall:W_SPINE",
+      "legacyId": "W_SPINE",
+      "name": "中部横贯承重脊墙",
+      "kind": "shear",
+      "orientation": "H",
+      "polygonMm": [
+        [
+          7480,
+          6561
+        ],
+        [
+          7480,
+          6761
+        ],
+        [
+          80,
+          6761
+        ],
+        [
+          80,
+          6561
+        ]
+      ],
+      "bboxMm": [
+        80,
+        6561,
+        7480,
+        6761
+      ],
+      "p0Mm": [
+        80,
+        6661
+      ],
+      "p1Mm": [
+        7480,
+        6661
+      ],
+      "thicknessMm": 200,
+      "loadBearing": true,
+      "demolishable": false,
+      "isPerimeter": false,
+      "inwardNormal": null,
+      "groundTruthState": "AS_BUILT_OBSERVED",
+      "engineeringNote": "200mm 钢筋混凝土承重剪力墙 · 严禁拆改、严禁横向开槽或打穿配筋"
+    },
+    {
+      "id": "wall:W_EXT_EAST_MID",
+      "legacyId": "W_EXT_EAST_MID",
+      "name": "东外墙(厨房东/客卫东)",
+      "kind": "exterior",
+      "orientation": "V",
+      "polygonMm": [
+        [
+          7680,
+          2311
+        ],
+        [
+          7680,
+          7161
+        ],
+        [
+          7480,
+          7161
+        ],
+        [
+          7480,
+          2311
+        ]
+      ],
+      "bboxMm": [
+        7480,
+        2311,
+        7680,
+        7161
+      ],
+      "p0Mm": [
+        7580,
+        2311
+      ],
+      "p1Mm": [
+        7580,
+        7161
+      ],
+      "thicknessMm": 200,
+      "loadBearing": true,
+      "demolishable": false,
+      "isPerimeter": true,
+      "inwardNormal": [
+        -1.0,
+        0.0
+      ],
+      "groundTruthState": "AS_BUILT_OBSERVED",
+      "engineeringNote": "建筑外围护结构墙/飘窗梁墙 · 严禁拆改，外窗100%外平开"
+    },
+    {
+      "id": "wall:W_EXT_EAST_BAY_B1",
+      "legacyId": "W_EXT_EAST_BAY_B1",
+      "name": "次卧1飘窗外墙",
+      "kind": "exterior",
+      "orientation": "V",
+      "polygonMm": [
+        [
+          8380,
+          7061
+        ],
+        [
+          8380,
+          9461
+        ],
+        [
+          8260,
+          9461
+        ],
+        [
+          8260,
+          7061
+        ]
+      ],
+      "bboxMm": [
+        8260,
+        7061,
+        8380,
+        9461
+      ],
+      "p0Mm": [
+        8320,
+        7061
+      ],
+      "p1Mm": [
+        8320,
+        9461
+      ],
+      "thicknessMm": 120,
+      "loadBearing": true,
+      "demolishable": false,
+      "isPerimeter": true,
+      "inwardNormal": [
+        -1.0,
+        0.0
+      ],
+      "groundTruthState": "AS_BUILT_OBSERVED",
+      "engineeringNote": "建筑外围护结构墙/飘窗梁墙 · 严禁拆改，外窗100%外平开"
+    },
+    {
+      "id": "wall:W_BAY1_S",
+      "legacyId": "W_BAY1_S",
+      "name": "次卧1飘窗南侧封墙",
+      "kind": "exterior",
+      "orientation": "H",
+      "polygonMm": [
+        [
+          8260,
+          7061
+        ],
+        [
+          8260,
+          7161
+        ],
+        [
+          7680,
+          7161
+        ],
+        [
+          7680,
+          7061
+        ]
+      ],
+      "bboxMm": [
+        7680,
+        7061,
+        8260,
+        7161
+      ],
+      "p0Mm": [
+        7680,
+        7111
+      ],
+      "p1Mm": [
+        8260,
+        7111
+      ],
+      "thicknessMm": 100,
+      "loadBearing": true,
+      "demolishable": false,
+      "isPerimeter": true,
+      "inwardNormal": [
+        0.0,
+        1.0
+      ],
+      "groundTruthState": "AS_BUILT_OBSERVED",
+      "engineeringNote": "建筑外围护结构墙/飘窗梁墙 · 严禁拆改，外窗100%外平开"
+    },
+    {
+      "id": "wall:W_BAY_MID",
+      "legacyId": "W_BAY_MID",
+      "name": "次卧1/主卧飘窗间柱墙",
+      "kind": "exterior",
+      "orientation": "H",
+      "polygonMm": [
+        [
+          8380,
+          9461
+        ],
+        [
+          8380,
+          9561
+        ],
+        [
+          7680,
+          9561
+        ],
+        [
+          7680,
+          9461
+        ]
+      ],
+      "bboxMm": [
+        7680,
+        9461,
+        8380,
+        9561
+      ],
+      "p0Mm": [
+        7680,
+        9511
+      ],
+      "p1Mm": [
+        8380,
+        9511
+      ],
+      "thicknessMm": 100,
+      "loadBearing": true,
+      "demolishable": false,
+      "isPerimeter": false,
+      "inwardNormal": null,
+      "groundTruthState": "AS_BUILT_OBSERVED",
+      "engineeringNote": "建筑外围护结构墙/飘窗梁墙 · 严禁拆改，外窗100%外平开"
+    },
+    {
+      "id": "wall:W_EXT_EAST_BAY_MB",
+      "legacyId": "W_EXT_EAST_BAY_MB",
+      "name": "主卧飘窗外墙",
+      "kind": "exterior",
+      "orientation": "V",
+      "polygonMm": [
+        [
+          8380,
+          9561
+        ],
+        [
+          8380,
+          12961
+        ],
+        [
+          8260,
+          12961
+        ],
+        [
+          8260,
+          9561
+        ]
+      ],
+      "bboxMm": [
+        8260,
+        9561,
+        8380,
+        12961
+      ],
+      "p0Mm": [
+        8320,
+        9561
+      ],
+      "p1Mm": [
+        8320,
+        12961
+      ],
+      "thicknessMm": 120,
+      "loadBearing": true,
+      "demolishable": false,
+      "isPerimeter": true,
+      "inwardNormal": [
+        -1.0,
+        0.0
+      ],
+      "groundTruthState": "AS_BUILT_OBSERVED",
+      "engineeringNote": "建筑外围护结构墙/飘窗梁墙 · 严禁拆改，外窗100%外平开"
+    },
+    {
+      "id": "wall:W_BAY2_N",
+      "legacyId": "W_BAY2_N",
+      "name": "主卧飘窗北侧封墙",
+      "kind": "exterior",
+      "orientation": "H",
+      "polygonMm": [
+        [
+          8260,
+          12861
+        ],
+        [
+          8260,
+          12961
+        ],
+        [
+          7680,
+          12961
+        ],
+        [
+          7680,
+          12861
+        ]
+      ],
+      "bboxMm": [
+        7680,
+        12861,
+        8260,
+        12961
+      ],
+      "p0Mm": [
+        7680,
+        12911
+      ],
+      "p1Mm": [
+        8260,
+        12911
+      ],
+      "thicknessMm": 100,
+      "loadBearing": true,
+      "demolishable": false,
+      "isPerimeter": true,
+      "inwardNormal": [
+        0.0,
+        -1.0
+      ],
+      "groundTruthState": "AS_BUILT_OBSERVED",
+      "engineeringNote": "建筑外围护结构墙/飘窗梁墙 · 严禁拆改，外窗100%外平开"
+    },
+    {
+      "id": "wall:W_EXT_EAST_N",
+      "legacyId": "W_EXT_EAST_N",
+      "name": "主卧东北角外墙",
+      "kind": "shear",
+      "orientation": "V",
+      "polygonMm": [
+        [
+          7680,
+          12861
+        ],
+        [
+          7680,
+          13761
+        ],
+        [
+          7480,
+          13761
+        ],
+        [
+          7480,
+          12861
+        ]
+      ],
+      "bboxMm": [
+        7480,
+        12861,
+        7680,
+        13761
+      ],
+      "p0Mm": [
+        7580,
+        12861
+      ],
+      "p1Mm": [
+        7580,
+        13761
+      ],
+      "thicknessMm": 200,
+      "loadBearing": true,
+      "demolishable": false,
+      "isPerimeter": true,
+      "inwardNormal": [
+        -1.0,
+        0.0
+      ],
+      "groundTruthState": "AS_BUILT_OBSERVED",
+      "engineeringNote": "200mm 钢筋混凝土承重剪力墙 · 严禁拆改、严禁横向开槽或打穿配筋"
+    },
+    {
+      "id": "wall:W_EXT_NORTH",
+      "legacyId": "W_EXT_NORTH",
+      "name": "北外墙",
+      "kind": "shear",
+      "orientation": "H",
+      "polygonMm": [
+        [
+          7480,
+          13561
+        ],
+        [
+          7480,
+          13761
+        ],
+        [
+          80,
+          13761
+        ],
+        [
+          80,
+          13561
+        ]
+      ],
+      "bboxMm": [
+        80,
+        13561,
+        7480,
+        13761
+      ],
+      "p0Mm": [
+        80,
+        13661
+      ],
+      "p1Mm": [
+        7480,
+        13661
+      ],
+      "thicknessMm": 200,
+      "loadBearing": true,
+      "demolishable": false,
+      "isPerimeter": true,
+      "inwardNormal": [
+        0.0,
+        -1.0
+      ],
+      "groundTruthState": "AS_BUILT_OBSERVED",
+      "engineeringNote": "200mm 钢筋混凝土承重剪力墙 · 严禁拆改、严禁横向开槽或打穿配筋"
+    },
+    {
+      "id": "wall:W_SB_EAST",
+      "legacyId": "W_SB_EAST",
+      "name": "生活阳台东护栏坎",
+      "kind": "curb",
+      "orientation": "V",
+      "polygonMm": [
+        [
+          9230,
+          2311
+        ],
+        [
+          9230,
+          4061
+        ],
+        [
+          9180,
+          4061
+        ],
+        [
+          9180,
+          2311
+        ]
+      ],
+      "bboxMm": [
+        9180,
+        2311,
+        9230,
+        4061
+      ],
+      "p0Mm": [
+        9205,
+        2311
+      ],
+      "p1Mm": [
+        9205,
+        4061
+      ],
+      "thicknessMm": 50,
+      "loadBearing": false,
+      "demolishable": false,
+      "isPerimeter": true,
+      "inwardNormal": [
+        -1.0,
+        0.0
+      ],
+      "groundTruthState": "AS_BUILT_OBSERVED",
+      "engineeringNote": "建筑外围护结构墙/飘窗梁墙 · 严禁拆改，外窗100%外平开"
+    },
+    {
+      "id": "wall:W_SB_NORTH",
+      "legacyId": "W_SB_NORTH",
+      "name": "生活阳台北护栏坎",
+      "kind": "curb",
+      "orientation": "H",
+      "polygonMm": [
+        [
+          9180,
+          4011
+        ],
+        [
+          9180,
+          4061
+        ],
+        [
+          7680,
+          4061
+        ],
+        [
+          7680,
+          4011
+        ]
+      ],
+      "bboxMm": [
+        7680,
+        4011,
+        9180,
+        4061
+      ],
+      "p0Mm": [
+        7680,
+        4036
+      ],
+      "p1Mm": [
+        9180,
+        4036
+      ],
+      "thicknessMm": 50,
+      "loadBearing": false,
+      "demolishable": false,
+      "isPerimeter": true,
+      "inwardNormal": [
+        0.0,
+        -1.0
+      ],
+      "groundTruthState": "AS_BUILT_OBSERVED",
+      "engineeringNote": "建筑外围护结构墙/飘窗梁墙 · 严禁拆改，外窗100%外平开"
+    },
+    {
+      "id": "wall:W_INT_FOYER_E",
+      "legacyId": "W_INT_FOYER_E",
+      "name": "玄关-厨房隔墙(含1600洞口)",
+      "kind": "interior",
+      "orientation": "V",
+      "polygonMm": [
+        [
+          4380,
+          1911
+        ],
+        [
+          4380,
+          4761
+        ],
+        [
+          4280,
+          4761
+        ],
+        [
+          4280,
+          1911
+        ]
+      ],
+      "bboxMm": [
+        4280,
+        1911,
+        4380,
+        4761
+      ],
+      "p0Mm": [
+        4330,
+        1911
+      ],
+      "p1Mm": [
+        4330,
+        4761
+      ],
+      "thicknessMm": 100,
+      "loadBearing": false,
+      "demolishable": false,
+      "isPerimeter": false,
+      "inwardNormal": null,
+      "groundTruthState": "AS_BUILT_OBSERVED",
+      "engineeringNote": "100mm 精装非承重轻质隔墙 · 零拆墙原则保留；悬挂重型吊柜(C-04D/C-07/B-01)须核验龙骨或穿墙对拉加固"
+    },
+    {
+      "id": "wall:W_INT_K_GB",
+      "legacyId": "W_INT_K_GB",
+      "name": "厨房-客卫横隔墙",
+      "kind": "interior",
+      "orientation": "H",
+      "polygonMm": [
+        [
+          7480,
+          4661
+        ],
+        [
+          7480,
+          4761
+        ],
+        [
+          4380,
+          4761
+        ],
+        [
+          4380,
+          4661
+        ]
+      ],
+      "bboxMm": [
+        4380,
+        4661,
+        7480,
+        4761
+      ],
+      "p0Mm": [
+        4380,
+        4711
+      ],
+      "p1Mm": [
+        7480,
+        4711
+      ],
+      "thicknessMm": 100,
+      "loadBearing": false,
+      "demolishable": false,
+      "isPerimeter": false,
+      "inwardNormal": null,
+      "groundTruthState": "AS_BUILT_OBSERVED",
+      "engineeringNote": "100mm 精装非承重轻质隔墙 · 零拆墙原则保留；悬挂重型吊柜(C-04D/C-07/B-01)须核验龙骨或穿墙对拉加固"
+    },
+    {
+      "id": "wall:W_INT_GB_W",
+      "legacyId": "W_INT_GB_W",
+      "name": "客餐厅-客卫干区隔墙(含1100洞口)",
+      "kind": "interior",
+      "orientation": "V",
+      "polygonMm": [
+        [
+          4380,
+          4761
+        ],
+        [
+          4380,
+          6561
+        ],
+        [
+          4280,
+          6561
+        ],
+        [
+          4280,
+          4761
+        ]
+      ],
+      "bboxMm": [
+        4280,
+        4761,
+        4380,
+        6561
+      ],
+      "p0Mm": [
+        4330,
+        4761
+      ],
+      "p1Mm": [
+        4330,
+        6561
+      ],
+      "thicknessMm": 100,
+      "loadBearing": false,
+      "demolishable": false,
+      "isPerimeter": false,
+      "inwardNormal": null,
+      "groundTruthState": "AS_BUILT_OBSERVED",
+      "engineeringNote": "100mm 精装非承重轻质隔墙 · 零拆墙原则保留；悬挂重型吊柜(C-04D/C-07/B-01)须核验龙骨或穿墙对拉加固"
+    },
+    {
+      "id": "wall:W_INT_GB_MID",
+      "legacyId": "W_INT_GB_MID",
+      "name": "客卫干湿隔墙",
+      "kind": "interior",
+      "orientation": "V",
+      "polygonMm": [
+        [
+          5480,
+          4761
+        ],
+        [
+          5480,
+          6561
+        ],
+        [
+          5380,
+          6561
+        ],
+        [
+          5380,
+          4761
+        ]
+      ],
+      "bboxMm": [
+        5380,
+        4761,
+        5480,
+        6561
+      ],
+      "p0Mm": [
+        5430,
+        4761
+      ],
+      "p1Mm": [
+        5430,
+        6561
+      ],
+      "thicknessMm": 100,
+      "loadBearing": false,
+      "demolishable": false,
+      "isPerimeter": false,
+      "inwardNormal": null,
+      "groundTruthState": "AS_BUILT_OBSERVED",
+      "engineeringNote": "100mm 精装非承重轻质隔墙 · 零拆墙原则保留；悬挂重型吊柜(C-04D/C-07/B-01)须核验龙骨或穿墙对拉加固"
+    },
+    {
+      "id": "wall:W_KIT_RECESS",
+      "legacyId": "W_KIT_RECESS",
+      "name": "玄关柜北侧厨房内凹实墙",
+      "kind": "shear",
+      "orientation": "H",
+      "polygonMm": [
+        [
+          5680,
+          1911
+        ],
+        [
+          5680,
+          2111
+        ],
+        [
+          4380,
+          2111
+        ],
+        [
+          4380,
+          1911
+        ]
+      ],
+      "bboxMm": [
+        4380,
+        1911,
+        5680,
+        2111
+      ],
+      "p0Mm": [
+        4380,
+        2011
+      ],
+      "p1Mm": [
+        5680,
+        2011
+      ],
+      "thicknessMm": 200,
+      "loadBearing": true,
+      "demolishable": false,
+      "isPerimeter": false,
+      "inwardNormal": null,
+      "groundTruthState": "AS_BUILT_OBSERVED",
+      "engineeringNote": "200mm 钢筋混凝土承重剪力墙 · 严禁拆改、严禁横向开槽或打穿配筋"
+    },
+    {
+      "id": "wall:W_KIT_FLUE",
+      "legacyId": "W_KIT_FLUE",
+      "name": "厨房西北角烟道井",
+      "kind": "shaft",
+      "orientation": "V",
+      "polygonMm": [
+        [
+          4830,
+          4111
+        ],
+        [
+          4830,
+          4661
+        ],
+        [
+          4380,
+          4661
+        ],
+        [
+          4380,
+          4111
+        ]
+      ],
+      "bboxMm": [
+        4380,
+        4111,
+        4830,
+        4661
+      ],
+      "p0Mm": [
+        4605,
+        4111
+      ],
+      "p1Mm": [
+        4605,
+        4661
+      ],
+      "thicknessMm": 450,
+      "loadBearing": true,
+      "demolishable": false,
+      "isPerimeter": false,
+      "inwardNormal": null,
+      "groundTruthState": "AS_BUILT_OBSERVED",
+      "engineeringNote": "设备烟道/管井包墙 · 严禁打孔钉挂（防击穿排烟管/排水立管）"
+    },
+    {
+      "id": "wall:W_INT_B2_ST",
+      "legacyId": "W_INT_B2_ST",
+      "name": "次卧2-书房隔墙",
+      "kind": "interior",
+      "orientation": "H",
+      "polygonMm": [
+        [
+          3180,
+          9461
+        ],
+        [
+          3180,
+          9561
+        ],
+        [
+          80,
+          9561
+        ],
+        [
+          80,
+          9461
+        ]
+      ],
+      "bboxMm": [
+        80,
+        9461,
+        3180,
+        9561
+      ],
+      "p0Mm": [
+        80,
+        9511
+      ],
+      "p1Mm": [
+        3180,
+        9511
+      ],
+      "thicknessMm": 100,
+      "loadBearing": false,
+      "demolishable": false,
+      "isPerimeter": false,
+      "inwardNormal": null,
+      "groundTruthState": "AS_BUILT_OBSERVED",
+      "engineeringNote": "100mm 精装非承重轻质隔墙 · 零拆墙原则保留；悬挂重型吊柜(C-04D/C-07/B-01)须核验龙骨或穿墙对拉加固"
+    },
+    {
+      "id": "wall:W_INT_ST_MB",
+      "legacyId": "W_INT_ST_MB",
+      "name": "书房-主卫隔墙",
+      "kind": "interior",
+      "orientation": "H",
+      "polygonMm": [
+        [
+          3080,
+          11761
+        ],
+        [
+          3080,
+          11861
+        ],
+        [
+          80,
+          11861
+        ],
+        [
+          80,
+          11761
+        ]
+      ],
+      "bboxMm": [
+        80,
+        11761,
+        3080,
+        11861
+      ],
+      "p0Mm": [
+        80,
+        11811
+      ],
+      "p1Mm": [
+        3080,
+        11811
+      ],
+      "thicknessMm": 100,
+      "loadBearing": false,
+      "demolishable": false,
+      "isPerimeter": false,
+      "inwardNormal": null,
+      "groundTruthState": "AS_BUILT_OBSERVED",
+      "engineeringNote": "100mm 精装非承重轻质隔墙 · 零拆墙原则保留；悬挂重型吊柜(C-04D/C-07/B-01)须核验龙骨或穿墙对拉加固"
+    },
+    {
+      "id": "wall:W_INT_WCOR_B2",
+      "legacyId": "W_INT_WCOR_B2",
+      "name": "过道西隔墙(次卧2)",
+      "kind": "shear",
+      "orientation": "V",
+      "polygonMm": [
+        [
+          3180,
+          6761
+        ],
+        [
+          3180,
+          9461
+        ],
+        [
+          2980,
+          9461
+        ],
+        [
+          2980,
+          6761
+        ]
+      ],
+      "bboxMm": [
+        2980,
+        6761,
+        3180,
+        9461
+      ],
+      "p0Mm": [
+        3080,
+        6761
+      ],
+      "p1Mm": [
+        3080,
+        9461
+      ],
+      "thicknessMm": 200,
+      "loadBearing": true,
+      "demolishable": false,
+      "isPerimeter": false,
+      "inwardNormal": null,
+      "groundTruthState": "AS_BUILT_OBSERVED",
+      "engineeringNote": "200mm 钢筋混凝土承重剪力墙 · 严禁拆改、严禁横向开槽或打穿配筋"
+    },
+    {
+      "id": "wall:W_INT_WCOR_ST",
+      "legacyId": "W_INT_WCOR_ST",
+      "name": "过道西隔墙(书房/主卫)",
+      "kind": "interior",
+      "orientation": "V",
+      "polygonMm": [
+        [
+          3180,
+          9561
+        ],
+        [
+          3180,
+          13561
+        ],
+        [
+          3080,
+          13561
+        ],
+        [
+          3080,
+          9561
+        ]
+      ],
+      "bboxMm": [
+        3080,
+        9561,
+        3180,
+        13561
+      ],
+      "p0Mm": [
+        3130,
+        9561
+      ],
+      "p1Mm": [
+        3130,
+        13561
+      ],
+      "thicknessMm": 100,
+      "loadBearing": false,
+      "demolishable": false,
+      "isPerimeter": false,
+      "inwardNormal": null,
+      "groundTruthState": "AS_BUILT_OBSERVED",
+      "engineeringNote": "100mm 精装非承重轻质隔墙 · 零拆墙原则保留；悬挂重型吊柜(C-04D/C-07/B-01)须核验龙骨或穿墙对拉加固"
+    },
+    {
+      "id": "wall:W_INT_ECOR_B1",
+      "legacyId": "W_INT_ECOR_B1",
+      "name": "过道东隔墙(次卧1/主卧/衣帽间)",
+      "kind": "interior",
+      "orientation": "V",
+      "polygonMm": [
+        [
+          4380,
+          6761
+        ],
+        [
+          4380,
+          13561
+        ],
+        [
+          4280,
+          13561
+        ],
+        [
+          4280,
+          6761
+        ]
+      ],
+      "bboxMm": [
+        4280,
+        6761,
+        4380,
+        13561
+      ],
+      "p0Mm": [
+        4330,
+        6761
+      ],
+      "p1Mm": [
+        4330,
+        13561
+      ],
+      "thicknessMm": 100,
+      "loadBearing": false,
+      "demolishable": false,
+      "isPerimeter": false,
+      "inwardNormal": null,
+      "groundTruthState": "AS_BUILT_OBSERVED",
+      "engineeringNote": "100mm 精装非承重轻质隔墙 · 零拆墙原则保留；悬挂重型吊柜(C-04D/C-07/B-01)须核验龙骨或穿墙对拉加固"
+    },
+    {
+      "id": "wall:W_INT_CL_N",
+      "legacyId": "W_INT_CL_N",
+      "name": "衣帽间-过道横隔墙",
+      "kind": "interior",
+      "orientation": "H",
+      "polygonMm": [
+        [
+          4280,
+          11211
+        ],
+        [
+          4280,
+          11311
+        ],
+        [
+          3180,
+          11311
+        ],
+        [
+          3180,
+          11211
+        ]
+      ],
+      "bboxMm": [
+        3180,
+        11211,
+        4280,
+        11311
+      ],
+      "p0Mm": [
+        3180,
+        11261
+      ],
+      "p1Mm": [
+        4280,
+        11261
+      ],
+      "thicknessMm": 100,
+      "loadBearing": false,
+      "demolishable": false,
+      "isPerimeter": false,
+      "inwardNormal": null,
+      "groundTruthState": "AS_BUILT_OBSERVED",
+      "engineeringNote": "100mm 精装非承重轻质隔墙 · 零拆墙原则保留；悬挂重型吊柜(C-04D/C-07/B-01)须核验龙骨或穿墙对拉加固"
+    },
+    {
+      "id": "wall:W_INT_B1_MB",
+      "legacyId": "W_INT_B1_MB",
+      "name": "次卧1-主卧隔墙",
+      "kind": "interior",
+      "orientation": "H",
+      "polygonMm": [
+        [
+          7680,
+          9461
+        ],
+        [
+          7680,
+          9561
+        ],
+        [
+          4380,
+          9561
+        ],
+        [
+          4380,
+          9461
+        ]
+      ],
+      "bboxMm": [
+        4380,
+        9461,
+        7680,
+        9561
+      ],
+      "p0Mm": [
+        4380,
+        9511
+      ],
+      "p1Mm": [
+        7680,
+        9511
+      ],
+      "thicknessMm": 100,
+      "loadBearing": false,
+      "demolishable": false,
+      "isPerimeter": false,
+      "inwardNormal": null,
+      "groundTruthState": "AS_BUILT_OBSERVED",
+      "engineeringNote": "100mm 精装非承重轻质隔墙 · 零拆墙原则保留；悬挂重型吊柜(C-04D/C-07/B-01)须核验龙骨或穿墙对拉加固"
+    },
+    {
+      "id": "wall:W_INT_BAY_B1_IN",
+      "legacyId": "W_INT_BAY_B1_IN",
+      "name": "次卧1东侧飘窗梁墙(开飘窗口)",
+      "kind": "interior",
+      "orientation": "V",
+      "polygonMm": [
+        [
+          7680,
+          7161
+        ],
+        [
+          7680,
+          9461
+        ],
+        [
+          7480,
+          9461
+        ],
+        [
+          7480,
+          7161
+        ]
+      ],
+      "bboxMm": [
+        7480,
+        7161,
+        7680,
+        9461
+      ],
+      "p0Mm": [
+        7580,
+        7161
+      ],
+      "p1Mm": [
+        7580,
+        9461
+      ],
+      "thicknessMm": 200,
+      "loadBearing": false,
+      "demolishable": false,
+      "isPerimeter": false,
+      "inwardNormal": null,
+      "groundTruthState": "AS_BUILT_OBSERVED",
+      "engineeringNote": "100mm 精装非承重轻质隔墙 · 零拆墙原则保留；悬挂重型吊柜(C-04D/C-07/B-01)须核验龙骨或穿墙对拉加固"
+    },
+    {
+      "id": "wall:W_INT_BAY_MB_IN",
+      "legacyId": "W_INT_BAY_MB_IN",
+      "name": "主卧东侧飘窗梁墙(开飘窗口)",
+      "kind": "interior",
+      "orientation": "V",
+      "polygonMm": [
+        [
+          7680,
+          9561
+        ],
+        [
+          7680,
+          12861
+        ],
+        [
+          7480,
+          12861
+        ],
+        [
+          7480,
+          9561
+        ]
+      ],
+      "bboxMm": [
+        7480,
+        9561,
+        7680,
+        12861
+      ],
+      "p0Mm": [
+        7580,
+        9561
+      ],
+      "p1Mm": [
+        7580,
+        12861
+      ],
+      "thicknessMm": 200,
+      "loadBearing": false,
+      "demolishable": false,
+      "isPerimeter": false,
+      "inwardNormal": null,
+      "groundTruthState": "AS_BUILT_OBSERVED",
+      "engineeringNote": "100mm 精装非承重轻质隔墙 · 零拆墙原则保留；悬挂重型吊柜(C-04D/C-07/B-01)须核验龙骨或穿墙对拉加固"
+    },
+    {
+      "id": "wall:W_MBATH_SHAFT",
+      "legacyId": "W_MBATH_SHAFT",
+      "name": "主卫西北角管井",
+      "kind": "shaft",
+      "orientation": "H",
+      "polygonMm": [
+        [
+          1030,
+          13361
+        ],
+        [
+          1030,
+          13561
+        ],
+        [
+          80,
+          13561
+        ],
+        [
+          80,
+          13361
+        ]
+      ],
+      "bboxMm": [
+        80,
+        13361,
+        1030,
+        13561
+      ],
+      "p0Mm": [
+        80,
+        13461
+      ],
+      "p1Mm": [
+        1030,
+        13461
+      ],
+      "thicknessMm": 200,
+      "loadBearing": true,
+      "demolishable": false,
+      "isPerimeter": false,
+      "inwardNormal": null,
+      "groundTruthState": "AS_BUILT_OBSERVED",
+      "engineeringNote": "设备烟道/管井包墙 · 严禁打孔钉挂（防击穿排烟管/排水立管）"
+    },
+    {
+      "id": "wall:W_COL_LIV_SW",
+      "legacyId": "W_COL_LIV_SW",
+      "name": "客厅西南角承重剪力柱(PL-09实测)",
+      "kind": "shear",
+      "orientation": "H",
+      "polygonMm": [
+        [
+          -120,
+          -440
+        ],
+        [
+          280,
+          -440
+        ],
+        [
+          280,
+          -239
+        ],
+        [
+          -120,
+          -239
+        ]
+      ],
+      "bboxMm": [
+        -120,
+        -440,
+        280,
+        -239
+      ],
+      "p0Mm": [
+        -120,
+        -340
+      ],
+      "p1Mm": [
+        280,
+        -340
+      ],
+      "thicknessMm": 200,
+      "loadBearing": true,
+      "demolishable": false,
+      "isPerimeter": false,
+      "inwardNormal": null,
+      "groundTruthState": "AS_BUILT_OBSERVED",
+      "engineeringNote": "200mm 钢筋混凝土承重剪力墙 · 严禁拆改、严禁横向开槽或打穿配筋"
+    }
+  ],
+  "openings": [
+    {
+      "id": "opening:D_MASTER_BED",
+      "legacyId": "D_MASTER_BED",
+      "name": "主卧门",
+      "wallId": "wall:W_INT_ECOR_B1",
+      "type": "swing_door",
+      "orientation": "V",
+      "centerMm": [
+        4330,
+        10661
+      ],
+      "widthMm": 800,
+      "heightMm": 2250,
+      "sillMm": 0,
+      "headMm": 2250,
+      "thicknessMm": 100,
+      "hinge": "S",
+      "swing": 1,
+      "hasLeaf": true,
+      "outwardSash": false,
+      "doorSwing": {
+        "pivotMm": [
+          4368,
+          10285
+        ],
+        "leafRadiusMm": 752,
+        "closedDir": [
+          0,
+          1
+        ],
+        "openDir90": [
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "id": "opening:D_BED1",
+      "legacyId": "D_BED1",
+      "name": "次卧1门",
+      "wallId": "wall:W_INT_ECOR_B1",
+      "type": "swing_door",
+      "orientation": "V",
+      "centerMm": [
+        4330,
+        7311
+      ],
+      "widthMm": 800,
+      "heightMm": 2250,
+      "sillMm": 0,
+      "headMm": 2250,
+      "thicknessMm": 100,
+      "hinge": "S",
+      "swing": 1,
+      "hasLeaf": true,
+      "outwardSash": false,
+      "doorSwing": {
+        "pivotMm": [
+          4368,
+          6935
+        ],
+        "leafRadiusMm": 752,
+        "closedDir": [
+          0,
+          1
+        ],
+        "openDir90": [
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "id": "opening:D_BED2",
+      "legacyId": "D_BED2",
+      "name": "次卧2门",
+      "wallId": "wall:W_INT_WCOR_B2",
+      "type": "swing_door",
+      "orientation": "V",
+      "centerMm": [
+        3080,
+        8911
+      ],
+      "widthMm": 800,
+      "heightMm": 2250,
+      "sillMm": 0,
+      "headMm": 2250,
+      "thicknessMm": 200,
+      "hinge": "N",
+      "swing": -1,
+      "hasLeaf": true,
+      "outwardSash": false,
+      "doorSwing": {
+        "pivotMm": [
+          2992,
+          9287
+        ],
+        "leafRadiusMm": 752,
+        "closedDir": [
+          0,
+          -1
+        ],
+        "openDir90": [
+          -1,
+          0
+        ]
+      }
+    },
+    {
+      "id": "opening:D_STUDY",
+      "legacyId": "D_STUDY",
+      "name": "书房门",
+      "wallId": "wall:W_INT_WCOR_ST",
+      "type": "swing_door",
+      "orientation": "V",
+      "centerMm": [
+        3130,
+        10111
+      ],
+      "widthMm": 800,
+      "heightMm": 2250,
+      "sillMm": 0,
+      "headMm": 2250,
+      "thicknessMm": 100,
+      "hinge": "S",
+      "swing": -1,
+      "hasLeaf": true,
+      "outwardSash": false,
+      "doorSwing": {
+        "pivotMm": [
+          3092,
+          9735
+        ],
+        "leafRadiusMm": 752,
+        "closedDir": [
+          0,
+          1
+        ],
+        "openDir90": [
+          -1,
+          0
+        ]
+      }
+    },
+    {
+      "id": "opening:D_MASTER_BATH",
+      "legacyId": "D_MASTER_BATH",
+      "name": "主卫门",
+      "wallId": "wall:W_INT_WCOR_ST",
+      "type": "swing_door",
+      "orientation": "V",
+      "centerMm": [
+        3130,
+        12361
+      ],
+      "widthMm": 800,
+      "heightMm": 2250,
+      "sillMm": 0,
+      "headMm": 2250,
+      "thicknessMm": 100,
+      "hinge": "S",
+      "swing": -1,
+      "hasLeaf": true,
+      "outwardSash": false,
+      "doorSwing": {
+        "pivotMm": [
+          3092,
+          11985
+        ],
+        "leafRadiusMm": 752,
+        "closedDir": [
+          0,
+          1
+        ],
+        "openDir90": [
+          -1,
+          0
+        ]
+      }
+    },
+    {
+      "id": "opening:D_GUEST_BATH",
+      "legacyId": "D_GUEST_BATH",
+      "name": "客卫门",
+      "wallId": "wall:W_INT_GB_MID",
+      "type": "swing_door",
+      "orientation": "V",
+      "centerMm": [
+        5430,
+        6061
+      ],
+      "widthMm": 700,
+      "heightMm": 2120,
+      "sillMm": 0,
+      "headMm": 2120,
+      "thicknessMm": 100,
+      "hinge": "N",
+      "swing": 1,
+      "hasLeaf": true,
+      "outwardSash": false,
+      "doorSwing": {
+        "pivotMm": [
+          5468,
+          6387
+        ],
+        "leafRadiusMm": 652,
+        "closedDir": [
+          0,
+          -1
+        ],
+        "openDir90": [
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "id": "opening:D_SERVICE_BALC",
+      "legacyId": "D_SERVICE_BALC",
+      "name": "生活阳台门",
+      "wallId": "wall:W_EXT_EAST_MID",
+      "type": "glass_swing_door",
+      "orientation": "V",
+      "centerMm": [
+        7580,
+        3511
+      ],
+      "widthMm": 650,
+      "heightMm": 2120,
+      "sillMm": 0,
+      "headMm": 2120,
+      "thicknessMm": 200,
+      "hinge": "N",
+      "swing": 1,
+      "hasLeaf": true,
+      "outwardSash": false,
+      "doorSwing": null
+    },
+    {
+      "id": "opening:D_ENTRY",
+      "legacyId": "D_ENTRY",
+      "name": "入户门",
+      "wallId": "wall:W_EXT_LIV_S",
+      "type": "entry_door",
+      "orientation": "H",
+      "centerMm": [
+        4952,
+        -139
+      ],
+      "widthMm": 1053,
+      "heightMm": 2280,
+      "sillMm": 0,
+      "headMm": 2280,
+      "thicknessMm": 200,
+      "hinge": "E",
+      "swing": 1,
+      "hasLeaf": true,
+      "outwardSash": false,
+      "doorSwing": null
+    },
+    {
+      "id": "opening:O_CORRIDOR",
+      "legacyId": "O_CORRIDOR",
+      "name": "过道入口洞口",
+      "wallId": "wall:W_SPINE",
+      "type": "opening",
+      "orientation": "H",
+      "centerMm": [
+        3730,
+        6661
+      ],
+      "widthMm": 1100,
+      "heightMm": 2366,
+      "sillMm": 0,
+      "headMm": 2366,
+      "thicknessMm": 200,
+      "hinge": null,
+      "swing": 0,
+      "hasLeaf": false,
+      "outwardSash": false,
+      "doorSwing": null
+    },
+    {
+      "id": "opening:O_CLOSET",
+      "legacyId": "O_CLOSET",
+      "name": "衣帽间洞口",
+      "wallId": "wall:W_INT_ECOR_B1",
+      "type": "opening",
+      "orientation": "V",
+      "centerMm": [
+        4330,
+        12436
+      ],
+      "widthMm": 1050,
+      "heightMm": 2366,
+      "sillMm": 0,
+      "headMm": 2366,
+      "thicknessMm": 100,
+      "hinge": null,
+      "swing": 0,
+      "hasLeaf": false,
+      "outwardSash": false,
+      "doorSwing": null
+    },
+    {
+      "id": "opening:O_GUEST_BATH_DRY",
+      "legacyId": "O_GUEST_BATH_DRY",
+      "name": "客卫干区洞口",
+      "wallId": "wall:W_INT_GB_W",
+      "type": "opening",
+      "orientation": "V",
+      "centerMm": [
+        4330,
+        6011
+      ],
+      "widthMm": 1100,
+      "heightMm": 2366,
+      "sillMm": 0,
+      "headMm": 2366,
+      "thicknessMm": 100,
+      "hinge": null,
+      "swing": 0,
+      "hasLeaf": false,
+      "outwardSash": false,
+      "doorSwing": null
+    },
+    {
+      "id": "opening:SD_KITCHEN",
+      "legacyId": "SD_KITCHEN",
+      "name": "厨房推拉门洞口",
+      "wallId": "wall:W_INT_FOYER_E",
+      "type": "sliding_door",
+      "orientation": "V",
+      "centerMm": [
+        4330,
+        3161
+      ],
+      "widthMm": 1521,
+      "heightMm": 2186,
+      "sillMm": 0,
+      "headMm": 2186,
+      "thicknessMm": 100,
+      "hinge": null,
+      "swing": 0,
+      "hasLeaf": false,
+      "outwardSash": false,
+      "doorSwing": null
+    },
+    {
+      "id": "opening:SD_BALCONY",
+      "legacyId": "SD_BALCONY",
+      "name": "景观阳台推拉门",
+      "wallId": "wall:W_EXT_LIV_W",
+      "type": "sliding_door",
+      "orientation": "V",
+      "centerMm": [
+        -20,
+        3261
+      ],
+      "widthMm": 6577,
+      "heightMm": 2367,
+      "sillMm": 0,
+      "headMm": 2367,
+      "thicknessMm": 200,
+      "hinge": null,
+      "swing": 0,
+      "hasLeaf": false,
+      "outwardSash": false,
+      "doorSwing": null
+    },
+    {
+      "id": "opening:W_BED2",
+      "legacyId": "W_BED2",
+      "name": "次卧2窗",
+      "wallId": "wall:W_EXT_WEST",
+      "type": "window",
+      "orientation": "V",
+      "centerMm": [
+        -20,
+        8061
+      ],
+      "widthMm": 1750,
+      "heightMm": 1765,
+      "sillMm": 600,
+      "headMm": 2365,
+      "thicknessMm": 200,
+      "hinge": "N",
+      "swing": -1,
+      "hasLeaf": true,
+      "outwardSash": true,
+      "doorSwing": null
+    },
+    {
+      "id": "opening:W_STUDY",
+      "legacyId": "W_STUDY",
+      "name": "书房窗",
+      "wallId": "wall:W_EXT_WEST",
+      "type": "window",
+      "orientation": "V",
+      "centerMm": [
+        -20,
+        10611
+      ],
+      "widthMm": 1500,
+      "heightMm": 1765,
+      "sillMm": 600,
+      "headMm": 2365,
+      "thicknessMm": 200,
+      "hinge": "S",
+      "swing": -1,
+      "hasLeaf": true,
+      "outwardSash": true,
+      "doorSwing": null
+    },
+    {
+      "id": "opening:W_MASTER_BATH",
+      "legacyId": "W_MASTER_BATH",
+      "name": "主卫窗",
+      "wallId": "wall:W_EXT_WEST",
+      "type": "window",
+      "orientation": "V",
+      "centerMm": [
+        -20,
+        12536
+      ],
+      "widthMm": 520,
+      "heightMm": 1030,
+      "sillMm": 1220,
+      "headMm": 2250,
+      "thicknessMm": 200,
+      "hinge": "N",
+      "swing": 1,
+      "hasLeaf": true,
+      "outwardSash": true,
+      "doorSwing": null
+    },
+    {
+      "id": "opening:W_GUEST_BATH",
+      "legacyId": "W_GUEST_BATH",
+      "name": "客卫窗",
+      "wallId": "wall:W_EXT_EAST_MID",
+      "type": "window",
+      "orientation": "V",
+      "centerMm": [
+        7580,
+        5786
+      ],
+      "widthMm": 560,
+      "heightMm": 1206,
+      "sillMm": 1070,
+      "headMm": 2276,
+      "thicknessMm": 200,
+      "hinge": "N",
+      "swing": 1,
+      "hasLeaf": true,
+      "outwardSash": true,
+      "doorSwing": null
+    },
+    {
+      "id": "opening:W_KITCHEN_E",
+      "legacyId": "W_KITCHEN_E",
+      "name": "厨房东窗",
+      "wallId": "wall:W_EXT_EAST_MID",
+      "type": "window",
+      "orientation": "V",
+      "centerMm": [
+        7580,
+        2786
+      ],
+      "widthMm": 560,
+      "heightMm": 1204,
+      "sillMm": 1035,
+      "headMm": 2239,
+      "thicknessMm": 200,
+      "hinge": "S",
+      "swing": 1,
+      "hasLeaf": true,
+      "outwardSash": true,
+      "doorSwing": null
+    },
+    {
+      "id": "opening:W_BALC_W",
+      "legacyId": "W_BALC_W",
+      "name": "阳台西窗",
+      "wallId": "wall:W_EXT_LB_W",
+      "type": "balcony_window",
+      "orientation": "V",
+      "centerMm": [
+        -1520,
+        3544
+      ],
+      "widthMm": 6126,
+      "heightMm": 2295,
+      "sillMm": 70,
+      "headMm": 2365,
+      "thicknessMm": 200,
+      "hinge": null,
+      "swing": 0,
+      "hasLeaf": true,
+      "outwardSash": true,
+      "doorSwing": null
+    },
+    {
+      "id": "opening:W_BALC_N",
+      "legacyId": "W_BALC_N",
+      "name": "阳台北窗",
+      "wallId": "wall:W_EXT_LB_N",
+      "type": "balcony_window",
+      "orientation": "H",
+      "centerMm": [
+        -795,
+        6661
+      ],
+      "widthMm": 1250,
+      "heightMm": 2295,
+      "sillMm": 70,
+      "headMm": 2365,
+      "thicknessMm": 200,
+      "hinge": null,
+      "swing": 0,
+      "hasLeaf": true,
+      "outwardSash": true,
+      "doorSwing": null
+    },
+    {
+      "id": "opening:BW_BED1",
+      "legacyId": "BW_BED1",
+      "name": "次卧1飘窗",
+      "wallId": "wall:W_INT_BAY_B1_IN",
+      "type": "bay_window",
+      "orientation": "V",
+      "centerMm": [
+        7580,
+        8311
+      ],
+      "widthMm": 2300,
+      "heightMm": 1620,
+      "sillMm": 600,
+      "headMm": 2220,
+      "thicknessMm": 200,
+      "hinge": null,
+      "swing": 0,
+      "hasLeaf": true,
+      "outwardSash": true,
+      "doorSwing": null,
+      "pendingSiteMeasurement": true,
+      "evidenceStatus": "SOFFIT_ONLY_FIELD_CONFIRMED",
+      "bayFinishSpec": {
+        "innerRevealHeadMm": 2220,
+        "legacyInnerRevealHeadMm": 2350,
+        "legacyOuterWallMm": 120,
+        "lintelDropMm": 151,
+        "plasterTrimBaseMm": 2371,
+        "plasterTrimStepMm": 2386,
+        "legacyPlasterTrimHeightMm": 90,
+        "plasterTrimHeightMm": 30,
+        "plasterTrimEntersAlcove": false,
+        "plasterTrimScope": "interior_walls_only",
+        "plasterTrimStatus": "TENTATIVE_MODEL_VALUE",
+        "hasBuiltInCurtainBox": false,
+        "curtainStackDepthMm": 100,
+        "sillNoseOverhangMm": 28,
+        "bayDepthMm": 780,
+        "guardrailTopMm": 1515,
+        "casementTransomMm": 1180,
+        "outwardCasementVerified": true,
+        "pendingSiteMeasurement": true,
+        "pendingFields": [
+          "casementClearWidthMm",
+          "casementTransomMm",
+          "headMm",
+          "lintelDropMm",
+          "plasterTrimBaseMm",
+          "plasterTrimHeightMm",
+          "sillNoseOverhangMm",
+          "tipToFrameRegistration"
+        ],
+        "evidenceStatus": "SOFFIT_ONLY_FIELD_CONFIRMED",
+        "note": "次卧1窗框上口待复尺；飘窗低顶与窗框分开。仅以本房 F26_bay_ceil_h 原始复尺为低顶证据。 原 bayDepthMm 仅为基座深；台沿至框的同口径模型与实测见 windowReview。",
+        "sitePhotoRefs": [
+          "实拍图/IMG_20261108_033611.jpg",
+          "实拍图/1122/20261122_155631_344.jpg",
+          "实拍图/1122/20261122_155638_151.jpg"
+        ],
+        "soffitFinishHeightMm": 2284,
+        "soffitFinishEvidenceStatus": "FIELD_CONFIRMED",
+        "soffitFinishMeasureRef": "measure:ceiling:F26_bay_ceil_h",
+        "windowHeadEvidenceStatus": "PENDING_FIELD",
+        "modeledTipToFrameMm": 840,
+        "modeledBaseDepthMm": 780,
+        "fieldValuesMm": {
+          "F26_sill_h": 600,
+          "F26_bay_d": 820,
+          "F26_rail_abs_h": 1515
+        }
+      }
+    },
+    {
+      "id": "opening:BW_MASTER",
+      "legacyId": "BW_MASTER",
+      "name": "主卧飘窗",
+      "wallId": "wall:W_INT_BAY_MB_IN",
+      "type": "bay_window",
+      "orientation": "V",
+      "centerMm": [
+        7580,
+        11211
+      ],
+      "widthMm": 3300,
+      "heightMm": 1684,
+      "sillMm": 600,
+      "headMm": 2284,
+      "thicknessMm": 200,
+      "hinge": null,
+      "swing": 0,
+      "hasLeaf": true,
+      "outwardSash": true,
+      "doorSwing": null,
+      "bayFinishSpec": {
+        "innerRevealHeadMm": 2284,
+        "legacyInnerRevealHeadMm": 2350,
+        "legacyOuterWallMm": 120,
+        "lintelDropMm": 87,
+        "plasterTrimBaseMm": 2371,
+        "plasterTrimStepMm": 2386,
+        "legacyPlasterTrimHeightMm": 90,
+        "plasterTrimHeightMm": 30,
+        "plasterTrimEntersAlcove": false,
+        "plasterTrimScope": "interior_walls_only",
+        "plasterTrimStatus": "TENTATIVE_MODEL_VALUE",
+        "hasBuiltInCurtainBox": false,
+        "curtainStackDepthMm": 100,
+        "sillNoseOverhangMm": 28,
+        "bayDepthMm": 820,
+        "guardrailTopMm": 1515,
+        "casementTransomMm": 1180,
+        "outwardCasementVerified": true,
+        "pendingSiteMeasurement": true,
+        "pendingFields": [
+          "bayDepthMm",
+          "casementClearWidthMm",
+          "casementTransomMm",
+          "guardrailTopMm",
+          "headMm",
+          "lintelDropMm",
+          "plasterTrimBaseMm",
+          "plasterTrimHeightMm",
+          "sillMm",
+          "sillNoseOverhangMm",
+          "soffitFinishHeightMm",
+          "tipToFrameRegistration"
+        ],
+        "evidenceStatus": "ESTIMATED_PENDING_REMEASURE",
+        "sitePhotoRefs": [
+          "实拍图/IMG_20261108_033745.jpg",
+          "实拍图/IMG_20261108_033828.jpg",
+          "实拍图/1122/20261122_155550_876.jpg"
+        ],
+        "soffitFinishHeightMm": 2284,
+        "soffitFinishEvidenceStatus": "PENDING_FIELD",
+        "soffitFinishMeasureRef": "measure:ceiling:F32_bay_ceil_h",
+        "windowHeadEvidenceStatus": "PENDING_FIELD",
+        "note": "主卧窗框上口待复尺；飘窗低顶与窗框分开。仅以本房 F32_bay_ceil_h 原始复尺为低顶证据。 实拍两端外开、中间固定；扇宽、墙垛定位和开启角度未实测。",
+        "modeledTipToFrameMm": 840,
+        "modeledBaseDepthMm": 780,
+        "fieldValuesMm": {}
+      },
+      "pendingSiteMeasurement": true,
+      "evidenceStatus": "ESTIMATED_PENDING_REMEASURE"
+    },
+    {
+      "id": "opening:R_SERV_E",
+      "legacyId": "R_SERV_E",
+      "name": "生活阳台东敞开栏杆",
+      "wallId": "wall:W_SB_EAST",
+      "type": "open_railing",
+      "orientation": "V",
+      "centerMm": [
+        9205,
+        3186
+      ],
+      "widthMm": 1750,
+      "heightMm": 2550,
+      "sillMm": 150,
+      "headMm": 2700,
+      "thicknessMm": 50,
+      "hinge": null,
+      "swing": 0,
+      "hasLeaf": false,
+      "outwardSash": false,
+      "doorSwing": null
+    },
+    {
+      "id": "opening:R_SERV_N",
+      "legacyId": "R_SERV_N",
+      "name": "生活阳台北敞开栏杆",
+      "wallId": "wall:W_SB_NORTH",
+      "type": "open_railing",
+      "orientation": "H",
+      "centerMm": [
+        8430,
+        4036
+      ],
+      "widthMm": 1500,
+      "heightMm": 2550,
+      "sillMm": 150,
+      "headMm": 2700,
+      "thicknessMm": 50,
+      "hinge": null,
+      "swing": 0,
+      "hasLeaf": false,
+      "outwardSash": false,
+      "doorSwing": null
+    }
+  ],
+  "structuralObstacles": [
+    {
+      "id": "beam:sd_balcony_header",
+      "kind": "ceiling_beam",
+      "label": "内推拉门上方原过梁（保留，暂用2367；拆后梁底与水平宽均待复尺）",
+      "roomId": "room:living_dining",
+      "bboxMm": [
+        -120,
+        -39,
+        80,
+        6561
+      ],
+      "zMm": [
+        2367,
+        2700
+      ],
+      "confidence": "NOMINAL_DOOR_HEAD_NOT_VERIFIED_BEAM_SOFFIT",
+      "groundTruthState": "AS_BUILT_OBSERVED",
+      "evidenceStatus": "PENDING_SITE_MEASUREMENT",
+      "measureRef": "measure:ceiling:F07_lintel_h",
+      "unknowns": [
+        "原梁底左中右三点、水平宽与两端墙垛共面度待现场核验"
+      ],
+      "pendingSiteMeasurement": true
+    },
+    {
+      "id": "beam:master_bay_ceiling_drop",
+      "kind": "bay_ceiling",
+      "label": "主卧飘窗低顶完成面（暂估；待复尺 2284 mm，不作结构梁标高）",
+      "roomId": "room:master_bedroom",
+      "bboxMm": [
+        7480,
+        9561,
+        8260,
+        12880
+      ],
+      "zMm": [
+        2284,
+        2700
+      ],
+      "confidence": "ESTIMATED_PENDING_REMEASURE",
+      "measureRef": "measure:ceiling:F32_bay_ceil_h",
+      "evidenceStatus": "PENDING_FIELD",
+      "pendingSiteMeasurement": true
+    },
+    {
+      "id": "beam:bed1_bay_ceiling_drop",
+      "kind": "bay_ceiling",
+      "label": "次卧1飘窗低顶完成面（记录确认 2284 mm，不作结构梁标高）",
+      "roomId": "room:bedroom1",
+      "bboxMm": [
+        7480,
+        7161,
+        8260,
+        9461
+      ],
+      "zMm": [
+        2284,
+        2700
+      ],
+      "confidence": "VERIFIED",
+      "pendingSiteMeasurement": false,
+      "evidenceStatus": "FIELD_CONFIRMED",
+      "measureRef": "measure:ceiling:F26_bay_ceil_h"
+    },
+    {
+      "id": "sill:master_bay_sill",
+      "kind": "bay_sill",
+      "label": "主卧南飘窗实心台面（高度、进深与挑沿分别待本房复尺；保留结构）",
+      "roomId": "room:master_bedroom",
+      "bboxMm": [
+        7452,
+        9561,
+        8260,
+        12880
+      ],
+      "zMm": [
+        0,
+        600
+      ],
+      "confidence": "ESTIMATED_PENDING_REMEASURE",
+      "evidenceStatus": "PENDING_FIELD",
+      "measureRef": "measure:F-32",
+      "pendingSiteMeasurement": true
+    },
+    {
+      "id": "sill:bed1_bay_sill",
+      "kind": "bay_sill",
+      "label": "次卧1实心窗台（台高和台沿至框进深见分项复尺；挑沿及定位待核）",
+      "roomId": "room:bedroom1",
+      "bboxMm": [
+        7452,
+        7161,
+        8260,
+        9461
+      ],
+      "zMm": [
+        0,
+        600
+      ],
+      "confidence": "ESTIMATED_PENDING_REMEASURE",
+      "pendingSiteMeasurement": true,
+      "evidenceStatus": "PENDING_SITE_MEASUREMENT"
+    },
+    {
+      "id": "beam:bed1_west_ac_soffit",
+      "kind": "ceiling_beam",
+      "label": "次卧1门侧空调降板（模型 2371；图纸 2380；待复尺）",
+      "roomId": "room:bedroom1",
+      "bboxMm": [
+        4380,
+        6761,
+        5032,
+        9461
+      ],
+      "zMm": [
+        2371,
+        2700
+      ],
+      "confidence": "ESTIMATED_PENDING_REMEASURE",
+      "measureRef": "measure:ceiling:F25_drop_h",
+      "evidenceStatus": "PENDING_FIELD",
+      "pendingSiteMeasurement": true
+    },
+    {
+      "id": "beam:living_east_ac_soffit",
+      "kind": "ceiling_beam",
+      "label": "客餐厅厨房侧空调降板（降板完成面）",
+      "roomId": "room:living_dining",
+      "bboxMm": [
+        3195,
+        -39,
+        4280,
+        6561
+      ],
+      "zMm": [
+        2371,
+        2700
+      ],
+      "confidence": "VERIFIED",
+      "measureRef": "measure:ceiling:F03_drop_h",
+      "evidenceStatus": "FIELD_CONFIRMED",
+      "pendingSiteMeasurement": false
+    },
+    {
+      "id": "mep:F-15_manifold",
+      "kind": "manifold_access",
+      "label": "生活阳台地暖分集水器检修口 (550×550严禁封死)",
+      "roomId": "room:service_balcony",
+      "bboxMm": [
+        7680,
+        2311,
+        8230,
+        2861
+      ],
+      "zMm": [
+        80,
+        630
+      ],
+      "confidence": "VERIFIED",
+      "measureRef": "measure:F-15"
+    },
+    {
+      "id": "mep:drain_serv_balc",
+      "kind": "floor_drain",
+      "label": "生活阳台洗衣排水地漏 (全阳台唯一地漏)",
+      "roomId": "room:service_balcony",
+      "bboxMm": [
+        8705,
+        2341,
+        8805,
+        2441
+      ],
+      "zMm": [
+        0,
+        15
+      ],
+      "confidence": "VERIFIED",
+      "measureRef": "measure:F-14"
+    },
+    {
+      "id": "mep:drain_gbath_1",
+      "kind": "floor_drain",
+      "label": "客卫淋浴房地漏",
+      "roomId": "room:guest_bath_wet",
+      "bboxMm": [
+        6930,
+        5111,
+        7030,
+        5211
+      ],
+      "zMm": [
+        0,
+        15
+      ],
+      "confidence": "VERIFIED"
+    },
+    {
+      "id": "mep:drain_gbath_2",
+      "kind": "floor_drain",
+      "label": "客卫湿区干湿地漏",
+      "roomId": "room:guest_bath_wet",
+      "bboxMm": [
+        6331,
+        4811,
+        6431,
+        4911
+      ],
+      "zMm": [
+        0,
+        15
+      ],
+      "confidence": "VERIFIED"
+    },
+    {
+      "id": "mep:drain_mbath_1",
+      "kind": "floor_drain",
+      "label": "主卫淋浴房地漏",
+      "roomId": "room:master_bath",
+      "bboxMm": [
+        530,
+        13161,
+        630,
+        13261
+      ],
+      "zMm": [
+        0,
+        15
+      ],
+      "confidence": "VERIFIED"
+    },
+    {
+      "id": "mep:drain_mbath_2",
+      "kind": "floor_drain",
+      "label": "主卫马桶旁湿区地漏",
+      "roomId": "room:master_bath",
+      "bboxMm": [
+        1130,
+        13411,
+        1230,
+        13511
+      ],
+      "zMm": [
+        0,
+        15
+      ],
+      "confidence": "VERIFIED"
+    }
+  ],
+  "retainedFixtures": [
+    {
+      "id": "fixture:C-01A",
+      "name": "精装保留入户玄关鞋柜 (强弱电箱暗藏背板)",
+      "roomId": "room:foyer",
+      "bboxMm": [
+        4268,
+        1556,
+        5680,
+        1911
+      ],
+      "zMm": [
+        0,
+        2370
+      ],
+      "note": "精装交付保留柜，底部悬空可放常穿拖鞋；内部暗藏强电箱(z=1800)与弱电箱(z=500)，背板活门严禁封死。"
+    },
+    {
+      "id": "fixture:kit_north_counter",
+      "name": "精装保留厨房北侧烟灶水槽橱柜 + 吊柜",
+      "roomId": "room:kitchen",
+      "bboxMm": [
+        4380,
+        4021,
+        7480,
+        4661
+      ],
+      "zMm": [
+        0,
+        2370
+      ],
+      "note": "含西北角排烟道 [4380..4830, 4111..4661]、消毒柜、大单槽与烟机灶具，严禁改动燃气与烟道止逆阀。"
+    },
+    {
+      "id": "fixture:kit_south_counter",
+      "name": "精装保留厨房南侧西操作台地柜",
+      "roomId": "room:kitchen",
+      "bboxMm": [
+        5347,
+        2117,
+        7480,
+        2829
+      ],
+      "zMm": [
+        0,
+        897
+      ],
+      "note": "石英石台面高 855mm (含挡水897mm)；西端 [4380..5355] 为冰箱预留位。"
+    },
+    {
+      "id": "fixture:serv_boiler",
+      "name": "精装保留威能燃气壁挂炉 + 燃气表",
+      "roomId": "room:service_balcony",
+      "bboxMm": [
+        7880,
+        2311,
+        8710,
+        2631
+      ],
+      "zMm": [
+        1200,
+        1970
+      ],
+      "note": "严禁全封闭包死燃气表与底部球阀(z=1200mm)，须保持百叶通风。"
+    },
+    {
+      "id": "fixture:gbath_vanity",
+      "name": "精装保留客卫干区洗手台与镜柜",
+      "roomId": "room:guest_bath_dry",
+      "bboxMm": [
+        4380,
+        4761,
+        5380,
+        5273
+      ],
+      "zMm": [
+        278,
+        2366
+      ],
+      "note": "注意：客卫干区地面无地漏，严禁在此增设洗衣机或无溢水用水点。"
+    },
+    {
+      "id": "fixture:gbath_toilet",
+      "name": "精装保留客卫坐便器",
+      "roomId": "room:guest_bath_wet",
+      "bboxMm": [
+        5780,
+        4761,
+        6180,
+        5441
+      ],
+      "zMm": [
+        0,
+        760
+      ],
+      "note": "距淋浴屏风净宽 360mm；马桶上方 1560mm 有原装浴巾架，B-01 吊柜底高须 >=1675mm；北侧门前保持 1120mm 净空。"
+    },
+    {
+      "id": "fixture:gbath_shower_screen",
+      "name": "精装保留客卫淋浴玻璃屏风定扇 (北段留出 871mm 移门开口)",
+      "roomId": "room:guest_bath_wet",
+      "bboxMm": [
+        6530,
+        4761,
+        6580,
+        5690
+      ],
+      "zMm": [
+        0,
+        2100
+      ],
+      "note": "南段固定屏风与叠放移门扇占 y=4761..5690，北侧 y=5690..6561 (871mm) 为淋浴真实入口（石基挡水条高 48mm）。"
+    },
+    {
+      "id": "fixture:mbath_vanity",
+      "name": "精装保留主卫悬空浴室柜 (含台面与镜柜)",
+      "roomId": "room:master_bath",
+      "bboxMm": [
+        2118,
+        12956,
+        3080,
+        13561
+      ],
+      "zMm": [
+        0,
+        850
+      ],
+      "note": "悬空底高 288mm、台面顶 850mm，上方 1190..2366mm 为三门镜柜 (y=13401..13561)。"
+    },
+    {
+      "id": "fixture:mbath_toilet",
+      "name": "精装保留主卫智能坐便器",
+      "roomId": "room:master_bath",
+      "bboxMm": [
+        1450,
+        12881,
+        1850,
+        13561
+      ],
+      "zMm": [
+        0,
+        760
+      ],
+      "note": "南向开门面前方 y=11861..12881 留足 1020mm 步行/转身净空，西侧距淋浴屏风 420mm；上方 B-01 吊柜底高 >=1675mm 避让浴巾架。"
+    },
+    {
+      "id": "fixture:mbath_shower_screen",
+      "name": "精装保留主卫玻璃淋浴屏风定扇 (南段留出 699mm 移门开口)",
+      "roomId": "room:master_bath",
+      "bboxMm": [
+        995,
+        12560,
+        1045,
+        13361
+      ],
+      "zMm": [
+        0,
+        2100
+      ],
+      "note": "北段固定屏风与叠放移门扇占 y=12560..13361，南侧 y=11861..12560 (699mm) 为淋浴真实入口（石基挡水条高 48mm）。"
+    },
+    {
+      "id": "fixture:mbath_pipe_shaft",
+      "name": "主卫西北角管道井结构柱墙",
+      "roomId": "room:master_bath",
+      "bboxMm": [
+        80,
+        13361,
+        1030,
+        13561
+      ],
+      "zMm": [
+        0,
+        2366
+      ],
+      "note": "西北角 [80..1030, 13361..13561] 为管道井实体墙，严禁开槽打孔。"
+    }
+  ],
+  "retainedCeilingLights": [
+    {
+      "id": "ceiling_light:bedroom2:1",
+      "roomId": "room:bedroom2",
+      "type": "dome",
+      "diffuserCenterMm": [
+        1181.4,
+        8112.2,
+        2652
+      ],
+      "drawingCode": "L-03"
+    },
+    {
+      "id": "ceiling_light:study:1",
+      "roomId": "room:study",
+      "type": "dome",
+      "diffuserCenterMm": [
+        1182.4,
+        10664.7,
+        2652
+      ],
+      "drawingCode": "L-03"
+    },
+    {
+      "id": "ceiling_light:master_bath:1",
+      "roomId": "room:master_bath",
+      "type": "panel",
+      "diffuserCenterMm": [
+        534.4,
+        12639.2,
+        2365
+      ],
+      "drawingCode": "L-06"
+    },
+    {
+      "id": "ceiling_light:master_bedroom:1",
+      "roomId": "room:master_bedroom",
+      "type": "dome",
+      "diffuserCenterMm": [
+        5920.9,
+        11565.4,
+        2652
+      ],
+      "drawingCode": "L-03"
+    },
+    {
+      "id": "ceiling_light:bedroom1:1",
+      "roomId": "room:bedroom1",
+      "type": "dome",
+      "diffuserCenterMm": [
+        6244.0,
+        8110.4,
+        2652
+      ],
+      "drawingCode": "L-03"
+    },
+    {
+      "id": "ceiling_light:guest_bath_wet:1",
+      "roomId": "room:guest_bath_wet",
+      "type": "panel",
+      "diffuserCenterMm": [
+        7061.0,
+        5585.8,
+        2365
+      ],
+      "drawingCode": "L-06"
+    },
+    {
+      "id": "ceiling_light:kitchen:1",
+      "roomId": "room:kitchen",
+      "type": "panel",
+      "diffuserCenterMm": [
+        5255.2,
+        3400.7,
+        2365
+      ],
+      "drawingCode": "L-06"
+    },
+    {
+      "id": "ceiling_light:kitchen:2",
+      "roomId": "room:kitchen",
+      "type": "panel",
+      "diffuserCenterMm": [
+        6778.2,
+        3400.1,
+        2365
+      ],
+      "drawingCode": "L-06"
+    }
+  ],
+  "skirting": {
+    "heightMm": 40,
+    "estimatedThicknessMm": 12,
+    "confidence": "ESTIMATED",
+    "measureRef": "measure:F-39",
+    "note": "非贴砖区统一为 40mm 极窄黑色金属踢脚线，出墙厚按 12mm 保守预留"
+  },
+  "mepPanels": [
+    {
+      "id": "mep:entry_intercom",
+      "legacyKind": "intercom",
+      "label": "入户可视对讲屏 (距门套角135mm)",
+      "roomId": "room:living_dining",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        1
+      ],
+      "xMm": 4200,
+      "yMm": -39,
+      "zBottomMm": 1440,
+      "widthMm": 180,
+      "heightMm": 120,
+      "plugProtrusionMm": 16,
+      "handAccessDepthMm": 90,
+      "movable": false,
+      "confidence": "PARTIAL_SITE",
+      "measureRef": "measure:F-02",
+      "fieldEvidence": {
+        "surveyKeys": [
+          "F02_intercom_h"
+        ],
+        "requiresFieldCheck": true,
+        "note": "F02 已量底边；复核模型横位及换鞋凳端板与面板外框的最窄间隔。"
+      }
+    },
+    {
+      "id": "mep:panel_02",
+      "legacyKind": "switch4_grid",
+      "label": "四键智能场景面板 (4207,-39)",
+      "roomId": "room:living_dining",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        1
+      ],
+      "xMm": 4207,
+      "yMm": -39,
+      "zBottomMm": 1308,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 16,
+      "handAccessDepthMm": 90,
+      "movable": false,
+      "confidence": "PARTIAL_SITE",
+      "measureRef": "measure:F-02",
+      "fieldEvidence": {
+        "surveyKeys": [
+          "F02_sw_h"
+        ],
+        "requiresFieldCheck": true,
+        "note": "F02 已量底边；复核模型横位及换鞋凳端板与面板外框的最窄间隔。"
+      }
+    },
+    {
+      "id": "mep:panel_03",
+      "legacyKind": "switch4_grid",
+      "label": "四键智能场景面板 (4118,-39)",
+      "roomId": "room:living_dining",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        1
+      ],
+      "xMm": 4118,
+      "yMm": -39,
+      "zBottomMm": 1308,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 16,
+      "handAccessDepthMm": 90,
+      "movable": false,
+      "confidence": "PARTIAL_SITE",
+      "measureRef": "measure:F-02",
+      "fieldEvidence": {
+        "surveyKeys": [
+          "F02_sw_h"
+        ],
+        "requiresFieldCheck": true,
+        "note": "F02 已量底边；复核模型横位及换鞋凳端板与面板外框的最窄间隔。"
+      }
+    },
+    {
+      "id": "mep:panel_04",
+      "legacyKind": "socket5",
+      "label": "五孔插座 (2065,-39)",
+      "roomId": "room:living_dining",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        1
+      ],
+      "xMm": 2065,
+      "yMm": -39,
+      "zBottomMm": 350,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 55,
+      "handAccessDepthMm": 120,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-58",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "水吧背后面板。实量柜内开口、抽屉背部及插头可取空间；未核不得开孔。"
+      }
+    },
+    {
+      "id": "mep:panel_05",
+      "legacyKind": "switch1",
+      "label": "单开面板 (78,320)",
+      "roomId": "room:living_dining",
+      "wallAxis": "V",
+      "normalDir": [
+        -1,
+        0
+      ],
+      "xMm": 78,
+      "yMm": 320,
+      "zBottomMm": 1300,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 16,
+      "handAccessDepthMm": 90,
+      "movable": false,
+      "confidence": "ESTIMATED",
+      "measureRef": "measure:F-58",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "模型示意在端板，旧表单按墙面量。先查原开关实际安装面和方向，不默认移位。"
+      }
+    },
+    {
+      "id": "mep:panel_06",
+      "legacyKind": "socket5",
+      "label": "五孔插座 (-1340,-39)",
+      "roomId": "room:landscape_balcony",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        1
+      ],
+      "xMm": -1340,
+      "yMm": -39,
+      "zBottomMm": 2478,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 55,
+      "handAccessDepthMm": 120,
+      "movable": false,
+      "confidence": "PARTIAL_SITE",
+      "measureRef": "measure:F-09",
+      "fieldEvidence": {
+        "surveyKeys": [
+          "F09_curtain_h"
+        ],
+        "requiresFieldCheck": true,
+        "note": "F09 有一端底高记录，两端须分别核对墙角距和轨道操作空间。"
+      }
+    },
+    {
+      "id": "mep:panel_07",
+      "legacyKind": "socket5",
+      "label": "五孔插座 (-1380,6561)",
+      "roomId": "room:landscape_balcony",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        -1
+      ],
+      "xMm": -1380,
+      "yMm": 6561,
+      "zBottomMm": 2485,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 55,
+      "handAccessDepthMm": 120,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-09",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "F09 另一端底高见文字笔记，未作为独立数值实测。核实两端、插头与帘轨。"
+      }
+    },
+    {
+      "id": "mep:panel_08",
+      "legacyKind": "data",
+      "label": "千兆网口面板 (1240,6561)",
+      "roomId": "room:living_dining",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        -1
+      ],
+      "xMm": 1240,
+      "yMm": 6561,
+      "zBottomMm": 300,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 55,
+      "handAccessDepthMm": 120,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-43",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "电视墙七个点位均待复尺。高低同轴底盒须分别定位，不等于同一孔。"
+      }
+    },
+    {
+      "id": "mep:panel_09",
+      "legacyKind": "data",
+      "label": "千兆网口面板 (1340,6561)",
+      "roomId": "room:living_dining",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        -1
+      ],
+      "xMm": 1340,
+      "yMm": 6561,
+      "zBottomMm": 300,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 55,
+      "handAccessDepthMm": 120,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-43",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "电视墙七个点位均待复尺。高低同轴底盒须分别定位，不等于同一孔。"
+      }
+    },
+    {
+      "id": "mep:panel_10",
+      "legacyKind": "weak_plate",
+      "label": "高位弱电白盖板 (1460,6561)",
+      "roomId": "room:living_dining",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        -1
+      ],
+      "xMm": 1460,
+      "yMm": 6561,
+      "zBottomMm": 300,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 16,
+      "handAccessDepthMm": 90,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-43",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "电视墙七个点位均待复尺。高低同轴底盒须分别定位，不等于同一孔。"
+      }
+    },
+    {
+      "id": "mep:panel_11",
+      "legacyKind": "weak_plate",
+      "label": "高位弱电白盖板 (1460,6561)",
+      "roomId": "room:living_dining",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        -1
+      ],
+      "xMm": 1460,
+      "yMm": 6561,
+      "zBottomMm": 900,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 16,
+      "handAccessDepthMm": 90,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-43",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "电视墙七个点位均待复尺。高低同轴底盒须分别定位，不等于同一孔。"
+      }
+    },
+    {
+      "id": "mep:panel_12",
+      "legacyKind": "socket5",
+      "label": "五孔插座 (1610,6561)",
+      "roomId": "room:living_dining",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        -1
+      ],
+      "xMm": 1610,
+      "yMm": 6561,
+      "zBottomMm": 300,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 55,
+      "handAccessDepthMm": 120,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-43",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "电视墙七个点位均待复尺。高低同轴底盒须分别定位，不等于同一孔。"
+      }
+    },
+    {
+      "id": "mep:panel_13",
+      "legacyKind": "socket5",
+      "label": "五孔插座 (1700,6561)",
+      "roomId": "room:living_dining",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        -1
+      ],
+      "xMm": 1700,
+      "yMm": 6561,
+      "zBottomMm": 300,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 55,
+      "handAccessDepthMm": 120,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-43",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "电视墙七个点位均待复尺。高低同轴底盒须分别定位，不等于同一孔。"
+      }
+    },
+    {
+      "id": "mep:panel_14",
+      "legacyKind": "socket5",
+      "label": "五孔插座 (1790,6561)",
+      "roomId": "room:living_dining",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        -1
+      ],
+      "xMm": 1790,
+      "yMm": 6561,
+      "zBottomMm": 300,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 55,
+      "handAccessDepthMm": 120,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-43",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "电视墙七个点位均待复尺。高低同轴底盒须分别定位，不等于同一孔。"
+      }
+    },
+    {
+      "id": "mep:panel_15",
+      "legacyKind": "db_strong",
+      "label": "强电配电箱 (5030,1906)",
+      "roomId": "room:foyer",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        -1
+      ],
+      "xMm": 5030,
+      "yMm": 1906,
+      "zBottomMm": 1800,
+      "widthMm": 380,
+      "heightMm": 410,
+      "plugProtrusionMm": 16,
+      "handAccessDepthMm": 90,
+      "movable": false,
+      "confidence": "PARTIAL_SITE",
+      "measureRef": "measure:F-05",
+      "fieldEvidence": {
+        "surveyKeys": [
+          "F05_strong_w",
+          "F05_strong_h",
+          "F05_strong_bot"
+        ],
+        "requiresFieldCheck": true,
+        "note": "F05 已量外盖宽、高、底边。横向中心沿用模型；柜内为封闭简模，须现场开柜核对箱盖、层板与抽屉拆装。"
+      }
+    },
+    {
+      "id": "mep:panel_16",
+      "legacyKind": "db_weak",
+      "label": "弱电信息箱 (5030,1906)",
+      "roomId": "room:foyer",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        -1
+      ],
+      "xMm": 5030,
+      "yMm": 1906,
+      "zBottomMm": 500,
+      "widthMm": 490,
+      "heightMm": 370,
+      "plugProtrusionMm": 16,
+      "handAccessDepthMm": 90,
+      "movable": false,
+      "confidence": "PARTIAL_SITE",
+      "measureRef": "measure:F-05",
+      "fieldEvidence": {
+        "surveyKeys": [
+          "F05_weak_w",
+          "F05_weak_h",
+          "F05_weak_bot"
+        ],
+        "requiresFieldCheck": true,
+        "note": "F05 已量外盖宽、高、底边。横向中心沿用模型；柜内为封闭简模，须现场开柜核对箱盖、层板与抽屉拆装。"
+      }
+    },
+    {
+      "id": "mep:panel_17",
+      "legacyKind": "switch3",
+      "label": "三开面板 (4280,4212)",
+      "roomId": "room:living_dining",
+      "wallAxis": "V",
+      "normalDir": [
+        -1,
+        0
+      ],
+      "xMm": 4280,
+      "yMm": 4212,
+      "zBottomMm": 1300,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 16,
+      "handAccessDepthMm": 90,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-53",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:panel_18",
+      "legacyKind": "thermostat",
+      "label": "空调/地暖温控器 (4280,4302)",
+      "roomId": "room:living_dining",
+      "wallAxis": "V",
+      "normalDir": [
+        -1,
+        0
+      ],
+      "xMm": 4280,
+      "yMm": 4302,
+      "zBottomMm": 1300,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 16,
+      "handAccessDepthMm": 90,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-53",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:panel_19",
+      "legacyKind": "thermostat",
+      "label": "空调/地暖温控器 (4280,4392)",
+      "roomId": "room:living_dining",
+      "wallAxis": "V",
+      "normalDir": [
+        -1,
+        0
+      ],
+      "xMm": 4280,
+      "yMm": 4392,
+      "zBottomMm": 1300,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 16,
+      "handAccessDepthMm": 90,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-53",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:panel_20",
+      "legacyKind": "switch2",
+      "label": "双开面板 (4280,5261)",
+      "roomId": "room:living_dining",
+      "wallAxis": "V",
+      "normalDir": [
+        -1,
+        0
+      ],
+      "xMm": 4280,
+      "yMm": 5261,
+      "zBottomMm": 1300,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 16,
+      "handAccessDepthMm": 90,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-40",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:panel_21",
+      "legacyKind": "socket5",
+      "label": "五孔插座 (4386,2600)",
+      "roomId": "room:kitchen",
+      "wallAxis": "V",
+      "normalDir": [
+        1,
+        0
+      ],
+      "xMm": 4386,
+      "yMm": 2600,
+      "zBottomMm": 1050,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 55,
+      "handAccessDepthMm": 120,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-40",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:panel_22",
+      "legacyKind": "socket5",
+      "label": "五孔插座 (4730,2117)",
+      "roomId": "room:kitchen",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        1
+      ],
+      "xMm": 4730,
+      "yMm": 2117,
+      "zBottomMm": 950,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 55,
+      "handAccessDepthMm": 120,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-40",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:panel_23",
+      "legacyKind": "splash",
+      "label": "防溅五孔插座 (6156,2317)",
+      "roomId": "room:kitchen",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        1
+      ],
+      "xMm": 6156,
+      "yMm": 2317,
+      "zBottomMm": 1050,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 55,
+      "handAccessDepthMm": 120,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-40",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:panel_24",
+      "legacyKind": "splash",
+      "label": "防溅五孔插座 (6250,2317)",
+      "roomId": "room:kitchen",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        1
+      ],
+      "xMm": 6250,
+      "yMm": 2317,
+      "zBottomMm": 1050,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 55,
+      "handAccessDepthMm": 120,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-40",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:panel_25",
+      "legacyKind": "splash",
+      "label": "防溅五孔插座 (6344,2317)",
+      "roomId": "room:kitchen",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        1
+      ],
+      "xMm": 6344,
+      "yMm": 2317,
+      "zBottomMm": 1050,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 55,
+      "handAccessDepthMm": 120,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-40",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:panel_26",
+      "legacyKind": "weak_plate",
+      "label": "高位弱电白盖板 (6150,2317)",
+      "roomId": "room:kitchen",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        1
+      ],
+      "xMm": 6150,
+      "yMm": 2317,
+      "zBottomMm": 2200,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 16,
+      "handAccessDepthMm": 90,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-40",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:panel_27",
+      "legacyKind": "switch1",
+      "label": "单开面板 (7474,4061)",
+      "roomId": "room:kitchen",
+      "wallAxis": "V",
+      "normalDir": [
+        -1,
+        0
+      ],
+      "xMm": 7474,
+      "yMm": 4061,
+      "zBottomMm": 1300,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 16,
+      "handAccessDepthMm": 90,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-40",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:panel_28",
+      "legacyKind": "splash",
+      "label": "防溅五孔插座 (6050,4655)",
+      "roomId": "room:kitchen",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        -1
+      ],
+      "xMm": 6050,
+      "yMm": 4655,
+      "zBottomMm": 450,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 55,
+      "handAccessDepthMm": 120,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-40",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:panel_29",
+      "legacyKind": "splash",
+      "label": "防溅五孔插座 (6550,4655)",
+      "roomId": "room:kitchen",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        -1
+      ],
+      "xMm": 6550,
+      "yMm": 4655,
+      "zBottomMm": 450,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 55,
+      "handAccessDepthMm": 120,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-40",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:panel_30",
+      "legacyKind": "splash",
+      "label": "防溅五孔插座 (6700,4655)",
+      "roomId": "room:kitchen",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        -1
+      ],
+      "xMm": 6700,
+      "yMm": 4655,
+      "zBottomMm": 450,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 55,
+      "handAccessDepthMm": 120,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-40",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:panel_31",
+      "legacyKind": "splash",
+      "label": "防溅五孔插座 (6850,4655)",
+      "roomId": "room:kitchen",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        -1
+      ],
+      "xMm": 6850,
+      "yMm": 4655,
+      "zBottomMm": 450,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 55,
+      "handAccessDepthMm": 120,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-40",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:panel_32",
+      "legacyKind": "splash",
+      "label": "防溅五孔插座 (8405,2314)",
+      "roomId": "room:service_balcony",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        1
+      ],
+      "xMm": 8405,
+      "yMm": 2314,
+      "zBottomMm": 1484,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 55,
+      "handAccessDepthMm": 120,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-40",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:panel_33",
+      "legacyKind": "splash",
+      "label": "防溅五孔插座 (8405,2314)",
+      "roomId": "room:service_balcony",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        1
+      ],
+      "xMm": 8405,
+      "yMm": 2314,
+      "zBottomMm": 1180,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 55,
+      "handAccessDepthMm": 120,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-40",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:panel_34",
+      "legacyKind": "splash",
+      "label": "防溅五孔插座 (8405,2314)",
+      "roomId": "room:service_balcony",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        1
+      ],
+      "xMm": 8405,
+      "yMm": 2314,
+      "zBottomMm": 450,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 55,
+      "handAccessDepthMm": 120,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-40",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:panel_35",
+      "legacyKind": "weak_plate",
+      "label": "高位弱电白盖板 (8850,2314)",
+      "roomId": "room:service_balcony",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        1
+      ],
+      "xMm": 8850,
+      "yMm": 2314,
+      "zBottomMm": 2200,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 16,
+      "handAccessDepthMm": 90,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-40",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:panel_36",
+      "legacyKind": "splash",
+      "label": "防溅五孔插座 (4386,5205)",
+      "roomId": "room:guest_bath_dry",
+      "wallAxis": "V",
+      "normalDir": [
+        1,
+        0
+      ],
+      "xMm": 4386,
+      "yMm": 5205,
+      "zBottomMm": 1300,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 55,
+      "handAccessDepthMm": 120,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-40",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:panel_37",
+      "legacyKind": "switch2",
+      "label": "双开面板 (4386,5300)",
+      "roomId": "room:guest_bath_dry",
+      "wallAxis": "V",
+      "normalDir": [
+        1,
+        0
+      ],
+      "xMm": 4386,
+      "yMm": 5300,
+      "zBottomMm": 1300,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 16,
+      "handAccessDepthMm": 90,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-40",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:panel_38",
+      "legacyKind": "eq_box",
+      "label": "等电位联结端子箱 (4610,4767)",
+      "roomId": "room:guest_bath_dry",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        1
+      ],
+      "xMm": 4610,
+      "yMm": 4767,
+      "zBottomMm": 400,
+      "widthMm": 160,
+      "heightMm": 110,
+      "plugProtrusionMm": 16,
+      "handAccessDepthMm": 90,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-40",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:panel_39",
+      "legacyKind": "switch1",
+      "label": "单开面板 (5486,5425)",
+      "roomId": "room:guest_bath_wet",
+      "wallAxis": "V",
+      "normalDir": [
+        1,
+        0
+      ],
+      "xMm": 5486,
+      "yMm": 5425,
+      "zBottomMm": 1300,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 16,
+      "handAccessDepthMm": 90,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-40",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:panel_40",
+      "legacyKind": "switch2",
+      "label": "双开面板 (5486,5520)",
+      "roomId": "room:guest_bath_wet",
+      "wallAxis": "V",
+      "normalDir": [
+        1,
+        0
+      ],
+      "xMm": 5486,
+      "yMm": 5520,
+      "zBottomMm": 1300,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 16,
+      "handAccessDepthMm": 90,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-40",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:panel_41",
+      "legacyKind": "splash",
+      "label": "防溅五孔插座 (5680,4767)",
+      "roomId": "room:guest_bath_wet",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        1
+      ],
+      "xMm": 5680,
+      "yMm": 4767,
+      "zBottomMm": 350,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 55,
+      "handAccessDepthMm": 120,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-40",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:panel_42",
+      "legacyKind": "switch1",
+      "label": "单开面板 (3180,7050)",
+      "roomId": "room:corridor",
+      "wallAxis": "V",
+      "normalDir": [
+        1,
+        0
+      ],
+      "xMm": 3180,
+      "yMm": 7050,
+      "zBottomMm": 1300,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 16,
+      "handAccessDepthMm": 90,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-40",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:panel_43",
+      "legacyKind": "nightlight",
+      "label": "踢脚感应夜灯 (4280,8060)",
+      "roomId": "room:corridor",
+      "wallAxis": "V",
+      "normalDir": [
+        -1,
+        0
+      ],
+      "xMm": 4280,
+      "yMm": 8060,
+      "zBottomMm": 307,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 16,
+      "handAccessDepthMm": 90,
+      "movable": false,
+      "confidence": "CONFLICTING_DATUM",
+      "measureRef": "measure:F-23",
+      "fieldEvidence": {
+        "surveyKeys": [
+          "F23_night_h"
+        ],
+        "requiresFieldCheck": true,
+        "note": "F23 表单 350 指底边，笔记 350 指中心。保留模型底 307、中心 350，两条标高须同框复尺，不推算灯位。"
+      }
+    },
+    {
+      "id": "mep:panel_44",
+      "legacyKind": "switch1",
+      "label": "单开面板 (4380,7880)",
+      "roomId": "room:bedroom1",
+      "wallAxis": "V",
+      "normalDir": [
+        1,
+        0
+      ],
+      "xMm": 4380,
+      "yMm": 7880,
+      "zBottomMm": 1300,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 16,
+      "handAccessDepthMm": 90,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-53",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:panel_45",
+      "legacyKind": "thermostat",
+      "label": "空调/地暖温控器 (4380,7970)",
+      "roomId": "room:bedroom1",
+      "wallAxis": "V",
+      "normalDir": [
+        1,
+        0
+      ],
+      "xMm": 4380,
+      "yMm": 7970,
+      "zBottomMm": 1300,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 16,
+      "handAccessDepthMm": 90,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-53",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:panel_46",
+      "legacyKind": "data",
+      "label": "千兆网口面板 (6020,6761)",
+      "roomId": "room:bedroom1",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        1
+      ],
+      "xMm": 6020,
+      "yMm": 6761,
+      "zBottomMm": 900,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 55,
+      "handAccessDepthMm": 120,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-53",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:panel_47",
+      "legacyKind": "socket5",
+      "label": "五孔插座 (6160,6761)",
+      "roomId": "room:bedroom1",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        1
+      ],
+      "xMm": 6160,
+      "yMm": 6761,
+      "zBottomMm": 900,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 55,
+      "handAccessDepthMm": 120,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-53",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:panel_48",
+      "legacyKind": "socket5",
+      "label": "五孔插座 (5420,9441)",
+      "roomId": "room:bedroom1",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        -1
+      ],
+      "xMm": 5420,
+      "yMm": 9441,
+      "zBottomMm": 620,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 55,
+      "handAccessDepthMm": 120,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-53",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:panel_49",
+      "legacyKind": "thermostat",
+      "label": "空调/地暖温控器 (2980,8260)",
+      "roomId": "room:bedroom2",
+      "wallAxis": "V",
+      "normalDir": [
+        -1,
+        0
+      ],
+      "xMm": 2980,
+      "yMm": 8260,
+      "zBottomMm": 1300,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 16,
+      "handAccessDepthMm": 90,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-40",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:panel_50",
+      "legacyKind": "switch1",
+      "label": "单开面板 (2980,8350)",
+      "roomId": "room:bedroom2",
+      "wallAxis": "V",
+      "normalDir": [
+        -1,
+        0
+      ],
+      "xMm": 2980,
+      "yMm": 8350,
+      "zBottomMm": 1300,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 16,
+      "handAccessDepthMm": 90,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-40",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:panel_51",
+      "legacyKind": "socket5",
+      "label": "五孔插座 (2020,6761)",
+      "roomId": "room:bedroom2",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        1
+      ],
+      "xMm": 2020,
+      "yMm": 6761,
+      "zBottomMm": 700,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 55,
+      "handAccessDepthMm": 120,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-53",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:panel_52",
+      "legacyKind": "socket5",
+      "label": "五孔插座 (1290,9461)",
+      "roomId": "room:bedroom2",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        -1
+      ],
+      "xMm": 1290,
+      "yMm": 9461,
+      "zBottomMm": 900,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 55,
+      "handAccessDepthMm": 120,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-53",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:panel_53",
+      "legacyKind": "data",
+      "label": "千兆网口面板 (1430,9461)",
+      "roomId": "room:bedroom2",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        -1
+      ],
+      "xMm": 1430,
+      "yMm": 9461,
+      "zBottomMm": 900,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 55,
+      "handAccessDepthMm": 120,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-53",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:panel_54",
+      "legacyKind": "switch1",
+      "label": "单开面板 (3080,10630)",
+      "roomId": "room:study",
+      "wallAxis": "V",
+      "normalDir": [
+        -1,
+        0
+      ],
+      "xMm": 3080,
+      "yMm": 10630,
+      "zBottomMm": 1300,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 16,
+      "handAccessDepthMm": 90,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-40",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:panel_55",
+      "legacyKind": "thermostat",
+      "label": "空调/地暖温控器 (3080,10720)",
+      "roomId": "room:study",
+      "wallAxis": "V",
+      "normalDir": [
+        -1,
+        0
+      ],
+      "xMm": 3080,
+      "yMm": 10720,
+      "zBottomMm": 1300,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 16,
+      "handAccessDepthMm": 90,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-40",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:panel_56",
+      "legacyKind": "socket5",
+      "label": "五孔插座 (1460,9561)",
+      "roomId": "room:study",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        1
+      ],
+      "xMm": 1460,
+      "yMm": 9561,
+      "zBottomMm": 900,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 55,
+      "handAccessDepthMm": 120,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-53",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "书房网口和五孔：表单预填不作实测。两点分量底边及中心，复核接头和桌背横档。"
+      }
+    },
+    {
+      "id": "mep:panel_57",
+      "legacyKind": "data",
+      "label": "千兆网口面板 (1610,9561)",
+      "roomId": "room:study",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        1
+      ],
+      "xMm": 1610,
+      "yMm": 9561,
+      "zBottomMm": 900,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 55,
+      "handAccessDepthMm": 120,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-53",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "书房网口和五孔：表单预填不作实测。两点分量底边及中心，复核接头和桌背横档。"
+      }
+    },
+    {
+      "id": "mep:panel_58",
+      "legacyKind": "socket5",
+      "label": "五孔插座 (1950,11761)",
+      "roomId": "room:study",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        -1
+      ],
+      "xMm": 1950,
+      "yMm": 11761,
+      "zBottomMm": 620,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 55,
+      "handAccessDepthMm": 120,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-30",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "实量面板四边、插接和拆卸，收床、展开及中途逐态核对。"
+      }
+    },
+    {
+      "id": "mep:master_entry_switch2",
+      "legacyKind": "switch2",
+      "label": "主卧入口双开面板",
+      "roomId": "room:master_bedroom",
+      "wallAxis": "V",
+      "normalDir": [
+        1,
+        0
+      ],
+      "xMm": 4380,
+      "yMm": 11255,
+      "zBottomMm": 1300,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 16,
+      "handAccessDepthMm": 90,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-53",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:master_entry_thermostat",
+      "legacyKind": "thermostat",
+      "label": "主卧入口空调温控器",
+      "roomId": "room:master_bedroom",
+      "wallAxis": "V",
+      "normalDir": [
+        1,
+        0
+      ],
+      "xMm": 4380,
+      "yMm": 11345,
+      "zBottomMm": 1300,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 16,
+      "handAccessDepthMm": 90,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-53",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:MEP-NIGHT-3",
+      "legacyKind": "nightlight",
+      "label": "主卧既有踢脚感应夜灯",
+      "roomId": "room:master_bedroom",
+      "wallAxis": "V",
+      "normalDir": [
+        1,
+        0
+      ],
+      "xMm": 4380,
+      "yMm": 11790,
+      "zBottomMm": 300,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 16,
+      "handAccessDepthMm": 90,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-40",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:MEP-NET-3",
+      "legacyKind": "data",
+      "label": "主卧西共墙千兆网口（C-04A M2 检修口）",
+      "roomId": "room:master_bedroom",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        1
+      ],
+      "xMm": 5850,
+      "yMm": 9561,
+      "zBottomMm": 900,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 55,
+      "handAccessDepthMm": 120,
+      "movable": false,
+      "confidence": "ESTIMATED",
+      "measureRef": "measure:F-44",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "C-04A M2 背板双面板。两盒分开量四边，实插接头和线缆，检修口不能依模型下料。"
+      }
+    },
+    {
+      "id": "mep:master_west_socket5",
+      "legacyKind": "socket5",
+      "label": "主卧西共墙五孔插座（C-04A M2 检修口）",
+      "roomId": "room:master_bedroom",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        1
+      ],
+      "xMm": 6030,
+      "yMm": 9561,
+      "zBottomMm": 900,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 55,
+      "handAccessDepthMm": 120,
+      "movable": false,
+      "confidence": "ESTIMATED",
+      "measureRef": "measure:F-44",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "C-04A M2 背板双面板。两盒分开量四边，实插接头和线缆，检修口不能依模型下料。"
+      }
+    },
+    {
+      "id": "mep:panel_64",
+      "legacyKind": "data",
+      "label": "千兆网口面板 (4840,13561)",
+      "roomId": "room:master_bedroom",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        -1
+      ],
+      "xMm": 4840,
+      "yMm": 13561,
+      "zBottomMm": 620,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 55,
+      "handAccessDepthMm": 120,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-53",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:panel_65",
+      "legacyKind": "socket5",
+      "label": "五孔插座 (5020,13561)",
+      "roomId": "room:master_bedroom",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        -1
+      ],
+      "xMm": 5020,
+      "yMm": 13561,
+      "zBottomMm": 620,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 55,
+      "handAccessDepthMm": 120,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-53",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:panel_66",
+      "legacyKind": "switch1",
+      "label": "单开面板 (6950,13561)",
+      "roomId": "room:master_bedroom",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        -1
+      ],
+      "xMm": 6950,
+      "yMm": 13561,
+      "zBottomMm": 620,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 16,
+      "handAccessDepthMm": 90,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-53",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:panel_67",
+      "legacyKind": "socket5",
+      "label": "五孔插座 (7045,13561)",
+      "roomId": "room:master_bedroom",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        -1
+      ],
+      "xMm": 7045,
+      "yMm": 13561,
+      "zBottomMm": 620,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 55,
+      "handAccessDepthMm": 120,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-53",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:panel_68",
+      "legacyKind": "socket5",
+      "label": "五孔插座 (8150,12861)",
+      "roomId": "room:master_bedroom",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        -1
+      ],
+      "xMm": 8150,
+      "yMm": 12861,
+      "zBottomMm": 2200,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 55,
+      "handAccessDepthMm": 120,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-53",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "主卧帘电：PL-09 图示底高 2200、定位线至插座中心 100。F53_mb_curt_h 未实测；模型遮挡，须分别量面板四边、窗顶、帘轨与线头空间。"
+      }
+    },
+    {
+      "id": "mep:closet_entry_switch1",
+      "legacyKind": "switch1",
+      "label": "衣帽间入口单开面板",
+      "roomId": "room:walkin_closet",
+      "wallAxis": "V",
+      "normalDir": [
+        1,
+        0
+      ],
+      "xMm": 3180,
+      "yMm": 12910,
+      "zBottomMm": 1300,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 16,
+      "handAccessDepthMm": 90,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-40",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:panel_70",
+      "legacyKind": "switch2",
+      "label": "双开面板 (3074,12855)",
+      "roomId": "room:master_bath",
+      "wallAxis": "V",
+      "normalDir": [
+        -1,
+        0
+      ],
+      "xMm": 3074,
+      "yMm": 12855,
+      "zBottomMm": 1300,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 16,
+      "handAccessDepthMm": 90,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-40",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:panel_71",
+      "legacyKind": "splash",
+      "label": "防溅五孔插座 (3074,12950)",
+      "roomId": "room:master_bath",
+      "wallAxis": "V",
+      "normalDir": [
+        -1,
+        0
+      ],
+      "xMm": 3074,
+      "yMm": 12950,
+      "zBottomMm": 1300,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 55,
+      "handAccessDepthMm": 120,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-40",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:panel_72",
+      "legacyKind": "eq_box",
+      "label": "等电位联结端子箱 (2950,13555)",
+      "roomId": "room:master_bath",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        -1
+      ],
+      "xMm": 2950,
+      "yMm": 13555,
+      "zBottomMm": 400,
+      "widthMm": 160,
+      "heightMm": 110,
+      "plugProtrusionMm": 16,
+      "handAccessDepthMm": 90,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-40",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    },
+    {
+      "id": "mep:panel_73",
+      "legacyKind": "splash",
+      "label": "防溅五孔插座 (2000,13555)",
+      "roomId": "room:master_bath",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        -1
+      ],
+      "xMm": 2000,
+      "yMm": 13555,
+      "zBottomMm": 380,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 55,
+      "handAccessDepthMm": 120,
+      "movable": false,
+      "confidence": "MODEL_REFERENCE",
+      "measureRef": "measure:F-53",
+      "fieldEvidence": {
+        "surveyKeys": [],
+        "requiresFieldCheck": true,
+        "note": "原房图模参考。按同一完成墙角复核中心距、底高、盖板四边和前方操作空间。"
+      }
+    }
+  ],
+  "measurementRecords": [
+    {
+      "id": "measure:F-11",
+      "label": "厨房推拉门单扇最大净通行宽 (实测 712mm)",
+      "valueMm": 712,
+      "confidence": "VERIFIED",
+      "requiresSiteRemeasure": false
+    },
+    {
+      "id": "measure:F-25",
+      "label": "次卧1中央原顶完成净高（不作主卧柜高或门头降顶）",
+      "valueMm": 2700,
+      "confidence": "VERIFIED",
+      "requiresSiteRemeasure": false
+    },
+    {
+      "id": "measure:F-26",
+      "label": "次卧1飘窗台面离地（低顶另见 F26_bay_ceil_h）",
+      "valueMm": 600,
+      "confidence": "VERIFIED",
+      "requiresSiteRemeasure": false
+    },
+    {
+      "id": "measure:CHECK-NEW-1",
+      "label": "厨房冰箱 F-08 拆包装净厚及拆门扇能否通过 712mm 推拉门核验",
+      "valueMm": null,
+      "confidence": "UNKNOWN",
+      "requiresSiteRemeasure": true
+    },
+    {
+      "id": "measure:F-30",
+      "label": "书房北墙/东墙定制书桌衣书柜净宽与插座复尺",
+      "valueMm": null,
+      "confidence": "UNKNOWN",
+      "requiresSiteRemeasure": true
+    },
+    {
+      "id": "measure:F-31",
+      "label": "主卧西侧共墙满墙柜净长(顶/中/底)与门套余量",
+      "valueMm": null,
+      "confidence": "UNKNOWN",
+      "requiresSiteRemeasure": true
+    },
+    {
+      "id": "measure:F-33",
+      "label": "主卧衣帽间双排柜 C-04B/C 净深与哑口门套余量(CAD仅余8mm!)",
+      "valueMm": null,
+      "confidence": "UNKNOWN",
+      "requiresSiteRemeasure": true
+    },
+    {
+      "id": "measure:F-37",
+      "label": "主卧/次卧门套内真实净宽高（大件床垫与通顶立板搬入核验）",
+      "valueMm": null,
+      "confidence": "UNKNOWN",
+      "requiresSiteRemeasure": true
+    },
+    {
+      "id": "measure:F-43",
+      "label": "客厅东电视墙 F-06 满墙净宽与7个底盒精确定位复尺",
+      "valueMm": null,
+      "confidence": "UNKNOWN",
+      "requiresSiteRemeasure": true
+    },
+    {
+      "id": "measure:F-44",
+      "label": "主卧西共墙双插座离角与底高复尺",
+      "valueMm": null,
+      "confidence": "UNKNOWN",
+      "requiresSiteRemeasure": true
+    },
+    {
+      "id": "measure:F-57",
+      "label": "全屋定制柜靠墙垂直度/阴阳角方正度三点激光复验",
+      "valueMm": null,
+      "confidence": "UNKNOWN",
+      "requiresSiteRemeasure": true
+    },
+    {
+      "id": "measure:F-58",
+      "label": "餐厅西墙餐边水吧柜 C-02 + C-01B 净长与阳台开关位复尺",
+      "valueMm": null,
+      "confidence": "UNKNOWN",
+      "requiresSiteRemeasure": true
+    },
+    {
+      "id": "measure:F-59",
+      "label": "主卧/父母房飘窗石台出墙耳朵宽度复尺",
+      "valueMm": null,
+      "confidence": "UNKNOWN",
+      "requiresSiteRemeasure": true
+    },
+    {
+      "id": "measure:F-55",
+      "label": "双卫及书房门扇防撞净距 (KV现存999占位脏数据已隔离)",
+      "valueMm": null,
+      "rawKvValues": {
+        "F55_gbath_hit": "999",
+        "F55_mbath_hit": "999",
+        "F55_st_leaf_bot": "999"
+      },
+      "confidence": "SUSPECT_PLACEHOLDER",
+      "requiresSiteRemeasure": true
+    }
+  ],
+  "contextFurniture": [
+    {
+      "id": "furniture:F-11.bed",
+      "legacyId": "F-11",
+      "name": "主卧 1.8m 高脚静音软包床",
+      "roomId": "room:master_bedroom",
+      "bboxMm": [
+        5080,
+        11480,
+        6880,
+        13540
+      ],
+      "zMm": [
+        0,
+        1050
+      ],
+      "mattressTopMm": 480,
+      "legClearanceMm": 130
+    },
+    {
+      "id": "furniture:F-11.nightstand_n",
+      "legacyId": "F-11",
+      "name": "主卧北侧圆角床头柜",
+      "roomId": "room:master_bedroom",
+      "bboxMm": [
+        4560,
+        13100,
+        5020,
+        13520
+      ],
+      "zMm": [
+        0,
+        480
+      ]
+    },
+    {
+      "id": "furniture:F-11.nightstand_s",
+      "legacyId": "F-11",
+      "name": "主卧南侧圆角床头柜",
+      "roomId": "room:master_bedroom",
+      "bboxMm": [
+        6930,
+        13100,
+        7390,
+        13520
+      ],
+      "zMm": [
+        0,
+        480
+      ]
+    }
+  ],
+  "ceilingReview": {
+    "schemaVersion": "a01.ceiling-evidence.v1",
+    "datum": "各空间完成地坪；窗框、飘窗低顶、帘盒立板和原梁分别记点",
+    "fieldSnapshotRevision": 4,
+    "fieldSnapshotUpdatedAt": "2026-11-28T13:57:00.000Z",
+    "points": [
+      {
+        "id": "F01_ceil_h",
+        "roomId": "room:foyer",
+        "label": "玄关完成面至低顶",
+        "fieldMm": 2370,
+        "drawingMm": 2380,
+        "modelMm": 2370,
+        "provenance": "FIELD_CONFIRMED",
+        "note": "使用玄关独立净高，不套用客餐厅。"
+      },
+      {
+        "id": "F03_orig_h",
+        "roomId": "room:living_dining",
+        "label": "中央原平顶",
+        "fieldMm": 2695,
+        "drawingMm": null,
+        "modelMm": 2695,
+        "provenance": "FIELD_CONFIRMED",
+        "note": "原顶；不是结构层高。"
+      },
+      {
+        "id": "F03_drop_h",
+        "roomId": "room:living_dining",
+        "label": "灯槽／空调降板底面参考点",
+        "fieldMm": 2371,
+        "drawingMm": 2380,
+        "modelMm": 2371,
+        "provenance": "FIELD_CONFIRMED",
+        "note": "逐边复尺风口、灯槽转角；照片不提供照度与回路。"
+      },
+      {
+        "id": "F07_lintel_h",
+        "roomId": "room:living_dining",
+        "label": "拆内推拉门后混凝土过梁底",
+        "fieldMm": null,
+        "drawingMm": null,
+        "modelMm": 2367,
+        "provenance": "PENDING_FIELD",
+        "note": "PL-06 第1页 J 轴只写梁底；v4 F-07 的 2367 为原门高记录，不能代替拆后梁底三点。"
+      },
+      {
+        "id": "F07_lintel_h_end_a",
+        "roomId": "room:living_dining",
+        "label": "原梁端 A 完成净高",
+        "fieldMm": null,
+        "drawingMm": null,
+        "modelMm": null,
+        "provenance": "PENDING_FIELD",
+        "note": "与中点、端 B 分录；不从帘盒底推算。"
+      },
+      {
+        "id": "F07_lintel_h_end_b",
+        "roomId": "room:living_dining",
+        "label": "原梁端 B 完成净高",
+        "fieldMm": null,
+        "drawingMm": null,
+        "modelMm": null,
+        "provenance": "PENDING_FIELD",
+        "note": "检查两侧墙垛交界与梁底是否同高。"
+      },
+      {
+        "id": "F07_lintel_d",
+        "roomId": "room:living_dining",
+        "label": "拆内推拉门后原梁沿进深水平宽",
+        "fieldMm": null,
+        "drawingMm": 200,
+        "modelMm": 200,
+        "provenance": "PENDING_FIELD",
+        "note": "PL-06 第1页 J 轴 3–9 轴间及 TH-DT-02 第1页节点 02 标注结构梁水平宽 200；含饰面的两阳角净距仍须拆门后量。"
+      },
+      {
+        "id": "F06_orig_h",
+        "roomId": "room:landscape_balcony",
+        "label": "景观阳台中央原顶",
+        "fieldMm": 2732,
+        "drawingMm": null,
+        "modelMm": 2732,
+        "provenance": "FIELD_CONFIRMED",
+        "note": "随本阳台完成地面零点。"
+      },
+      {
+        "id": "F06_cbox_top_h",
+        "roomId": "room:landscape_balcony",
+        "label": "外窗帘盒水平顶",
+        "fieldMm": null,
+        "drawingMm": 2600,
+        "modelMm": 2660,
+        "provenance": "PENDING_FIELD",
+        "note": "PL-06 云线及 TH-DT-02 节点 01 标 +2.600，模型 2660 相差 60；水平承接面与轨道支撑待核。"
+      },
+      {
+        "id": "F06_cbox_drop_h",
+        "roomId": "room:landscape_balcony",
+        "label": "外窗帘盒下垂饰面板底",
+        "fieldMm": 2365,
+        "drawingMm": 2380,
+        "modelMm": 2365,
+        "provenance": "FIELD_CONFIRMED",
+        "note": "现场记录属于外窗帘盒，不是内推拉门过梁。图纸2380为2600减220推算，不是现场值；对应边界及支撑另核。"
+      },
+      {
+        "id": "F06_cbox_d",
+        "roomId": "room:landscape_balcony",
+        "label": "外窗帘盒槽净深",
+        "fieldMm": null,
+        "drawingMm": 250,
+        "modelMm": 250,
+        "provenance": "PENDING_FIELD",
+        "note": "名义值；不可作为双轨窗帘订货尺寸。"
+      },
+      {
+        "id": "F23_ceil_h",
+        "roomId": "room:corridor",
+        "label": "过道吊顶底",
+        "fieldMm": 2366,
+        "drawingMm": 2380,
+        "modelMm": 2366,
+        "provenance": "FIELD_CONFIRMED",
+        "note": "过道确认值不自动沿用到衣帽间、客卫干区。"
+      },
+      {
+        "id": "F28_orig_h",
+        "roomId": "room:bedroom2",
+        "label": "次卧2中央原顶",
+        "fieldMm": 2700,
+        "drawingMm": null,
+        "modelMm": 2700,
+        "provenance": "FIELD_CONFIRMED",
+        "note": "不代表门口低顶或窗边。"
+      },
+      {
+        "id": "F28_drop_h",
+        "roomId": "room:bedroom2",
+        "label": "次卧2门口空调降板底",
+        "fieldMm": null,
+        "drawingMm": 2380,
+        "modelMm": 2371,
+        "provenance": "PENDING_FIELD",
+        "note": "PL-06 次卧2门侧平面进深 650，不是标高；另测送回风、检修和 C-06 顶部。"
+      },
+      {
+        "id": "F30_orig_h",
+        "roomId": "room:study",
+        "label": "书房中央原顶",
+        "fieldMm": 2700,
+        "drawingMm": null,
+        "modelMm": 2700,
+        "provenance": "FIELD_CONFIRMED",
+        "note": "2700 不代表柜顶的可用净高。"
+      },
+      {
+        "id": "F30_drop_h",
+        "roomId": "room:study",
+        "label": "书房门口空调降板底",
+        "fieldMm": null,
+        "drawingMm": 2380,
+        "modelMm": 2371,
+        "provenance": "PENDING_FIELD",
+        "note": "PL-06 书房门侧平面进深 750，不是标高；核 F-14B 顶部和回风下拆，旧参考 2366 非实测。"
+      },
+      {
+        "id": "F30_door_head_h",
+        "roomId": "room:study",
+        "label": "书房门套内下沿净高",
+        "fieldMm": null,
+        "drawingMm": null,
+        "modelMm": null,
+        "provenance": "PENDING_FIELD",
+        "note": "门头与空调降板底是两个不同控制点。"
+      },
+      {
+        "id": "F30_grille_low_h",
+        "roomId": "room:study",
+        "label": "书房风口最低点",
+        "fieldMm": null,
+        "drawingMm": null,
+        "modelMm": null,
+        "provenance": "PENDING_FIELD",
+        "note": "柜顶及门板必须让出向下检修净空。"
+      },
+      {
+        "id": "F36_ceil_h",
+        "roomId": "room:master_bath",
+        "label": "主卫铝扣板吊顶底",
+        "fieldMm": null,
+        "drawingMm": 2370,
+        "modelMm": 2370,
+        "provenance": "PENDING_FIELD",
+        "note": "原板型可由照片识别，净高与检修口未确认。"
+      },
+      {
+        "id": "F33_ceil_h",
+        "roomId": "room:walkin_closet",
+        "label": "衣帽间吊顶完成面",
+        "fieldMm": null,
+        "drawingMm": 2380,
+        "modelMm": 2366,
+        "provenance": "PENDING_FIELD",
+        "note": "走廊 2366 不可移作本区实测。"
+      },
+      {
+        "id": "F33_ra_l",
+        "roomId": "room:walkin_closet",
+        "label": "衣帽间回风检修框外长度",
+        "fieldMm": null,
+        "drawingMm": null,
+        "modelMm": null,
+        "provenance": "PENDING_FIELD",
+        "note": "长度、宽度、向下开合净空各自独立；不得被高柜封住。"
+      },
+      {
+        "id": "F33_ra_w",
+        "roomId": "room:walkin_closet",
+        "label": "衣帽间回风检修框外宽度",
+        "fieldMm": null,
+        "drawingMm": null,
+        "modelMm": null,
+        "provenance": "PENDING_FIELD",
+        "note": "回风格栅可见不等于尺寸可用。"
+      },
+      {
+        "id": "F33_ra_lower_free_h",
+        "roomId": "room:walkin_closet",
+        "label": "衣帽间回风格栅向下检修净空",
+        "fieldMm": null,
+        "drawingMm": null,
+        "modelMm": null,
+        "provenance": "PENDING_FIELD",
+        "note": "向下实际拆卸动作和净空不能用柜前净宽代替。"
+      },
+      {
+        "id": "F31_orig_h",
+        "roomId": "room:master_bedroom",
+        "label": "主卧中央原顶",
+        "fieldMm": 2700,
+        "drawingMm": null,
+        "modelMm": 2700,
+        "provenance": "FIELD_CONFIRMED",
+        "note": "中央点不能代替主柜安装墙的五点最小净高。"
+      },
+      {
+        "id": "F32_bay_ceil_h",
+        "roomId": "room:master_bedroom",
+        "label": "主卧飘窗低顶完成面",
+        "fieldMm": null,
+        "drawingMm": null,
+        "modelMm": 2284,
+        "provenance": "PENDING_FIELD",
+        "note": "PL-06 主卧飘窗标原顶，710 是平面进深，不是标高；不得套 F26，窗框另量。"
+      },
+      {
+        "id": "F32_frame_head_h",
+        "roomId": "room:master_bedroom",
+        "label": "主卧飘窗窗框净上沿",
+        "fieldMm": null,
+        "drawingMm": null,
+        "modelMm": null,
+        "provenance": "PENDING_FIELD",
+        "note": "窗框与飘窗低顶完成面分开量。"
+      },
+      {
+        "id": "C04A_ceil_min_h",
+        "roomId": "room:master_bedroom",
+        "label": "C-04A 安装墙沿线五点最小净高",
+        "fieldMm": null,
+        "drawingMm": null,
+        "modelMm": 2684,
+        "provenance": "PENDING_FIELD",
+        "note": "安装参考，不是测量；顶封下料之前实测。"
+      },
+      {
+        "id": "C04A_ceil_max_h",
+        "roomId": "room:master_bedroom",
+        "label": "C-04A 安装墙沿线五点最大净高",
+        "fieldMm": null,
+        "drawingMm": null,
+        "modelMm": 2698,
+        "provenance": "PENDING_FIELD",
+        "note": "安装参考；实测五点并保留原始读数。"
+      },
+      {
+        "id": "F25_orig_h",
+        "roomId": "room:bedroom1",
+        "label": "次卧1中央原顶",
+        "fieldMm": 2700,
+        "drawingMm": null,
+        "modelMm": 2700,
+        "provenance": "FIELD_CONFIRMED",
+        "note": "不等于门头或飘窗低顶。"
+      },
+      {
+        "id": "F25_drop_h",
+        "roomId": "room:bedroom1",
+        "label": "次卧1门口空调降板底",
+        "fieldMm": null,
+        "drawingMm": 2380,
+        "modelMm": 2371,
+        "provenance": "PENDING_FIELD",
+        "note": "PL-06 次卧1门侧平面进深 650，不是标高；柜位上、下两边及风口分别复尺。"
+      },
+      {
+        "id": "F26_bay_ceil_h",
+        "roomId": "room:bedroom1",
+        "label": "次卧1飘窗低顶完成面",
+        "fieldMm": 2284,
+        "drawingMm": null,
+        "modelMm": 2284,
+        "provenance": "FIELD_CONFIRMED",
+        "note": "已核对 F26 属次卧1；独立于窗框上口与门口低顶。"
+      },
+      {
+        "id": "F26_frame_head_h",
+        "roomId": "room:bedroom1",
+        "label": "次卧1飘窗窗框净上沿",
+        "fieldMm": null,
+        "drawingMm": null,
+        "modelMm": null,
+        "provenance": "PENDING_FIELD",
+        "note": "F26 已确认的2284只对应低顶，不代表窗框净上沿。"
+      },
+      {
+        "id": "F19_dry_ceil_h",
+        "roomId": "room:guest_bath_dry",
+        "label": "客卫干区镜柜前独立顶高",
+        "fieldMm": null,
+        "drawingMm": 2380,
+        "modelMm": 2366,
+        "provenance": "PENDING_FIELD",
+        "note": "PL-06 的 2380 为相邻连续低顶引线推定，非干区独立标注；不得沿用过道实测，镜柜上部另核。"
+      },
+      {
+        "id": "F19_dry_mirror_gap_h",
+        "roomId": "room:guest_bath_dry",
+        "label": "客卫干区镜柜顶至吊顶检修距离",
+        "fieldMm": null,
+        "drawingMm": null,
+        "modelMm": null,
+        "provenance": "PENDING_FIELD",
+        "note": "从柜顶按垂直方向量到顶面，保留维修空间。"
+      },
+      {
+        "id": "F22_ceil_h",
+        "roomId": "room:guest_bath_wet",
+        "label": "客卫湿区铝扣板吊顶底",
+        "fieldMm": null,
+        "drawingMm": 2370,
+        "modelMm": 2370,
+        "provenance": "PENDING_FIELD",
+        "note": "原板块顶保留；独立测设备及可下拆空间。"
+      },
+      {
+        "id": "F14_ceil_h",
+        "roomId": "room:kitchen",
+        "label": "厨房铝扣板完成面",
+        "fieldMm": 2370,
+        "drawingMm": 2370,
+        "modelMm": 2370,
+        "provenance": "FIELD_CONFIRMED",
+        "note": "保留可拆扣板、排烟和吊柜检修。"
+      },
+      {
+        "id": "F49_orig_h",
+        "roomId": "room:service_balcony",
+        "label": "生活阳台中央裸顶完成底（不含梁、管）",
+        "fieldMm": null,
+        "drawingMm": null,
+        "modelMm": 2700,
+        "provenance": "PENDING_FIELD",
+        "note": "PL-06 生活阳台标原顶，无数值；2700 是预览外壳基准，裸顶、梁底、最低管件及洗衣位净空分测。"
+      },
+      {
+        "id": "F49_pipe_low_h",
+        "roomId": "room:service_balcony",
+        "label": "生活阳台裸管最低净高",
+        "fieldMm": null,
+        "drawingMm": null,
+        "modelMm": null,
+        "provenance": "PENDING_FIELD",
+        "note": "没有实测之前，不按 2700 做叠装、顶柜或封顶；保留燃气检修。"
+      }
+    ]
+  },
+  "windowReview": {
+    "schemaVersion": "a01.window-evidence.v1",
+    "fieldSnapshotRevision": 4,
+    "masterCasementLayout": "PHOTO_DOUBLE_OUTWARD_PENDING_DIMENSIONS",
+    "basisComparisons": [
+      {
+        "id": "master-bay-span",
+        "roomId": "room:master_bedroom",
+        "label": "主卧窗洞图纸标注与旧模型可视净跨",
+        "drawingMm": 3300,
+        "drawingBasis": "DXF 尺寸 #235F6 与 A01 窗线 #29159–2915C、栏杆线 #28F1A/B 同端：x=7480，y=9561→12861。",
+        "modelMm": 2600,
+        "modelBasis": "旧视图沿 y 加 600 / 100 两块按照片估计的代理体后可视净跨，不能当作墙垛实测。",
+        "fieldMm": null,
+        "source": "平面图A-01 B02.dxf #235F6；旧 06c_sliding_windows.js；实拍 033745 / 033826。",
+        "note": "旧手写量房另记窗台内总长 3285、进深 820（业主确认口径，原端点未复尺）。3300 与 2600 非同口径，700 不能当作施工偏差，不得据此改墙或订窗帘。"
+      },
+      {
+        "id": "bedroom1-bay-span",
+        "roomId": "room:bedroom1",
+        "label": "次卧1原建筑图示洞宽",
+        "drawingMm": 2300,
+        "drawingBasis": "DXF 尺寸 #235F4 与 A01 窗线 #290F2–290F5 同端：x=7480，y=7161→9461。",
+        "modelMm": null,
+        "modelBasis": "",
+        "fieldMm": null,
+        "source": "平面图A-01 B02.dxf #235F4；实拍 033611。",
+        "note": "洞宽与 F26 台沿至框的 820/840 属不同方向；2300 不替代实际净宽。"
+      }
+    ],
+    "rows": [
+      {
+        "roomId": "room:landscape_balcony",
+        "openingId": "opening:W_BALC_W",
+        "id": "F08_sill_h",
+        "label": "阳台大窗 · 下横档上沿",
+        "fieldMm": 963,
+        "modelMm": 963,
+        "note": "旧模型 1017；四个开启格下移 54。固定大玻璃及北侧小窗不套用。"
+      },
+      {
+        "roomId": "room:landscape_balcony",
+        "openingId": "opening:W_BALC_W",
+        "id": "F08_stone_h",
+        "label": "阳台大窗 · 石材上沿",
+        "fieldMm": 70,
+        "modelMm": 70,
+        "note": "自完成地砖量；不作窗横档标高。"
+      },
+      {
+        "roomId": "room:landscape_balcony",
+        "openingId": "opening:W_BALC_W",
+        "id": "F08_rail_h",
+        "label": "景观阳台 · 护栏顶",
+        "fieldMm": 1182,
+        "modelMm": 1182,
+        "note": "与窗框、石材和帘盒分别核对。"
+      },
+      {
+        "roomId": "room:bedroom1",
+        "openingId": "opening:BW_BED1",
+        "id": "F26_sill_h",
+        "label": "次卧1 · 窗台面",
+        "fieldMm": 600,
+        "modelMm": 600,
+        "note": "台面至内顶净高 1684，地板至内顶 2284；不外推主卧。"
+      },
+      {
+        "roomId": "room:bedroom1",
+        "openingId": "opening:BW_BED1",
+        "id": "F26_bay_d",
+        "label": "次卧1 · 台沿至框内侧",
+        "fieldMm": 820,
+        "modelMm": 840,
+        "note": "模型台尖 x7452 → 内框8292；780是基座。老表箭头 x7480→8300 未锁定实际台尖与内框。820 是历史记录，先拍清原端点，再比较或改石材。"
+      },
+      {
+        "roomId": "room:bedroom1",
+        "openingId": "opening:BW_BED1",
+        "id": "F26_rail_abs_h",
+        "label": "次卧1 · 护栏顶",
+        "fieldMm": 1515,
+        "modelMm": 1515,
+        "note": "台面上 915；勿将栏顶作为窗横档高度。"
+      },
+      {
+        "roomId": "room:bedroom1",
+        "openingId": "opening:BW_BED1",
+        "id": "F26_frame_head_h",
+        "label": "次卧1 · 上框下缘",
+        "fieldMm": null,
+        "modelMm": 2244,
+        "note": "外框顶 2284、内洞参考 2220，不作铝框下缘实测。"
+      },
+      {
+        "roomId": "room:master_bedroom",
+        "openingId": "opening:BW_MASTER",
+        "id": "F32_sill_h",
+        "label": "主卧 · 窗台面",
+        "fieldMm": null,
+        "modelMm": 600,
+        "note": "主卧独立复尺，不套次卧1台高。"
+      },
+      {
+        "roomId": "room:master_bedroom",
+        "openingId": "opening:BW_MASTER",
+        "id": "F32_bay_d",
+        "label": "主卧 · 台沿至框内侧",
+        "fieldMm": null,
+        "modelMm": 840,
+        "note": "模型 x7452 至 8292；石材挑沿与窗框定位待量。"
+      },
+      {
+        "roomId": "room:master_bedroom",
+        "openingId": "opening:BW_MASTER",
+        "id": "F32_frame_head_h",
+        "label": "主卧 · 上框下缘",
+        "fieldMm": null,
+        "modelMm": 2244,
+        "note": "与内顶、帘槽分开测，不能套次卧1标高。"
+      },
+      {
+        "roomId": "room:master_bedroom",
+        "openingId": "opening:BW_MASTER",
+        "id": "F32_rail_abs_h",
+        "label": "主卧 · 护栏顶",
+        "fieldMm": null,
+        "modelMm": 1515,
+        "note": "高度及下杆净空均待量，不能据此下单坐垫。"
+      },
+      {
+        "roomId": "room:master_bedroom",
+        "openingId": "opening:BW_MASTER",
+        "id": "F32_open_w",
+        "label": "主卧 · 两端开启格净宽",
+        "fieldMm": null,
+        "modelMm": 454,
+        "note": "实拍为两端外开、中间固定。保留两端墙垛，分格和角度仅示意，两扇分别复尺。"
+      }
+    ]
+  },
+  "fullHardShell": {
+    "file": "full_hard_shell.glb",
+    "bytes": 6796448,
+    "sha256": "d9bd4b88b6c8b6db22d419db494485469dc76dc55710af28d5c172f6d1117806",
+    "rawMeshes": 2322,
+    "mergedMeshes": 307,
+    "rawTriangles": 40150,
+    "mergedTriangles": 40150,
+    "triangleDelta": 0
+  },
+  "extractedItems": {
+    "balc_dehumidifier": {
+      "slug": "balc_dehumidifier",
+      "mountType": "floor",
+      "groundMinYMm": -0.0,
+      "originMm": [
+        -570,
+        190,
+        0
+      ],
+      "defaultRotDeg": 90,
+      "worldBboxMm": [
+        -700,
+        60,
+        -440,
+        320,
+        -0.0,
+        552
+      ],
+      "localBboxMm": [
+        -130,
+        -130,
+        130,
+        130,
+        -0.0,
+        552
+      ],
+      "origMeshes": 2,
+      "mergedMeshes": 2,
+      "triangles": 268,
+      "expectedPoseZMm": 2,
+      "file": "items/balc_dehumidifier.glb",
+      "bytes": 27936,
+      "sha256": "21013a36a3ff65f6e9c3dc2fdd1769ed86fc4705d868907570223b838d292fec",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "balc_f07_chair": {
+      "slug": "balc_f07_chair",
+      "mountType": "floor",
+      "groundMinYMm": 0.0,
+      "originMm": [
+        -840,
+        5000,
+        0
+      ],
+      "defaultRotDeg": 90,
+      "worldBboxMm": [
+        -1126.4,
+        4706.8,
+        -553.6,
+        5266.8,
+        0,
+        802.6
+      ],
+      "localBboxMm": [
+        -293.2,
+        -286.4,
+        266.8,
+        286.4,
+        0,
+        802.6
+      ],
+      "origMeshes": 8,
+      "mergedMeshes": 3,
+      "triangles": 1476,
+      "expectedPoseZMm": 2,
+      "file": "items/balc_f07_chair.glb",
+      "bytes": 419632,
+      "sha256": "2e93817e3e65d18407b8001008881abdf0a19bf4714d5037c760b2f6256409ed",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "balc_f07_lamp": {
+      "slug": "balc_f07_lamp",
+      "mountType": "floor",
+      "groundMinYMm": 0.0,
+      "originMm": [
+        -1150,
+        6020,
+        0
+      ],
+      "defaultRotDeg": 0,
+      "worldBboxMm": [
+        -1293.5,
+        5875,
+        -1006.5,
+        6165,
+        0,
+        1575
+      ],
+      "localBboxMm": [
+        -143.5,
+        -145,
+        143.5,
+        145,
+        0,
+        1575
+      ],
+      "origMeshes": 4,
+      "mergedMeshes": 3,
+      "triangles": 212,
+      "expectedPoseZMm": 2,
+      "file": "items/balc_f07_lamp.glb",
+      "bytes": 23656,
+      "sha256": "2b95112280c449b1188eef226aa1abd64191d9a868430855b6de0962b694b7d4",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "balc_f07_table": {
+      "slug": "balc_f07_table",
+      "mountType": "floor",
+      "groundMinYMm": 0.0,
+      "originMm": [
+        -860,
+        5620,
+        0
+      ],
+      "defaultRotDeg": 0,
+      "worldBboxMm": [
+        -1110,
+        5370,
+        -610,
+        5870,
+        0,
+        588
+      ],
+      "localBboxMm": [
+        -250,
+        -250,
+        250,
+        250,
+        0,
+        588
+      ],
+      "origMeshes": 5,
+      "mergedMeshes": 3,
+      "triangles": 368,
+      "expectedPoseZMm": 2,
+      "file": "items/balc_f07_table.glb",
+      "bytes": 220932,
+      "sha256": "68d720dd95f38a5543c76de3ec59a521b1cdc958740ce821bddb1f815fc2fae0",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "balc_robot_vac": {
+      "slug": "balc_robot_vac",
+      "mountType": "floor",
+      "groundMinYMm": 0.0,
+      "originMm": [
+        -295,
+        190,
+        0
+      ],
+      "defaultRotDeg": 90,
+      "worldBboxMm": [
+        -458.3,
+        25,
+        -131.7,
+        355,
+        0,
+        260
+      ],
+      "localBboxMm": [
+        -165,
+        -163.3,
+        165,
+        163.3,
+        0,
+        260
+      ],
+      "origMeshes": 2,
+      "mergedMeshes": 1,
+      "triangles": 100,
+      "expectedPoseZMm": 2,
+      "file": "items/balc_robot_vac.glb",
+      "bytes": 10836,
+      "sha256": "8cb963f7fd98bd5ff8da76d8d6fba0e52aac68efab969367f0e21c3e33687efa",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "bath_guest_props_and_cab": {
+      "slug": "bath_guest_props_and_cab",
+      "mountType": "wall",
+      "groundMinYMm": 3.0,
+      "originMm": [
+        6020,
+        4858,
+        0
+      ],
+      "defaultRotDeg": 90,
+      "worldBboxMm": [
+        4445,
+        4766,
+        7180,
+        6550,
+        3,
+        2280
+      ],
+      "localBboxMm": [
+        -92,
+        -1160,
+        1692,
+        1575,
+        3,
+        2280
+      ],
+      "origMeshes": 26,
+      "mergedMeshes": 14,
+      "triangles": 940,
+      "expectedPoseZMm": 0,
+      "file": "items/bath_guest_props_and_cab.glb",
+      "bytes": 1345884,
+      "sha256": "b430f2352b4274466cfc557a8e3a06e94ed611bc5f56cb60c93d6fd775cf9467",
+      "worldMinZMm": 3.0,
+      "groundingStatus": "OK"
+    },
+    "bath_master_props_and_cab": {
+      "slug": "bath_master_props_and_cab",
+      "mountType": "wall",
+      "groundMinYMm": 3.0,
+      "originMm": [
+        1640,
+        13462,
+        0
+      ],
+      "defaultRotDeg": 270,
+      "worldBboxMm": [
+        1180,
+        11870,
+        2696,
+        13555,
+        3,
+        2280
+      ],
+      "localBboxMm": [
+        -93,
+        -460,
+        1592,
+        1056,
+        3,
+        2280
+      ],
+      "origMeshes": 26,
+      "mergedMeshes": 14,
+      "triangles": 940,
+      "expectedPoseZMm": 0,
+      "file": "items/bath_master_props_and_cab.glb",
+      "bytes": 1345936,
+      "sha256": "6651d847b23aee8eef8f198c230ec4f9a14536cea372ad9fada885e5ae27de5f",
+      "worldMinZMm": 3.0,
+      "groundingStatus": "OK"
+    },
+    "bed1_bay_and_panel": {
+      "slug": "bed1_bay_and_panel",
+      "mountType": "bay_sill",
+      "groundMinYMm": 45.0,
+      "originMm": [
+        6430,
+        9450,
+        0
+      ],
+      "defaultRotDeg": 270,
+      "worldBboxMm": [
+        4980,
+        7172,
+        8100,
+        9461,
+        45,
+        2375
+      ],
+      "localBboxMm": [
+        -11,
+        -1450,
+        2278,
+        1670,
+        45,
+        2375
+      ],
+      "origMeshes": 37,
+      "mergedMeshes": 16,
+      "triangles": 4464,
+      "expectedPoseZMm": 0,
+      "file": "items/bed1_bay_and_panel.glb",
+      "bytes": 1085884,
+      "sha256": "bda16ed3a93fe55d10aa736b510598941a3af50444202a06c8cbf22c5fcac217",
+      "worldMinZMm": 45.0,
+      "groundingStatus": "OK"
+    },
+    "bed1_c05b_console": {
+      "slug": "bed1_c05b_console",
+      "mountType": "floor",
+      "groundMinYMm": 0.0,
+      "originMm": [
+        4595,
+        7922,
+        0
+      ],
+      "defaultRotDeg": 0,
+      "worldBboxMm": [
+        4385,
+        7775,
+        4805,
+        8070,
+        0,
+        1063.3
+      ],
+      "localBboxMm": [
+        -210,
+        -147,
+        210,
+        148,
+        0,
+        1063.3
+      ],
+      "origMeshes": 13,
+      "mergedMeshes": 5,
+      "triangles": 1120,
+      "expectedPoseZMm": 2,
+      "file": "items/bed1_c05b_console.glb",
+      "bytes": 299636,
+      "sha256": "e4eb4401669246ae5329f9901f4816ac8ef32634b0a5956944a320ff536ce445",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "bed1_f12_bed": {
+      "slug": "bed1_f12_bed",
+      "mountType": "floor",
+      "groundMinYMm": 0.0,
+      "originMm": [
+        6430,
+        8430,
+        0
+      ],
+      "defaultRotDeg": 270,
+      "worldBboxMm": [
+        5650,
+        7420,
+        7210,
+        9440,
+        0,
+        1040
+      ],
+      "localBboxMm": [
+        -1010,
+        -780,
+        1010,
+        780,
+        0,
+        1040
+      ],
+      "origMeshes": 24,
+      "mergedMeshes": 8,
+      "triangles": 14184,
+      "expectedPoseZMm": 2,
+      "file": "items/bed1_f12_bed.glb",
+      "bytes": 2158836,
+      "sha256": "3190525ba78d6e5a5fe94d385ee1f8fef766dd78dca9fef459bd19134e40a766",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "bed1_f12_nightstand_e": {
+      "slug": "bed1_f12_nightstand_e",
+      "mountType": "floor",
+      "groundMinYMm": -0.0,
+      "originMm": [
+        7315,
+        9240,
+        0
+      ],
+      "defaultRotDeg": 270,
+      "worldBboxMm": [
+        7190,
+        9036,
+        7440,
+        9440,
+        -0.0,
+        644.8
+      ],
+      "localBboxMm": [
+        -200,
+        -125,
+        204,
+        125,
+        -0.0,
+        644.8
+      ],
+      "origMeshes": 16,
+      "mergedMeshes": 6,
+      "triangles": 1188,
+      "expectedPoseZMm": 2,
+      "file": "items/bed1_f12_nightstand_e.glb",
+      "bytes": 302932,
+      "sha256": "4532ff38f387415d30b56a2e677d4843efe12469d71d67b1f5dc14eecd252b06",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "bed1_f12_nightstand_w": {
+      "slug": "bed1_f12_nightstand_w",
+      "mountType": "floor",
+      "groundMinYMm": -0.0,
+      "originMm": [
+        5390,
+        9240,
+        0
+      ],
+      "defaultRotDeg": 270,
+      "worldBboxMm": [
+        5160,
+        9036,
+        5620,
+        9440,
+        -0.0,
+        860
+      ],
+      "localBboxMm": [
+        -200,
+        -230,
+        204,
+        230,
+        -0.0,
+        860
+      ],
+      "origMeshes": 13,
+      "mergedMeshes": 7,
+      "triangles": 1200,
+      "expectedPoseZMm": 2,
+      "file": "items/bed1_f12_nightstand_w.glb",
+      "bytes": 611208,
+      "sha256": "43c6d7f3926c7595d4f3d82a1386af32a190bcf6176aad15255cc735acb2bf82",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "bed1_f12_rug": {
+      "slug": "bed1_f12_rug",
+      "mountType": "rug",
+      "groundMinYMm": 5.0,
+      "originMm": [
+        6290,
+        8070,
+        0
+      ],
+      "defaultRotDeg": 0,
+      "worldBboxMm": [
+        5180,
+        7180,
+        7400,
+        8960,
+        5,
+        14
+      ],
+      "localBboxMm": [
+        -1110,
+        -890,
+        1110,
+        890,
+        5,
+        14
+      ],
+      "origMeshes": 2,
+      "mergedMeshes": 2,
+      "triangles": 2816,
+      "expectedPoseZMm": 0,
+      "file": "items/bed1_f12_rug.glb",
+      "bytes": 447544,
+      "sha256": "08b4c9d71137fe00f3a0bd3a8705ac290d1cad5f5a6a153c5372c5a59c55a267",
+      "worldMinZMm": 5.0,
+      "groundingStatus": "OK"
+    },
+    "bed2_c06b_console": {
+      "slug": "bed2_c06b_console",
+      "mountType": "floor",
+      "groundMinYMm": 0.0,
+      "originMm": [
+        2768,
+        8328,
+        0
+      ],
+      "defaultRotDeg": 180,
+      "worldBboxMm": [
+        2560,
+        8206,
+        2975,
+        8450,
+        0,
+        920
+      ],
+      "localBboxMm": [
+        -207,
+        -122,
+        208,
+        122,
+        0,
+        920
+      ],
+      "origMeshes": 13,
+      "mergedMeshes": 6,
+      "triangles": 768,
+      "expectedPoseZMm": 2,
+      "file": "items/bed2_c06b_console.glb",
+      "bytes": 262428,
+      "sha256": "d8b0f90ed9897f5a7881745b7436d0833180e104bf36311a704ec0af60099308",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "bed2_curtain_and_bridge": {
+      "slug": "bed2_curtain_and_bridge",
+      "mountType": "wall",
+      "groundMinYMm": 620.0,
+      "originMm": [
+        950,
+        6906,
+        0
+      ],
+      "defaultRotDeg": 90,
+      "worldBboxMm": [
+        105.6,
+        6766,
+        1680,
+        9458,
+        620,
+        2370
+      ],
+      "localBboxMm": [
+        -140,
+        -730,
+        2552,
+        844.4,
+        620,
+        2370
+      ],
+      "origMeshes": 16,
+      "mergedMeshes": 10,
+      "triangles": 2064,
+      "expectedPoseZMm": 0,
+      "file": "items/bed2_curtain_and_bridge.glb",
+      "bytes": 514948,
+      "sha256": "83186e6844ccd564830460fa6f32bf3ac5a58a94aa2b71f1e36976c11686a666",
+      "worldMinZMm": 620.0,
+      "groundingStatus": "OK"
+    },
+    "bed2_f13_bed": {
+      "slug": "bed2_f13_bed",
+      "mountType": "floor",
+      "groundMinYMm": -0.0,
+      "originMm": [
+        930,
+        8430,
+        0
+      ],
+      "defaultRotDeg": 270,
+      "worldBboxMm": [
+        150,
+        7420,
+        1710,
+        9440,
+        -0.0,
+        1020
+      ],
+      "localBboxMm": [
+        -1010,
+        -780,
+        1010,
+        780,
+        -0.0,
+        1020
+      ],
+      "origMeshes": 24,
+      "mergedMeshes": 8,
+      "triangles": 14184,
+      "expectedPoseZMm": 2,
+      "file": "items/bed2_f13_bed.glb",
+      "bytes": 2410192,
+      "sha256": "54e4c3b3af1d0c91c16b2213cd4bde7fc9a34950f5d5d19fe17f21dff0ccfd40",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "bed2_f13_nightstand": {
+      "slug": "bed2_f13_nightstand",
+      "mountType": "floor",
+      "groundMinYMm": -0.0,
+      "originMm": [
+        1910,
+        9240,
+        0
+      ],
+      "defaultRotDeg": 270,
+      "worldBboxMm": [
+        1710,
+        9036,
+        2110,
+        9440,
+        -0.0,
+        850
+      ],
+      "localBboxMm": [
+        -200,
+        -200,
+        204,
+        200,
+        -0.0,
+        850
+      ],
+      "origMeshes": 13,
+      "mergedMeshes": 7,
+      "triangles": 1072,
+      "expectedPoseZMm": 2,
+      "file": "items/bed2_f13_nightstand.glb",
+      "bytes": 598904,
+      "sha256": "83dd26e169096fc80d3ce8acd6d0795e46c88f2a731f5270df90afe60bfebd0f",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "bed2_f13_rug": {
+      "slug": "bed2_f13_rug",
+      "mountType": "rug",
+      "groundMinYMm": 5.0,
+      "originMm": [
+        1150,
+        8070,
+        0
+      ],
+      "defaultRotDeg": 0,
+      "worldBboxMm": [
+        180,
+        7180,
+        2120,
+        8960,
+        5,
+        14
+      ],
+      "localBboxMm": [
+        -970,
+        -890,
+        970,
+        890,
+        5,
+        14
+      ],
+      "origMeshes": 2,
+      "mergedMeshes": 2,
+      "triangles": 2816,
+      "expectedPoseZMm": 0,
+      "file": "items/bed2_f13_rug.glb",
+      "bytes": 447540,
+      "sha256": "5727cb6c0dbc3f0e6a46a40cf15d1792199903f9fad3da8ff1fc029b7f893249",
+      "worldMinZMm": 5.0,
+      "groundingStatus": "OK"
+    },
+    "desk_workstation_props": {
+      "slug": "desk_workstation_props",
+      "mountType": "tabletop",
+      "groundMinYMm": 0.0,
+      "originMm": [
+        6600,
+        9886,
+        750
+      ],
+      "defaultRotDeg": 90,
+      "worldBboxMm": [
+        5835,
+        9596,
+        7290,
+        10166,
+        750,
+        1250
+      ],
+      "localBboxMm": [
+        -290,
+        -690,
+        280,
+        765,
+        0,
+        500
+      ],
+      "origMeshes": 16,
+      "mergedMeshes": 12,
+      "triangles": 1400,
+      "expectedPoseZMm": 750,
+      "file": "items/desk_workstation_props.glb",
+      "bytes": 972508,
+      "sha256": "31fdf526c8ad34ceddc73f0e3c1082c35e8276b24e9827334a8601f003bbf426",
+      "worldMinZMm": 750.0,
+      "groundingStatus": "OK"
+    },
+    "dining_c02_niche_props": {
+      "slug": "dining_c02_niche_props",
+      "mountType": "tabletop",
+      "groundMinYMm": 4.0,
+      "originMm": [
+        2340,
+        172,
+        900
+      ],
+      "defaultRotDeg": 90,
+      "worldBboxMm": [
+        1460,
+        -13,
+        3220,
+        329,
+        904,
+        1274
+      ],
+      "localBboxMm": [
+        -185,
+        -880,
+        157,
+        880,
+        4,
+        374
+      ],
+      "origMeshes": 12,
+      "mergedMeshes": 7,
+      "triangles": 616,
+      "expectedPoseZMm": 900,
+      "file": "items/dining_c02_niche_props.glb",
+      "bytes": 261772,
+      "sha256": "15321cbad5a6124585f13a8aa8a49caa0a4832af1ab9bc32cf4d4991148f28fb",
+      "worldMinZMm": 904.0,
+      "groundingStatus": "OK"
+    },
+    "dining_chair_wishbone": {
+      "slug": "dining_chair_wishbone",
+      "mountType": "floor",
+      "groundMinYMm": 0.0,
+      "originMm": [
+        2000,
+        1130,
+        0
+      ],
+      "defaultRotDeg": 90,
+      "worldBboxMm": [
+        1749.9,
+        884,
+        2250.1,
+        1358.9,
+        -0.6,
+        793
+      ],
+      "localBboxMm": [
+        -246,
+        -250.1,
+        228.9,
+        250.1,
+        0,
+        793.2
+      ],
+      "origMeshes": 8,
+      "mergedMeshes": 2,
+      "triangles": 988,
+      "expectedPoseZMm": 2,
+      "file": "items/dining_chair_wishbone.glb",
+      "bytes": 319024,
+      "sha256": "b55245fa8c6513e0b56e6b3e1568772fb1fbe4ef9bca267808df2c68ca17b73e",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "dining_f01_table": {
+      "slug": "dining_f01_table",
+      "mountType": "floor",
+      "groundMinYMm": -0.0,
+      "originMm": [
+        2350,
+        1655,
+        0
+      ],
+      "defaultRotDeg": 90,
+      "worldBboxMm": [
+        1550,
+        1230,
+        3150,
+        2080,
+        -0.0,
+        997.7
+      ],
+      "localBboxMm": [
+        -425,
+        -800,
+        425,
+        800,
+        -0.0,
+        997.7
+      ],
+      "origMeshes": 22,
+      "mergedMeshes": 6,
+      "triangles": 3884,
+      "expectedPoseZMm": 2,
+      "file": "items/dining_f01_table.glb",
+      "bytes": 619248,
+      "sha256": "279ef9a2dd52e549058e82dd91a69f912a737376b9c18deb1d630c7e80a47627",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "dining_pendant": {
+      "slug": "dining_pendant",
+      "mountType": "ceiling",
+      "groundMinYMm": 1976.0,
+      "originMm": [
+        2350,
+        1655,
+        0
+      ],
+      "defaultRotDeg": 90,
+      "worldBboxMm": [
+        1910,
+        1603,
+        2790,
+        1707,
+        1976,
+        2695
+      ],
+      "localBboxMm": [
+        -52,
+        -440,
+        52,
+        440,
+        1976,
+        2695
+      ],
+      "origMeshes": 4,
+      "mergedMeshes": 3,
+      "triangles": 488,
+      "expectedPoseZMm": 0,
+      "file": "items/dining_pendant.glb",
+      "bytes": 232560,
+      "sha256": "5375ffe0733b1682ef73cd4344853cdae9457b1cc842f9ee476e426a2d2b02e9",
+      "worldMinZMm": 1976.0,
+      "groundingStatus": "OK"
+    },
+    "ergo_task_chair": {
+      "slug": "ergo_task_chair",
+      "mountType": "floor",
+      "groundMinYMm": 0.0,
+      "originMm": [
+        6600,
+        10540,
+        0
+      ],
+      "defaultRotDeg": 270,
+      "worldBboxMm": [
+        6319,
+        10271,
+        6881,
+        10846.1,
+        0.6,
+        1202
+      ],
+      "localBboxMm": [
+        -306.1,
+        -281,
+        269,
+        281,
+        0,
+        1201.4
+      ],
+      "origMeshes": 27,
+      "mergedMeshes": 3,
+      "triangles": 1324,
+      "expectedPoseZMm": 2,
+      "file": "items/ergo_task_chair.glb",
+      "bytes": 130176,
+      "sha256": "7a7ad426388db3b3cde620b851f5dd4ac94cfea22283f93dc9235e937282872f",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "foyer_c01a_props": {
+      "slug": "foyer_c01a_props",
+      "mountType": "wall",
+      "groundMinYMm": 4.0,
+      "originMm": [
+        4950,
+        1730,
+        0
+      ],
+      "defaultRotDeg": 270,
+      "worldBboxMm": [
+        4480,
+        1604.9,
+        5420,
+        1860,
+        4,
+        1152
+      ],
+      "localBboxMm": [
+        -130,
+        -470,
+        125.1,
+        470,
+        4,
+        1152
+      ],
+      "origMeshes": 10,
+      "mergedMeshes": 7,
+      "triangles": 704,
+      "expectedPoseZMm": 0,
+      "file": "items/foyer_c01a_props.glb",
+      "bytes": 849172,
+      "sha256": "6eef2df2bfd2a47d533e72eeee6db5fb28169c86211e30983fb2733551fb2250",
+      "worldMinZMm": 4.0,
+      "groundingStatus": "OK"
+    },
+    "foyer_c01b_bench_screen": {
+      "slug": "foyer_c01b_bench_screen",
+      "mountType": "floor",
+      "groundMinYMm": -0.0,
+      "originMm": [
+        3730,
+        141,
+        0
+      ],
+      "defaultRotDeg": 90,
+      "worldBboxMm": [
+        3440,
+        -39,
+        4020,
+        328,
+        -0.0,
+        2371
+      ],
+      "localBboxMm": [
+        -180,
+        -290,
+        187,
+        290,
+        -0.0,
+        2371
+      ],
+      "origMeshes": 17,
+      "mergedMeshes": 6,
+      "triangles": 2604,
+      "expectedPoseZMm": 2,
+      "file": "items/foyer_c01b_bench_screen.glb",
+      "bytes": 478132,
+      "sha256": "4b931c409d51bdb1e6e61ab8ffe1ea877bb89bb63bd601cbf0d1d14df4f0970f",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "foyer_c01c_mirror": {
+      "slug": "foyer_c01c_mirror",
+      "mountType": "wall",
+      "groundMinYMm": 280.0,
+      "originMm": [
+        5645,
+        1255,
+        0
+      ],
+      "defaultRotDeg": 180,
+      "worldBboxMm": [
+        5621,
+        990,
+        5676,
+        1520,
+        280,
+        2100
+      ],
+      "localBboxMm": [
+        -31,
+        -265,
+        24,
+        265,
+        280,
+        2100
+      ],
+      "origMeshes": 7,
+      "mergedMeshes": 3,
+      "triangles": 228,
+      "expectedPoseZMm": 0,
+      "file": "items/foyer_c01c_mirror.glb",
+      "bytes": 207628,
+      "sha256": "0468d5fce6865d170b0dc8ea7407cb7a73834575c243783334130c1ed3f0ce9c",
+      "worldMinZMm": 280.0,
+      "groundingStatus": "OK"
+    },
+    "kitchen_c07_overheads": {
+      "slug": "kitchen_c07_overheads",
+      "mountType": "wall",
+      "groundMinYMm": 1568.0,
+      "originMm": [
+        5752,
+        2415,
+        0
+      ],
+      "defaultRotDeg": 90,
+      "worldBboxMm": [
+        4384,
+        2115,
+        7120,
+        2715,
+        1568,
+        2360
+      ],
+      "localBboxMm": [
+        -300,
+        -1368,
+        300,
+        1368,
+        1568,
+        2360
+      ],
+      "origMeshes": 16,
+      "mergedMeshes": 4,
+      "triangles": 192,
+      "expectedPoseZMm": 0,
+      "file": "items/kitchen_c07_overheads.glb",
+      "bytes": 22764,
+      "sha256": "c9180fd3f61712998c60edcdbdf8106a207806f2355969bcef181e49685a44c3",
+      "worldMinZMm": 1568.0,
+      "groundingStatus": "OK"
+    },
+    "kitchen_counter_props": {
+      "slug": "kitchen_counter_props",
+      "mountType": "tabletop",
+      "groundMinYMm": 0.0,
+      "originMm": [
+        6100,
+        2590,
+        855
+      ],
+      "defaultRotDeg": 90,
+      "worldBboxMm": [
+        5740,
+        2440,
+        6460,
+        2740,
+        855,
+        1072
+      ],
+      "localBboxMm": [
+        -150,
+        -360,
+        150,
+        360,
+        0,
+        217
+      ],
+      "origMeshes": 3,
+      "mergedMeshes": 3,
+      "triangles": 392,
+      "expectedPoseZMm": 855,
+      "file": "items/kitchen_counter_props.glb",
+      "bytes": 236396,
+      "sha256": "0a0e6b81a56b9313c0aecaf170a29cf5c71205c5919394eb5325d75e3d632811",
+      "worldMinZMm": 855.0,
+      "groundingStatus": "OK"
+    },
+    "kitchen_f08_fridge": {
+      "slug": "kitchen_f08_fridge",
+      "mountType": "floor",
+      "groundMinYMm": 0.0,
+      "originMm": [
+        4867,
+        2461,
+        0
+      ],
+      "defaultRotDeg": 90,
+      "worldBboxMm": [
+        4452,
+        2161,
+        5282,
+        2763,
+        0,
+        1900
+      ],
+      "localBboxMm": [
+        -300,
+        -415,
+        302,
+        415,
+        0,
+        1900
+      ],
+      "origMeshes": 9,
+      "mergedMeshes": 4,
+      "triangles": 108,
+      "expectedPoseZMm": 2,
+      "file": "items/kitchen_f08_fridge.glb",
+      "bytes": 14644,
+      "sha256": "b22488cb2fe112e2b72e889e9a62119e2cc6ae54c729eb11695e16b70c115bf4",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "living_f03_sofa": {
+      "slug": "living_f03_sofa",
+      "mountType": "floor",
+      "groundMinYMm": -0.0,
+      "originMm": [
+        1970,
+        3925,
+        0
+      ],
+      "defaultRotDeg": 90,
+      "worldBboxMm": [
+        810,
+        3450,
+        3120,
+        4400,
+        -0.0,
+        812
+      ],
+      "localBboxMm": [
+        -475,
+        -1150,
+        475,
+        1160,
+        -0.0,
+        812
+      ],
+      "origMeshes": 20,
+      "mergedMeshes": 7,
+      "triangles": 9532,
+      "expectedPoseZMm": 2,
+      "file": "items/living_f03_sofa.glb",
+      "bytes": 1897960,
+      "sha256": "087f226a5b9e12d1c827e0f3523efddd2ef2d74167877e0b1592e99ccd81f41f",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "living_f04_coffee_table": {
+      "slug": "living_f04_coffee_table",
+      "mountType": "floor",
+      "groundMinYMm": 0.0,
+      "originMm": [
+        2030,
+        5080,
+        0
+      ],
+      "defaultRotDeg": 90,
+      "worldBboxMm": [
+        1480,
+        4820,
+        2580,
+        5340,
+        0,
+        509
+      ],
+      "localBboxMm": [
+        -260,
+        -550,
+        260,
+        550,
+        0,
+        509
+      ],
+      "origMeshes": 13,
+      "mergedMeshes": 8,
+      "triangles": 1368,
+      "expectedPoseZMm": 2,
+      "file": "items/living_f04_coffee_table.glb",
+      "bytes": 628304,
+      "sha256": "0b186fe921dccfbd0eb1b7920d60279c4f563f6159f4fbf6f1771ab7afd8af62",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "living_f04_rug": {
+      "slug": "living_f04_rug",
+      "mountType": "rug",
+      "groundMinYMm": 5.0,
+      "originMm": [
+        1980,
+        4850,
+        0
+      ],
+      "defaultRotDeg": 90,
+      "worldBboxMm": [
+        680,
+        3900,
+        3280,
+        5800,
+        5,
+        14
+      ],
+      "localBboxMm": [
+        -950,
+        -1300,
+        950,
+        1300,
+        5,
+        14
+      ],
+      "origMeshes": 2,
+      "mergedMeshes": 2,
+      "triangles": 2816,
+      "expectedPoseZMm": 0,
+      "file": "items/living_f04_rug.glb",
+      "bytes": 447552,
+      "sha256": "7b30074a21f7aac302a4a0870be2de598979f237ba69e6e9108727cbdb25a3c2",
+      "worldMinZMm": 5.0,
+      "groundingStatus": "OK"
+    },
+    "living_f05_lounge_chair": {
+      "slug": "living_f05_lounge_chair",
+      "mountType": "floor",
+      "groundMinYMm": 0.0,
+      "originMm": [
+        740,
+        5310,
+        0
+      ],
+      "defaultRotDeg": 90,
+      "worldBboxMm": [
+        434.6,
+        4997.2,
+        1045.4,
+        5595.2,
+        0,
+        796.7
+      ],
+      "localBboxMm": [
+        -312.8,
+        -305.4,
+        285.2,
+        305.4,
+        0,
+        796.7
+      ],
+      "origMeshes": 8,
+      "mergedMeshes": 2,
+      "triangles": 1476,
+      "expectedPoseZMm": 2,
+      "file": "items/living_f05_lounge_chair.glb",
+      "bytes": 612904,
+      "sha256": "50f5f9c9f51b40c6884d2379d52c32956850997799228b4f21716f23773b24cb",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "living_f05_side_table": {
+      "slug": "living_f05_side_table",
+      "mountType": "floor",
+      "groundMinYMm": -0.0,
+      "originMm": [
+        610,
+        3920,
+        0
+      ],
+      "defaultRotDeg": 0,
+      "worldBboxMm": [
+        401.5,
+        3710,
+        818.5,
+        4130,
+        -0.0,
+        560
+      ],
+      "localBboxMm": [
+        -208.5,
+        -210,
+        208.5,
+        210,
+        -0.0,
+        560
+      ],
+      "origMeshes": 3,
+      "mergedMeshes": 1,
+      "triangles": 240,
+      "expectedPoseZMm": 2,
+      "file": "items/living_f05_side_table.glb",
+      "bytes": 219784,
+      "sha256": "21b8fde570042531fc07c8231aae55901ad356a9fdce31cb5e8556be17b7c418",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "living_f06_tv_props": {
+      "slug": "living_f06_tv_props",
+      "mountType": "wall",
+      "groundMinYMm": 520.0,
+      "originMm": [
+        1850,
+        6378,
+        0
+      ],
+      "defaultRotDeg": 270,
+      "worldBboxMm": [
+        1023,
+        6360,
+        2707,
+        6558,
+        520,
+        1940
+      ],
+      "localBboxMm": [
+        -180,
+        -827,
+        18,
+        857,
+        520,
+        1940
+      ],
+      "origMeshes": 4,
+      "mergedMeshes": 3,
+      "triangles": 476,
+      "expectedPoseZMm": 0,
+      "file": "items/living_f06_tv_props.glb",
+      "bytes": 273248,
+      "sha256": "01d1b3eef95fb87b493a30627ab0ec0637f7a958d076ed4550cc9133f283c4ea",
+      "worldMinZMm": 520.0,
+      "groundingStatus": "OK"
+    },
+    "master_bay_and_art": {
+      "slug": "master_bay_and_art",
+      "mountType": "bay_sill",
+      "groundMinYMm": 602.0,
+      "originMm": [
+        7800,
+        11200,
+        0
+      ],
+      "defaultRotDeg": 180,
+      "worldBboxMm": [
+        5440,
+        9590,
+        8100,
+        13557,
+        602,
+        2270
+      ],
+      "localBboxMm": [
+        -300,
+        -2357,
+        2360,
+        1610,
+        602,
+        2270
+      ],
+      "origMeshes": 19,
+      "mergedMeshes": 12,
+      "triangles": 5000,
+      "expectedPoseZMm": 0,
+      "file": "items/master_bay_and_art.glb",
+      "bytes": 1382780,
+      "sha256": "54a59452767d37dfc6f2a670d4d7b5a0de37d1c1bc57e1544662f16f661bf404",
+      "worldMinZMm": 602.0,
+      "groundingStatus": "OK"
+    },
+    "master_f11_bed": {
+      "slug": "master_f11_bed",
+      "mountType": "floor",
+      "groundMinYMm": -0.0,
+      "originMm": [
+        5980,
+        12510,
+        0
+      ],
+      "defaultRotDeg": 270,
+      "worldBboxMm": [
+        5050,
+        11480,
+        6910,
+        13540,
+        -0.0,
+        1050
+      ],
+      "localBboxMm": [
+        -1030,
+        -930,
+        1030,
+        930,
+        -0.0,
+        1050
+      ],
+      "origMeshes": 24,
+      "mergedMeshes": 8,
+      "triangles": 14776,
+      "expectedPoseZMm": 2,
+      "file": "items/master_f11_bed.glb",
+      "bytes": 2444904,
+      "sha256": "bb2729341283710ce226baadfb2fa500b1a9964c0946969dfc0ee3ef4b2649b5",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "master_f11_nightstand_n": {
+      "slug": "master_f11_nightstand_n",
+      "mountType": "floor",
+      "groundMinYMm": -0.0,
+      "originMm": [
+        4790,
+        13310,
+        0
+      ],
+      "defaultRotDeg": 270,
+      "worldBboxMm": [
+        4560,
+        13096,
+        5020,
+        13520,
+        -0.0,
+        860
+      ],
+      "localBboxMm": [
+        -210,
+        -230,
+        214,
+        230,
+        -0.0,
+        860
+      ],
+      "origMeshes": 13,
+      "mergedMeshes": 7,
+      "triangles": 1236,
+      "expectedPoseZMm": 2,
+      "file": "items/master_f11_nightstand_n.glb",
+      "bytes": 614672,
+      "sha256": "2706a6c402d05ab3ff40753a9d03f85f51e4dc562e83eee2735c9b9adee8377b",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "master_f11_nightstand_s": {
+      "slug": "master_f11_nightstand_s",
+      "mountType": "floor",
+      "groundMinYMm": -0.0,
+      "originMm": [
+        7160,
+        13310,
+        0
+      ],
+      "defaultRotDeg": 270,
+      "worldBboxMm": [
+        6930,
+        13096,
+        7390,
+        13520,
+        -0.0,
+        659.2
+      ],
+      "localBboxMm": [
+        -210,
+        -230,
+        214,
+        230,
+        -0.0,
+        659.2
+      ],
+      "origMeshes": 22,
+      "mergedMeshes": 10,
+      "triangles": 1504,
+      "expectedPoseZMm": 2,
+      "file": "items/master_f11_nightstand_s.glb",
+      "bytes": 337300,
+      "sha256": "ab2adbd435133555df13a1b56d7f3f9b64bb05a2ead47aec5d686f069c49a9d7",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "master_f11_rug": {
+      "slug": "master_f11_rug",
+      "mountType": "rug",
+      "groundMinYMm": 5.0,
+      "originMm": [
+        5970,
+        12100,
+        0
+      ],
+      "defaultRotDeg": 0,
+      "worldBboxMm": [
+        4620,
+        11120,
+        7320,
+        13080,
+        5,
+        14
+      ],
+      "localBboxMm": [
+        -1350,
+        -980,
+        1350,
+        980,
+        5,
+        14
+      ],
+      "origMeshes": 2,
+      "mergedMeshes": 2,
+      "triangles": 2816,
+      "expectedPoseZMm": 0,
+      "file": "items/master_f11_rug.glb",
+      "bytes": 447552,
+      "sha256": "fa37c46a0781f440d49f0b671cdca022f8c94ae04ce34d605da448e1d031614c",
+      "worldMinZMm": 5.0,
+      "groundingStatus": "OK"
+    },
+    "plant_tall_palm": {
+      "slug": "plant_tall_palm",
+      "mountType": "floor",
+      "groundMinYMm": 0.0,
+      "originMm": [
+        0,
+        0,
+        0
+      ],
+      "defaultRotDeg": 0,
+      "worldBboxMm": [
+        -261.8,
+        -264.7,
+        265.5,
+        263.2,
+        0,
+        1640.7
+      ],
+      "localBboxMm": [
+        -239.5,
+        -237.5,
+        235.8,
+        238.4,
+        0,
+        1640.7
+      ],
+      "origMeshes": 46,
+      "mergedMeshes": 4,
+      "triangles": 1812,
+      "expectedPoseZMm": 2,
+      "file": "items/plant_tall_palm.glb",
+      "bytes": 484564,
+      "sha256": "00346b69aa057679ac1a9501ff9a28cc36a4c634bba86ada9ed70c92d48ad09b",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "servbalc_c09_utility_cab": {
+      "slug": "servbalc_c09_utility_cab",
+      "mountType": "floor",
+      "groundMinYMm": 0.0,
+      "originMm": [
+        8890,
+        3050,
+        0
+      ],
+      "defaultRotDeg": 180,
+      "worldBboxMm": [
+        8620,
+        2760,
+        9160,
+        3340,
+        0,
+        2120
+      ],
+      "localBboxMm": [
+        -270,
+        -290,
+        270,
+        290,
+        0,
+        2120
+      ],
+      "origMeshes": 12,
+      "mergedMeshes": 4,
+      "triangles": 144,
+      "expectedPoseZMm": 2,
+      "file": "items/servbalc_c09_utility_cab.glb",
+      "bytes": 18136,
+      "sha256": "609e73aa225efcb9694f504a734a4037539f03daa68f908a771a20b33e3f7882",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "servbalc_drying_rack": {
+      "slug": "servbalc_drying_rack",
+      "mountType": "ceiling",
+      "groundMinYMm": 2210.0,
+      "originMm": [
+        8470,
+        3020,
+        0
+      ],
+      "defaultRotDeg": 0,
+      "worldBboxMm": [
+        7920,
+        2892,
+        9020,
+        3148,
+        2210,
+        2325
+      ],
+      "localBboxMm": [
+        -550,
+        -128,
+        550,
+        128,
+        2210,
+        2325
+      ],
+      "origMeshes": 3,
+      "mergedMeshes": 2,
+      "triangles": 36,
+      "expectedPoseZMm": 0,
+      "file": "items/servbalc_drying_rack.glb",
+      "bytes": 5700,
+      "sha256": "5911503a0235053d6f500f66f437383d58dd55d8b093e24890e90154c71dec33",
+      "worldMinZMm": 2210.0,
+      "groundingStatus": "OK"
+    },
+    "servbalc_f09_washer_dryer": {
+      "slug": "servbalc_f09_washer_dryer",
+      "mountType": "floor",
+      "groundMinYMm": 0.0,
+      "originMm": [
+        8850,
+        3670,
+        0
+      ],
+      "defaultRotDeg": 180,
+      "worldBboxMm": [
+        8519.5,
+        3360,
+        9160,
+        3980,
+        0,
+        1720
+      ],
+      "localBboxMm": [
+        -310,
+        -310,
+        330.5,
+        310,
+        0,
+        1720
+      ],
+      "origMeshes": 5,
+      "mergedMeshes": 3,
+      "triangles": 228,
+      "expectedPoseZMm": 2,
+      "file": "items/servbalc_f09_washer_dryer.glb",
+      "bytes": 211772,
+      "sha256": "8b1f1590ebb37a80d2a6d9c571126d34ba53a235a33548a29a128d69ab225284",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "study_curtain_and_art": {
+      "slug": "study_curtain_and_art",
+      "mountType": "wall",
+      "groundMinYMm": 620.0,
+      "originMm": [
+        148,
+        10610,
+        0
+      ],
+      "defaultRotDeg": 0,
+      "worldBboxMm": [
+        105.6,
+        9660,
+        1550,
+        11757,
+        620,
+        2358
+      ],
+      "localBboxMm": [
+        -42.4,
+        -950,
+        1402,
+        1147,
+        620,
+        2358
+      ],
+      "origMeshes": 8,
+      "mergedMeshes": 5,
+      "triangles": 1968,
+      "expectedPoseZMm": 0,
+      "file": "items/study_curtain_and_art.glb",
+      "bytes": 490608,
+      "sha256": "701ee814505c15ec2d6be935466393a8480feb857e6b2c3fab2407fd78cfc26c",
+      "worldMinZMm": 620.0,
+      "groundingStatus": "OK"
+    },
+    "study_f14_sofabed_folded": {
+      "slug": "study_f14_sofabed_folded",
+      "mountType": "floor",
+      "groundMinYMm": -0.0,
+      "originMm": [
+        1170,
+        11320,
+        0
+      ],
+      "defaultRotDeg": 270,
+      "worldBboxMm": [
+        220,
+        10900,
+        2120,
+        11740,
+        -0.0,
+        767.8
+      ],
+      "localBboxMm": [
+        -420,
+        -950,
+        420,
+        950,
+        -0.0,
+        767.8
+      ],
+      "origMeshes": 16,
+      "mergedMeshes": 4,
+      "triangles": 7456,
+      "expectedPoseZMm": 2,
+      "file": "items/study_f14_sofabed_folded.glb",
+      "bytes": 1280132,
+      "sha256": "bc8c15d136dd50c5329d34ab3ce59896bf4c3c8be2a8e91f0dd6efdb43f9d9f3",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    },
+    "study_f14_sofabed_unfolded": {
+      "slug": "study_f14_sofabed_unfolded",
+      "mountType": "floor",
+      "groundMinYMm": -0.0,
+      "originMm": [
+        1170,
+        11020,
+        0
+      ],
+      "defaultRotDeg": 270,
+      "worldBboxMm": [
+        220,
+        10300,
+        2120,
+        11740,
+        -0.0,
+        758
+      ],
+      "localBboxMm": [
+        -720,
+        -950,
+        720,
+        950,
+        -0.0,
+        758
+      ],
+      "origMeshes": 18,
+      "mergedMeshes": 6,
+      "triangles": 8252,
+      "expectedPoseZMm": 2,
+      "file": "items/study_f14_sofabed_unfolded.glb",
+      "bytes": 1444284,
+      "sha256": "651904b32f094f16bbd85edc784661982834a6c2ffe9fac6ac03289737ea83e2",
+      "worldMinZMm": 2.0,
+      "groundingStatus": "OK"
+    }
+  },
+  "groundingAudit": {
+    "ok": true,
+    "floorElevationMm": 2.0,
+    "roomFloorElevations": {
+      "source": "studio_app/public/assets/full_a01/full_hard_shell.glb",
+      "hardShellNodesVisited": 308,
+      "floorByTypeMm": {
+        "pub_dark_marble": 2.0,
+        "wood_oak": 2.0,
+        "wet_matte_tile": 2.0,
+        "serv_light_tile": 2.0
+      },
+      "baySillMm": {
+        "master": 600.0,
+        "bed1": 600.0
+      }
+    },
+    "nodeHierarchyAuditSummary": {
+      "totalItemNodesVisited": 315,
+      "nonIdentityNodesFound": 0,
+      "hardShellNodesVisited": 308
+    },
+    "toleranceMm": 2.0,
+    "totalOnDisk": 48,
+    "countsByMountType": {
+      "floor": 29,
+      "wall": 8,
+      "bay_sill": 2,
+      "rug": 4,
+      "tabletop": 3,
+      "ceiling": 2
+    },
+    "failures": []
+  }
+}

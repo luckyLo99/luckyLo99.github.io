@@ -1,0 +1,878 @@
+{
+  "schemaVersion": "a01.architecture.v3.1",
+  "generatedAtUtc": "2026-11-25T14:23:28.294064+00:00",
+  "scope": "phase05_master_bedroom",
+  "coordinateContract": {
+    "units": "mm",
+    "axes": "+X=South, +Y=East, +Z=Up",
+    "threeJsMapping": "tx=x*0.001, ty=z*0.001, tz=-y*0.001",
+    "rotDegZeroFaces": "+X (South)"
+  },
+  "baselineProvenance": {
+    "hardGlbFile": "泰蓉府A01_2026成都自然风_硬装拆推拉门收口1比1.glb",
+    "hardGlbSha256": "9a42b086e4891b36a7c51ef95701c573ce52f0eae5e9d0f020f1fe867398e185",
+    "unitV2Sha256": "019a2dda7a5f3d449d11f92add8e220c3085c5e3753b5106cdd0fb7a28f59319",
+    "designConfigSha256": "f14b8edd2b78f5920887f04382a15291c3836b45cb964ca2d566de0e6afe2270",
+    "measureKvSource": "live_kv_readonly",
+    "measureKvRevision": 2,
+    "measureKvUpdatedAt": "2026-11-22T12:24:00.329Z",
+    "measureKvConfirmedCount": 82
+  },
+  "clipBoundsMm": {
+    "xMin": 3020,
+    "xMax": 8420,
+    "yMin": 9380,
+    "yMax": 13780
+  },
+  "rooms": [
+    {
+      "id": "room:walkin_closet",
+      "legacyId": "walkin_closet",
+      "name": "主卧衣帽间",
+      "polygonMm": [
+        [
+          4280,
+          11311
+        ],
+        [
+          4280,
+          13561
+        ],
+        [
+          3180,
+          13561
+        ],
+        [
+          3180,
+          11311
+        ]
+      ],
+      "areaM2": 2.475,
+      "ceilingHeightMm": 2366,
+      "floorType": "wood"
+    },
+    {
+      "id": "room:master_bedroom",
+      "legacyId": "master_bedroom",
+      "name": "主卧",
+      "polygonMm": [
+        [
+          7480,
+          9561
+        ],
+        [
+          7480,
+          13561
+        ],
+        [
+          4380,
+          13561
+        ],
+        [
+          4380,
+          9561
+        ]
+      ],
+      "areaM2": 12.4,
+      "ceilingHeightMm": 2700,
+      "floorType": "wood"
+    }
+  ],
+  "walls": [],
+  "openings": [
+    {
+      "id": "opening:D_MASTER_BED",
+      "legacyId": "D_MASTER_BED",
+      "type": "swing_door",
+      "orientation": "V",
+      "centerMm": [
+        4330,
+        10661
+      ],
+      "widthMm": 800,
+      "heightMm": 2100,
+      "sillMm": 0,
+      "thicknessMm": 100,
+      "hinge": "S",
+      "swing": 1,
+      "hasLeaf": true,
+      "casingTrimMm": {
+        "width": 42,
+        "protrusion": 11,
+        "headHeight": 58
+      }
+    },
+    {
+      "id": "opening:D_MASTER_BATH",
+      "legacyId": "D_MASTER_BATH",
+      "type": "swing_door",
+      "orientation": "V",
+      "centerMm": [
+        3130,
+        12361
+      ],
+      "widthMm": 800,
+      "heightMm": 2100,
+      "sillMm": 0,
+      "thicknessMm": 100,
+      "hinge": "S",
+      "swing": -1,
+      "hasLeaf": true,
+      "casingTrimMm": {
+        "width": 42,
+        "protrusion": 11,
+        "headHeight": 58
+      }
+    },
+    {
+      "id": "opening:O_CLOSET",
+      "legacyId": "O_CLOSET",
+      "type": "opening",
+      "orientation": "V",
+      "centerMm": [
+        4330,
+        12436
+      ],
+      "widthMm": 1050,
+      "heightMm": 2100,
+      "sillMm": 0,
+      "thicknessMm": 100,
+      "hinge": null,
+      "swing": 0,
+      "hasLeaf": false,
+      "casingTrimMm": {
+        "width": 42,
+        "protrusion": 11,
+        "headHeight": 58
+      }
+    },
+    {
+      "id": "opening:BW_MASTER",
+      "legacyId": "BW_MASTER",
+      "type": "bay_window",
+      "orientation": "V",
+      "centerMm": [
+        7580,
+        11211
+      ],
+      "widthMm": 3300,
+      "heightMm": 2100,
+      "sillMm": 450,
+      "thicknessMm": 200,
+      "hinge": null,
+      "swing": 0,
+      "hasLeaf": true,
+      "casingTrimMm": {
+        "width": 42,
+        "protrusion": 11,
+        "headHeight": 58
+      }
+    }
+  ],
+  "structuralObstacles": [
+    {
+      "id": "beam:master_south_curtain_beam",
+      "kind": "ceiling_beam",
+      "label": "主卧南向飘窗窗帘盒跌级梁 (08_ceiling.js)",
+      "roomId": "room:master_bedroom",
+      "bboxMm": [
+        7300,
+        9561,
+        7480,
+        13561
+      ],
+      "zMm": [
+        2371,
+        2700
+      ],
+      "confidence": "VERIFIED",
+      "measureRef": "measure:F-26"
+    },
+    {
+      "id": "beam:master_bay_ceiling_drop",
+      "kind": "bay_ceiling",
+      "label": "主卧飘窗降顶 (实测2284mm)",
+      "roomId": "room:master_bedroom",
+      "bboxMm": [
+        7480,
+        9561,
+        8260,
+        12880
+      ],
+      "zMm": [
+        2284,
+        2700
+      ],
+      "confidence": "VERIFIED",
+      "measureRef": "measure:F-26"
+    },
+    {
+      "id": "mep:ac_sa_master",
+      "kind": "ac_supply_vent",
+      "label": "主卧中央空调线性出风口 (S/A)",
+      "roomId": "room:master_bedroom",
+      "bboxMm": [
+        4360,
+        11985,
+        4420,
+        12885
+      ],
+      "zMm": [
+        2450,
+        2565
+      ],
+      "confidence": "VERIFIED",
+      "measureRef": "measure:F-47"
+    },
+    {
+      "id": "mep:ac_ra_master_closet",
+      "kind": "ac_return_access",
+      "label": "衣帽间空调回风与检修口 (R/A)",
+      "roomId": "room:walkin_closet",
+      "bboxMm": [
+        3255,
+        11985,
+        3465,
+        12950
+      ],
+      "zMm": [
+        2200,
+        2366
+      ],
+      "confidence": "ESTIMATED",
+      "measureRef": "measure:F-33"
+    },
+    {
+      "id": "sill:master_bay_sill",
+      "kind": "bay_sill",
+      "label": "主卧南飘窗白大理石台面 (台高600, 深820; 耳朵宽F-59待复尺)",
+      "roomId": "room:master_bedroom",
+      "bboxMm": [
+        7500,
+        9561,
+        8260,
+        12880
+      ],
+      "zMm": [
+        0,
+        600
+      ],
+      "earProtrusionMm": null,
+      "confidence": "VERIFIED",
+      "measureRef": "measure:F-26",
+      "pendingEarMeasureRef": "measure:F-59"
+    }
+  ],
+  "skirting": {
+    "heightMm": 40,
+    "estimatedThicknessMm": 12,
+    "confidence": "ESTIMATED",
+    "measureRef": "measure:F-39",
+    "note": "06_walls_openings.js 按 40mm 黑色细踢脚建模，实际出墙厚 F-39 尚未现场复尺"
+  },
+  "mepPanels": [
+    {
+      "id": "mep:master_panel_01",
+      "legacyKind": "switch1",
+      "label": "主卧面板(switch1)",
+      "roomId": "room:walkin_closet",
+      "wallAxis": "V",
+      "normalDir": [
+        1,
+        0
+      ],
+      "xMm": 3180,
+      "yMm": 10880,
+      "zBottomMm": 1300,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 14,
+      "handAccessDepthMm": 90,
+      "movable": false,
+      "confidence": "VERIFIED",
+      "measureRef": "measure:F-40"
+    },
+    {
+      "id": "mep:master_panel_02",
+      "legacyKind": "socket5",
+      "label": "主卧面板(socket5)",
+      "roomId": "room:master_bedroom",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        -1
+      ],
+      "xMm": 5420,
+      "yMm": 9441,
+      "zBottomMm": 620,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 55,
+      "handAccessDepthMm": 120,
+      "movable": false,
+      "confidence": "VERIFIED",
+      "measureRef": "measure:F-40"
+    },
+    {
+      "id": "mep:master_panel_03",
+      "legacyKind": "switch1",
+      "label": "主卧面板(switch1)",
+      "roomId": "room:master_bedroom",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        -1
+      ],
+      "xMm": 5510,
+      "yMm": 9441,
+      "zBottomMm": 620,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 14,
+      "handAccessDepthMm": 90,
+      "movable": false,
+      "confidence": "VERIFIED",
+      "measureRef": "measure:F-40"
+    },
+    {
+      "id": "mep:master_panel_04",
+      "legacyKind": "socket5",
+      "label": "主卧面板(socket5)",
+      "roomId": "room:master_bedroom",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        -1
+      ],
+      "xMm": 8150,
+      "yMm": 9461,
+      "zBottomMm": 2200,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 55,
+      "handAccessDepthMm": 120,
+      "movable": false,
+      "confidence": "VERIFIED",
+      "measureRef": "measure:F-40"
+    },
+    {
+      "id": "mep:master_panel_05",
+      "legacyKind": "switch1",
+      "label": "主卧面板(switch1)",
+      "roomId": "room:walkin_closet",
+      "wallAxis": "V",
+      "normalDir": [
+        -1,
+        0
+      ],
+      "xMm": 3080,
+      "yMm": 10630,
+      "zBottomMm": 1300,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 14,
+      "handAccessDepthMm": 90,
+      "movable": false,
+      "confidence": "VERIFIED",
+      "measureRef": "measure:F-40"
+    },
+    {
+      "id": "mep:master_panel_06",
+      "legacyKind": "thermostat",
+      "label": "主卧面板(thermostat)",
+      "roomId": "room:walkin_closet",
+      "wallAxis": "V",
+      "normalDir": [
+        -1,
+        0
+      ],
+      "xMm": 3080,
+      "yMm": 10720,
+      "zBottomMm": 1300,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 14,
+      "handAccessDepthMm": 90,
+      "movable": false,
+      "confidence": "VERIFIED",
+      "measureRef": "measure:F-40"
+    },
+    {
+      "id": "mep:master_entry_switch2",
+      "legacyKind": "switch2",
+      "label": "主卧入口双开面板",
+      "roomId": "room:master_bedroom",
+      "wallAxis": "V",
+      "normalDir": [
+        1,
+        0
+      ],
+      "xMm": 4380,
+      "yMm": 11255,
+      "zBottomMm": 1300,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 14,
+      "handAccessDepthMm": 90,
+      "movable": false,
+      "confidence": "VERIFIED",
+      "measureRef": "measure:F-40"
+    },
+    {
+      "id": "mep:master_entry_thermostat",
+      "legacyKind": "thermostat",
+      "label": "主卧入口空调温控器",
+      "roomId": "room:master_bedroom",
+      "wallAxis": "V",
+      "normalDir": [
+        1,
+        0
+      ],
+      "xMm": 4380,
+      "yMm": 11345,
+      "zBottomMm": 1300,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 14,
+      "handAccessDepthMm": 90,
+      "movable": false,
+      "confidence": "VERIFIED",
+      "measureRef": "measure:F-40"
+    },
+    {
+      "id": "mep:MEP-NIGHT-3",
+      "legacyKind": "nightlight",
+      "label": "主卧既有踢脚感应夜灯",
+      "roomId": "room:master_bedroom",
+      "wallAxis": "V",
+      "normalDir": [
+        1,
+        0
+      ],
+      "xMm": 4380,
+      "yMm": 11790,
+      "zBottomMm": 300,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 14,
+      "handAccessDepthMm": 90,
+      "movable": false,
+      "confidence": "VERIFIED",
+      "measureRef": "measure:F-40"
+    },
+    {
+      "id": "mep:MEP-NET-3",
+      "legacyKind": "data",
+      "label": "主卧西共墙千兆网口 (C-04A南端避让点)",
+      "roomId": "room:master_bedroom",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        1
+      ],
+      "xMm": 5850,
+      "yMm": 9561,
+      "zBottomMm": 620,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 55,
+      "handAccessDepthMm": 120,
+      "movable": false,
+      "confidence": "ESTIMATED",
+      "measureRef": "measure:F-44"
+    },
+    {
+      "id": "mep:master_west_socket5",
+      "legacyKind": "socket5",
+      "label": "主卧西共墙书桌下五孔插座",
+      "roomId": "room:master_bedroom",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        1
+      ],
+      "xMm": 6030,
+      "yMm": 9561,
+      "zBottomMm": 620,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 55,
+      "handAccessDepthMm": 120,
+      "movable": false,
+      "confidence": "ESTIMATED",
+      "measureRef": "measure:F-44"
+    },
+    {
+      "id": "mep:master_panel_12",
+      "legacyKind": "data",
+      "label": "主卧面板(data)",
+      "roomId": "room:master_bedroom",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        -1
+      ],
+      "xMm": 4840,
+      "yMm": 13561,
+      "zBottomMm": 620,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 55,
+      "handAccessDepthMm": 120,
+      "movable": false,
+      "confidence": "VERIFIED",
+      "measureRef": "measure:F-40"
+    },
+    {
+      "id": "mep:master_panel_13",
+      "legacyKind": "socket5",
+      "label": "主卧面板(socket5)",
+      "roomId": "room:master_bedroom",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        -1
+      ],
+      "xMm": 5020,
+      "yMm": 13561,
+      "zBottomMm": 620,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 55,
+      "handAccessDepthMm": 120,
+      "movable": false,
+      "confidence": "VERIFIED",
+      "measureRef": "measure:F-40"
+    },
+    {
+      "id": "mep:master_panel_14",
+      "legacyKind": "switch1",
+      "label": "主卧面板(switch1)",
+      "roomId": "room:master_bedroom",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        -1
+      ],
+      "xMm": 6950,
+      "yMm": 13561,
+      "zBottomMm": 620,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 14,
+      "handAccessDepthMm": 90,
+      "movable": false,
+      "confidence": "VERIFIED",
+      "measureRef": "measure:F-40"
+    },
+    {
+      "id": "mep:master_panel_15",
+      "legacyKind": "socket5",
+      "label": "主卧面板(socket5)",
+      "roomId": "room:master_bedroom",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        -1
+      ],
+      "xMm": 7045,
+      "yMm": 13561,
+      "zBottomMm": 620,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 55,
+      "handAccessDepthMm": 120,
+      "movable": false,
+      "confidence": "VERIFIED",
+      "measureRef": "measure:F-40"
+    },
+    {
+      "id": "mep:master_bay_curtain_socket",
+      "legacyKind": "socket5",
+      "label": "主卧飘窗电动窗帘高位插座",
+      "roomId": "room:master_bedroom",
+      "wallAxis": "H",
+      "normalDir": [
+        0,
+        -1
+      ],
+      "xMm": 8150,
+      "yMm": 12861,
+      "zBottomMm": 2200,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 55,
+      "handAccessDepthMm": 120,
+      "movable": false,
+      "confidence": "VERIFIED",
+      "measureRef": "measure:F-40"
+    },
+    {
+      "id": "mep:closet_entry_switch1",
+      "legacyKind": "switch1",
+      "label": "衣帽间入口单开面板",
+      "roomId": "room:walkin_closet",
+      "wallAxis": "V",
+      "normalDir": [
+        1,
+        0
+      ],
+      "xMm": 3180,
+      "yMm": 12910,
+      "zBottomMm": 1300,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 14,
+      "handAccessDepthMm": 90,
+      "movable": false,
+      "confidence": "VERIFIED",
+      "measureRef": "measure:F-40"
+    },
+    {
+      "id": "mep:master_panel_18",
+      "legacyKind": "switch2",
+      "label": "主卧面板(switch2)",
+      "roomId": "room:walkin_closet",
+      "wallAxis": "V",
+      "normalDir": [
+        -1,
+        0
+      ],
+      "xMm": 3074,
+      "yMm": 12855,
+      "zBottomMm": 1300,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 14,
+      "handAccessDepthMm": 90,
+      "movable": false,
+      "confidence": "VERIFIED",
+      "measureRef": "measure:F-40"
+    },
+    {
+      "id": "mep:master_panel_19",
+      "legacyKind": "splash",
+      "label": "主卧面板(splash)",
+      "roomId": "room:walkin_closet",
+      "wallAxis": "V",
+      "normalDir": [
+        -1,
+        0
+      ],
+      "xMm": 3074,
+      "yMm": 12950,
+      "zBottomMm": 1300,
+      "widthMm": 86,
+      "heightMm": 86,
+      "plugProtrusionMm": 55,
+      "handAccessDepthMm": 120,
+      "movable": false,
+      "confidence": "VERIFIED",
+      "measureRef": "measure:F-40"
+    }
+  ],
+  "measurementRecords": [
+    {
+      "id": "measure:F-25",
+      "label": "主卧裸顶层高",
+      "valueMm": 2700,
+      "samplesMm": {
+        "mid": 2700
+      },
+      "toleranceMm": 8,
+      "measuredDate": "2026-11-22",
+      "confidence": "VERIFIED",
+      "requiresSiteRemeasure": false
+    },
+    {
+      "id": "measure:F-26",
+      "label": "主卧南飘窗台高/进深/窗高/顶高",
+      "valueMm": 600,
+      "detailsMm": {
+        "sillH": 600,
+        "bayD": 820,
+        "bayH": 1684,
+        "bayCeilH": 2284,
+        "railAbsH": 1515
+      },
+      "toleranceMm": 5,
+      "measuredDate": "2026-11-22",
+      "confidence": "VERIFIED",
+      "requiresSiteRemeasure": false
+    },
+    {
+      "id": "measure:F-31",
+      "label": "主卧西侧共墙满墙柜净长(顶/中/底)与门套余量",
+      "valueMm": null,
+      "samplesMm": {},
+      "toleranceMm": 10,
+      "confidence": "UNKNOWN",
+      "requiresSiteRemeasure": true,
+      "blockingTargets": [
+        "cabinet:C-04A",
+        "furniture:F-10"
+      ]
+    },
+    {
+      "id": "measure:F-44",
+      "label": "主卧西共墙净宽与双插座离角/底高",
+      "valueMm": null,
+      "samplesMm": {},
+      "toleranceMm": 10,
+      "confidence": "UNKNOWN",
+      "requiresSiteRemeasure": true,
+      "blockingTargets": [
+        "cabinet:C-04A",
+        "furniture:F-10"
+      ]
+    },
+    {
+      "id": "measure:F-57",
+      "label": "全屋定制柜墙面垂直度/大小头三点复验",
+      "valueMm": null,
+      "samplesMm": {},
+      "toleranceMm": 10,
+      "confidence": "UNKNOWN",
+      "requiresSiteRemeasure": true,
+      "blockingTargets": [
+        "cabinet:C-04A"
+      ]
+    },
+    {
+      "id": "measure:F-59",
+      "label": "主卧南向飘窗石台出墙耳朵宽",
+      "valueMm": null,
+      "samplesMm": {},
+      "toleranceMm": 5,
+      "confidence": "UNKNOWN",
+      "requiresSiteRemeasure": true,
+      "blockingTargets": [
+        "furniture:F-10",
+        "cabinet:C-04D"
+      ]
+    },
+    {
+      "id": "measure:F-37",
+      "label": "主卧门套内真实净宽高（大件柜板搬入初筛）",
+      "valueMm": null,
+      "samplesMm": {},
+      "toleranceMm": 5,
+      "confidence": "UNKNOWN",
+      "requiresSiteRemeasure": true,
+      "blockingTargets": [
+        "cabinet:C-04A"
+      ]
+    },
+    {
+      "id": "measure:F-55",
+      "label": "双卫及书房门扇碰撞净距（KV现存999为可疑占位值）",
+      "rawKvValues": {
+        "F55_gbath_hit": "999",
+        "F55_mbath_hit": "999",
+        "F55_st_leaf_bot": "999"
+      },
+      "valueMm": null,
+      "toleranceMm": 5,
+      "confidence": "SUSPECT_PLACEHOLDER",
+      "requiresSiteRemeasure": true,
+      "blockingTargets": []
+    }
+  ],
+  "contextFurniture": [
+    {
+      "id": "furniture:F-11.bed",
+      "legacyId": "F-11",
+      "name": "主卧 1.8m 高脚静音软包床",
+      "roomId": "room:master_bedroom",
+      "bboxMm": [
+        5080,
+        11480,
+        6880,
+        13540
+      ],
+      "zMm": [
+        0,
+        1050
+      ],
+      "mattressTopMm": 480,
+      "legClearanceMm": 130,
+      "glbUrl": "/a01/studio/assets/phase05/furniture_F11_bed_set.glb"
+    },
+    {
+      "id": "furniture:F-11.nightstand_n",
+      "legacyId": "F-11",
+      "name": "主卧北侧圆角床头柜",
+      "roomId": "room:master_bedroom",
+      "bboxMm": [
+        4560,
+        13100,
+        5020,
+        13520
+      ],
+      "zMm": [
+        0,
+        480
+      ]
+    },
+    {
+      "id": "furniture:F-11.nightstand_s",
+      "legacyId": "F-11",
+      "name": "主卧南侧圆角床头柜",
+      "roomId": "room:master_bedroom",
+      "bboxMm": [
+        6930,
+        13100,
+        7390,
+        13520
+      ],
+      "zMm": [
+        0,
+        480
+      ]
+    },
+    {
+      "id": "furniture:F-11.bay_niche",
+      "legacyId": "F-11",
+      "name": "飘窗西南角嵌入式睡前书龛",
+      "roomId": "room:master_bedroom",
+      "bboxMm": [
+        7695,
+        9566,
+        8100,
+        9766
+      ],
+      "zMm": [
+        602,
+        2220
+      ]
+    }
+  ],
+  "phase05Assets": {
+    "master_hard_raw.glb": {
+      "bytes": 2038468,
+      "sha256": "b0c884ba72f450507c7cd1e8ee01693fa18f324349368a9b8a6a9c3db01ac3b1"
+    },
+    "master_hard_merged.glb": {
+      "bytes": 1715548,
+      "sha256": "9dfff1718f6abf60b53a98338dbc6452dd74ab1b498fc796e64140772bfa8775"
+    },
+    "furniture_F11_bed_set.glb": {
+      "bytes": 5265140,
+      "sha256": "4552fd58d0363c2bfd529fbf5fba4381a19119902c4b392b154b393b550b9505"
+    },
+    "furniture_F10_ergo_chair.glb": {
+      "bytes": 130220,
+      "sha256": "4a2593379015e095526df1fbdbc7364220063e46a6b9cf109cb4ea680eb83560"
+    },
+    "furniture_F10_desk_props.glb": {
+      "bytes": 862572,
+      "sha256": "d4b893b6c83f39721d7d42961d9a3d2650962aad3cfb0f85e8c28b89525f3b78"
+    }
+  },
+  "hardMergeSummary": {
+    "beforeMeshes": 468,
+    "afterMeshes": 68,
+    "triangles": 6994,
+    "maxBboxDriftMm": 0.0002
+  }
+}

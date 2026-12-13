@@ -1,0 +1,558 @@
+{
+  "schemaVersion": "a01.scheme.v1",
+  "schemeId": "f06_b3_continuous_low",
+  "name": "F-06 方案 B3（主推）：无高塔 3240mm 极简悬浮低柜通贯",
+  "description": "拆除电视两侧高塔与上吊柜，3240mm（6×540mm，9:1 舒展长宽比）悬浮低柜自走廊端通贯至阳台门垛 x=-120；零过梁、零拆门位高位荷载，75寸电视定锚 x=1850mm。",
+  "status": "candidate",
+  "createdAtUtc": "2026-11-26T15:55:36.443Z",
+  "updatedAtUtc": "2026-11-26T15:55:36.443Z",
+  "author": "ai",
+  "tags": [
+    "north_tv_wall",
+    "f06",
+    "priority",
+    "v3"
+  ],
+  "renovationState": "confirmed_open_balcony",
+  "baselineDigest": "5f70f22a0255c891",
+  "schemeDigest": "5228ce80faf972df",
+  "diff": {
+    "addedCabinets": {},
+    "modifiedCabinets": {
+      "cabinet:F-06": {
+        "id": "cabinet:F-06",
+        "legacyCode": "F-06",
+        "name": "客厅满墙悬浮电视柜组合",
+        "roomId": "room:living_dining",
+        "pose": {
+          "xMm": 1500,
+          "yMm": 6378,
+          "zMm": 0,
+          "rotDeg": 270
+        },
+        "widthAnchor": "center",
+        "depthAnchor": "back",
+        "totalWidthMm": 3240,
+        "primaryDepthMm": 360,
+        "totalHeightMm": 540,
+        "fillersMm": {
+          "left": 0,
+          "right": 0,
+          "top": 0
+        },
+        "cutouts": [],
+        "modules": [
+          {
+            "id": "mod_f06_low_console",
+            "code": "F-06-M1",
+            "name": "悬浮影音低柜 #1 (弱电检修)",
+            "kind": "overhead_module",
+            "localPose": {
+              "dxMm": 0,
+              "dyMm": 1350,
+              "dzMm": 180,
+              "localRotDeg": 0
+            },
+            "widthMm": 540,
+            "widthConstraint": {
+              "mode": "proportional",
+              "minMm": 540,
+              "maxMm": 2200
+            },
+            "depthMm": 360,
+            "heightMm": 360,
+            "carcass": {
+              "sideThickMm": 18,
+              "topBotThickMm": 18,
+              "backThickMm": 9,
+              "backRecessMm": 18,
+              "toeKickMm": 0,
+              "edgeBandingMm": 1.5,
+              "bodyMaterialId": "mat:wood_natural_unified"
+            },
+            "front": {
+              "motion": "flip_up",
+              "maxOpenAngleDeg": 90,
+              "openRatio": 0,
+              "materialId": "mat:cab_matte_white",
+              "handleStyle": "j_pull",
+              "handleProtrusionMm": 0,
+              "hingeSpec": {
+                "modelLabel": "110° 全盖阻尼铰链 (标准基准)",
+                "doorThickMm": 18,
+                "hingeCupOffsetMm": 22,
+                "innerPivotInsetMm": 4,
+                "innerDrawerClearanceMm": 28
+              },
+              "glassFrame": false
+            },
+            "interior": {
+              "kind": "leaf",
+              "id": "lf_f06_low",
+              "role": "appliance_bay",
+              "label": "路由器/游戏主机/机顶盒散热暗仓",
+              "components": [
+                {
+                  "id": "cmp_f06_low_led",
+                  "kind": "led_strip",
+                  "label": "底部悬浮2700K洗地灯带",
+                  "ledKelvin": 2700,
+                  "materialId": "mat:led_3000k"
+                }
+              ]
+            }
+          },
+          {
+            "id": "mod_f06_m2",
+            "code": "F-06-M2",
+            "name": "悬浮影音低柜 #2 (路由器散热仓)",
+            "kind": "overhead_module",
+            "localPose": {
+              "dxMm": 0,
+              "dyMm": 810,
+              "dzMm": 180,
+              "localRotDeg": 0
+            },
+            "widthMm": 540,
+            "widthConstraint": {
+              "mode": "proportional",
+              "minMm": 300,
+              "maxMm": 1200
+            },
+            "depthMm": 360,
+            "heightMm": 360,
+            "carcass": {
+              "sideThickMm": 18,
+              "topBotThickMm": 18,
+              "backThickMm": 9,
+              "backRecessMm": 18,
+              "toeKickMm": 0,
+              "edgeBandingMm": 1.5,
+              "bodyMaterialId": "mat:wood_natural_unified"
+            },
+            "front": {
+              "motion": "flip_up",
+              "maxOpenAngleDeg": 105,
+              "openRatio": 0,
+              "materialId": "mat:cab_matte_white",
+              "glassFrame": false,
+              "handleStyle": "j_pull",
+              "handleProtrusionMm": 0,
+              "hingeSpec": {
+                "modelLabel": "110° 全盖阻尼铰链 (标准基准)",
+                "doorThickMm": 18,
+                "hingeCupOffsetMm": 22,
+                "innerPivotInsetMm": 4,
+                "innerDrawerClearanceMm": 28
+              }
+            },
+            "interior": {
+              "kind": "leaf",
+              "id": "lf_mod_f06_m2",
+              "role": "appliance_bay",
+              "label": "电器设备仓",
+              "components": []
+            }
+          },
+          {
+            "id": "mod_f06_m3",
+            "code": "F-06-M3",
+            "name": "悬浮影音低柜 #3 (游戏主机仓)",
+            "kind": "overhead_module",
+            "localPose": {
+              "dxMm": 0,
+              "dyMm": 270,
+              "dzMm": 180,
+              "localRotDeg": 0
+            },
+            "widthMm": 540,
+            "widthConstraint": {
+              "mode": "proportional",
+              "minMm": 300,
+              "maxMm": 1200
+            },
+            "depthMm": 360,
+            "heightMm": 360,
+            "carcass": {
+              "sideThickMm": 18,
+              "topBotThickMm": 18,
+              "backThickMm": 9,
+              "backRecessMm": 18,
+              "toeKickMm": 0,
+              "edgeBandingMm": 1.5,
+              "bodyMaterialId": "mat:wood_natural_unified"
+            },
+            "front": {
+              "motion": "flip_up",
+              "maxOpenAngleDeg": 105,
+              "openRatio": 0,
+              "materialId": "mat:cab_matte_white",
+              "glassFrame": false,
+              "handleStyle": "j_pull",
+              "handleProtrusionMm": 0,
+              "hingeSpec": {
+                "modelLabel": "110° 全盖阻尼铰链 (标准基准)",
+                "doorThickMm": 18,
+                "hingeCupOffsetMm": 22,
+                "innerPivotInsetMm": 4,
+                "innerDrawerClearanceMm": 28
+              }
+            },
+            "interior": {
+              "kind": "leaf",
+              "id": "lf_mod_f06_m3",
+              "role": "appliance_bay",
+              "label": "电器设备仓",
+              "components": []
+            }
+          },
+          {
+            "id": "mod_f06_m4",
+            "code": "F-06-M4",
+            "name": "悬浮影音低柜 #4 (遥控/桌游抽屉)",
+            "kind": "overhead_module",
+            "localPose": {
+              "dxMm": 0,
+              "dyMm": -270,
+              "dzMm": 180,
+              "localRotDeg": 0
+            },
+            "widthMm": 540,
+            "widthConstraint": {
+              "mode": "proportional",
+              "minMm": 300,
+              "maxMm": 1200
+            },
+            "depthMm": 360,
+            "heightMm": 360,
+            "carcass": {
+              "sideThickMm": 18,
+              "topBotThickMm": 18,
+              "backThickMm": 9,
+              "backRecessMm": 18,
+              "toeKickMm": 0,
+              "edgeBandingMm": 1.5,
+              "bodyMaterialId": "mat:wood_natural_unified"
+            },
+            "front": {
+              "motion": "flip_up",
+              "maxOpenAngleDeg": 105,
+              "openRatio": 0,
+              "materialId": "mat:cab_matte_white",
+              "glassFrame": false,
+              "handleStyle": "j_pull",
+              "handleProtrusionMm": 0,
+              "hingeSpec": {
+                "modelLabel": "110° 全盖阻尼铰链 (标准基准)",
+                "doorThickMm": 18,
+                "hingeCupOffsetMm": 22,
+                "innerPivotInsetMm": 4,
+                "innerDrawerClearanceMm": 28
+              }
+            },
+            "interior": {
+              "kind": "leaf",
+              "id": "lf_mod_f06_m4",
+              "role": "drawer_bank",
+              "label": "2层阻尼抽屉组",
+              "components": [
+                {
+                  "id": "cmp_mod_f06_m4_drw",
+                  "kind": "drawer",
+                  "label": "阻尼抽屉×2",
+                  "drawerCount": 2,
+                  "isInnerDrawer": true,
+                  "drawerPullOutMm": 380,
+                  "drawerOpenRatio": 0,
+                  "materialId": "mat:wood_ash"
+                }
+              ]
+            }
+          },
+          {
+            "id": "mod_f06_m5",
+            "code": "F-06-M5",
+            "name": "悬浮影音低柜 #5 (影音杂物抽屉)",
+            "kind": "overhead_module",
+            "localPose": {
+              "dxMm": 0,
+              "dyMm": -810,
+              "dzMm": 180,
+              "localRotDeg": 0
+            },
+            "widthMm": 540,
+            "widthConstraint": {
+              "mode": "proportional",
+              "minMm": 300,
+              "maxMm": 1200
+            },
+            "depthMm": 360,
+            "heightMm": 360,
+            "carcass": {
+              "sideThickMm": 18,
+              "topBotThickMm": 18,
+              "backThickMm": 9,
+              "backRecessMm": 18,
+              "toeKickMm": 0,
+              "edgeBandingMm": 1.5,
+              "bodyMaterialId": "mat:wood_natural_unified"
+            },
+            "front": {
+              "motion": "flip_up",
+              "maxOpenAngleDeg": 105,
+              "openRatio": 0,
+              "materialId": "mat:cab_matte_white",
+              "glassFrame": false,
+              "handleStyle": "j_pull",
+              "handleProtrusionMm": 0,
+              "hingeSpec": {
+                "modelLabel": "110° 全盖阻尼铰链 (标准基准)",
+                "doorThickMm": 18,
+                "hingeCupOffsetMm": 22,
+                "innerPivotInsetMm": 4,
+                "innerDrawerClearanceMm": 28
+              }
+            },
+            "interior": {
+              "kind": "leaf",
+              "id": "lf_mod_f06_m5",
+              "role": "drawer_bank",
+              "label": "2层阻尼抽屉组",
+              "components": [
+                {
+                  "id": "cmp_mod_f06_m5_drw",
+                  "kind": "drawer",
+                  "label": "阻尼抽屉×2",
+                  "drawerCount": 2,
+                  "isInnerDrawer": true,
+                  "drawerPullOutMm": 380,
+                  "drawerOpenRatio": 0,
+                  "materialId": "mat:wood_ash"
+                }
+              ]
+            }
+          },
+          {
+            "id": "mod_f06_m6",
+            "code": "F-06-M6",
+            "name": "悬浮影音低柜 #6 (阳台端收尾仓)",
+            "kind": "overhead_module",
+            "localPose": {
+              "dxMm": 0,
+              "dyMm": -1350,
+              "dzMm": 180,
+              "localRotDeg": 0
+            },
+            "widthMm": 540,
+            "widthConstraint": {
+              "mode": "proportional",
+              "minMm": 300,
+              "maxMm": 1200
+            },
+            "depthMm": 360,
+            "heightMm": 360,
+            "carcass": {
+              "sideThickMm": 18,
+              "topBotThickMm": 18,
+              "backThickMm": 9,
+              "backRecessMm": 18,
+              "toeKickMm": 0,
+              "edgeBandingMm": 1.5,
+              "bodyMaterialId": "mat:wood_natural_unified"
+            },
+            "front": {
+              "motion": "flip_up",
+              "maxOpenAngleDeg": 105,
+              "openRatio": 0,
+              "materialId": "mat:cab_matte_white",
+              "glassFrame": false,
+              "handleStyle": "j_pull",
+              "handleProtrusionMm": 0,
+              "hingeSpec": {
+                "modelLabel": "110° 全盖阻尼铰链 (标准基准)",
+                "doorThickMm": 18,
+                "hingeCupOffsetMm": 22,
+                "innerPivotInsetMm": 4,
+                "innerDrawerClearanceMm": 28
+              }
+            },
+            "interior": {
+              "kind": "leaf",
+              "id": "lf_mod_f06_m6",
+              "role": "drawer_bank",
+              "label": "2层阻尼抽屉组",
+              "components": [
+                {
+                  "id": "cmp_mod_f06_m6_drw",
+                  "kind": "drawer",
+                  "label": "阻尼抽屉×2",
+                  "drawerCount": 2,
+                  "isInnerDrawer": true,
+                  "drawerPullOutMm": 380,
+                  "drawerOpenRatio": 0,
+                  "materialId": "mat:wood_ash"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "removedCabinetIds": [],
+    "addedFurniture": {},
+    "modifiedFurniture": {
+      "furniture:F-06.plant": {
+        "id": "furniture:F-06.plant",
+        "name": "客厅洞石盆散尾葵大型绿植",
+        "shortName": "客厅绿植",
+        "roomId": "room:living_dining",
+        "category": "decor",
+        "mountType": "floor",
+        "glbSlug": "plant_tall_palm",
+        "pose": {
+          "xMm": -460,
+          "yMm": 6140,
+          "zMm": 2,
+          "rotDeg": 0
+        },
+        "dims": {
+          "widthMm": 460,
+          "depthMm": 460,
+          "heightMm": 1420
+        },
+        "skirtingOffsetMm": 20,
+        "wallSnapEnabled": false,
+        "locked": false,
+        "visible": true,
+        "ergonomicNote": "已优化摆位至 [320, 5940]，叶片与电视柜及北侧门垛零穿模。"
+      },
+      "furniture:F-07.chair": {
+        "id": "furniture:F-07.chair",
+        "name": "景观阳台藤编白蜡木阅读椅",
+        "shortName": "藤编阅读椅",
+        "roomId": "room:landscape_balcony",
+        "category": "seating",
+        "mountType": "floor",
+        "glbSlug": "balc_f07_chair",
+        "pose": {
+          "xMm": -860,
+          "yMm": 4880,
+          "zMm": 2,
+          "rotDeg": 65
+        },
+        "dims": {
+          "widthMm": 620,
+          "depthMm": 620,
+          "heightMm": 745
+        },
+        "skirtingOffsetMm": 12,
+        "wallSnapEnabled": false,
+        "locked": false,
+        "visible": true,
+        "ergonomicNote": "北向采光休闲品茗角，背靠栏杆安全净距充足。"
+      },
+      "furniture:F-07.lamp": {
+        "id": "furniture:F-07.lamp",
+        "name": "全光谱护眼落地阅读灯",
+        "shortName": "落地阅读灯",
+        "roomId": "room:landscape_balcony",
+        "category": "lighting",
+        "mountType": "floor",
+        "glbSlug": "balc_f07_lamp",
+        "pose": {
+          "xMm": -1210,
+          "yMm": 6100,
+          "zMm": 2,
+          "rotDeg": 0
+        },
+        "dims": {
+          "widthMm": 290,
+          "depthMm": 290,
+          "heightMm": 1575
+        },
+        "skirtingOffsetMm": 12,
+        "wallSnapEnabled": false,
+        "locked": false,
+        "visible": false,
+        "ergonomicNote": "独立底座直径 230mm，不与绿植干涉。"
+      },
+      "furniture:F-07.plant": {
+        "id": "furniture:F-07.plant",
+        "name": "景观阳台散尾葵盆栽",
+        "shortName": "阳台绿植",
+        "roomId": "room:landscape_balcony",
+        "category": "decor",
+        "mountType": "floor",
+        "glbSlug": "plant_tall_palm",
+        "pose": {
+          "xMm": -520,
+          "yMm": 6220,
+          "zMm": 2,
+          "rotDeg": 45
+        },
+        "dims": {
+          "widthMm": 460,
+          "depthMm": 460,
+          "heightMm": 1400
+        },
+        "skirtingOffsetMm": 12,
+        "wallSnapEnabled": false,
+        "locked": false,
+        "visible": false,
+        "ergonomicNote": "已避让落地灯与茶几，独立成景。"
+      },
+      "furniture:F-07.table": {
+        "id": "furniture:F-07.table",
+        "name": "景观阳台 Ø500 实木小圆茶几 + 功夫茶具",
+        "shortName": "阳台小茶几",
+        "roomId": "room:landscape_balcony",
+        "category": "table",
+        "mountType": "floor",
+        "glbSlug": "balc_f07_table",
+        "pose": {
+          "xMm": -860,
+          "yMm": 5540,
+          "zMm": 2,
+          "rotDeg": 0
+        },
+        "dims": {
+          "widthMm": 500,
+          "depthMm": 500,
+          "heightMm": 588
+        },
+        "skirtingOffsetMm": 12,
+        "wallSnapEnabled": false,
+        "locked": false,
+        "visible": true,
+        "ergonomicNote": "圆润无棱角，适配阳台阅读与手冲茶场景。"
+      }
+    },
+    "removedFurnitureIds": [],
+    "materialOverrides": {
+      "cabinet:F-06": {
+        "materialMode": "single_instance_override",
+        "materialOverrideId": "mat:wood_natural_unified"
+      }
+    },
+    "definitionMaterials": {},
+    "customGroups": {}
+  },
+  "metadata": {
+    "changedEntityIds": [
+      "cabinet:F-06",
+      "furniture:F-06.plant",
+      "furniture:F-07.chair",
+      "furniture:F-07.lamp",
+      "furniture:F-07.plant",
+      "furniture:F-07.table"
+    ],
+    "toolCallCount": 19,
+    "notes": [],
+    "validationSummary": {
+      "blockerCount": 1,
+      "warningCount": 12,
+      "hardGatePassed": false,
+      "readinessLevel": "GEOMETRY_VERIFIED"
+    }
+  }
+}

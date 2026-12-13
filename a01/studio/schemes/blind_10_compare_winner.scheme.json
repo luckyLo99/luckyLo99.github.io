@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "a01.scheme.v1",
+  "schemeId": "blind_10_compare_winner",
+  "name": "BAP-10 双候选比选优胜方案（候选A：父母房入户矮柜减薄贴墙）",
+  "description": "Blind Agent Test BAP-10: 双候选横向对比与 undoCandidateOp 撤销闭环后，保存无新增冲突的候选 A，丢弃双候选保持正式场景零污染",
+  "status": "candidate",
+  "createdAtUtc": "2026-11-27T06:03:15.221Z",
+  "updatedAtUtc": "2026-11-27T06:03:15.221Z",
+  "author": "ai",
+  "tags": [
+    "blind-test",
+    "bap-10",
+    "compare",
+    "undo",
+    "isolation"
+  ],
+  "renovationState": "confirmed_open_balcony",
+  "baselineDigest": "5f70f22a0255c891",
+  "schemeDigest": "c4e61926ef42d175",
+  "diff": {
+    "addedCabinets": {},
+    "modifiedCabinets": {},
+    "removedCabinetIds": [],
+    "addedFurniture": {},
+    "modifiedFurniture": {
+      "furniture:C-05B.console": {
+        "id": "furniture:C-05B.console",
+        "name": "父母房入户大圆角防撞矮柜 (高920mm)",
+        "shortName": "适老圆角矮柜",
+        "roomId": "room:bedroom1",
+        "category": "storage",
+        "mountType": "floor",
+        "glbSlug": "bed1_c05b_console",
+        "pose": {
+          "xMm": 4535,
+          "yMm": 7922,
+          "zMm": 2,
+          "rotDeg": 0
+        },
+        "dims": {
+          "widthMm": 295,
+          "depthMm": 300,
+          "heightMm": 920
+        },
+        "skirtingOffsetMm": 12,
+        "wallSnapEnabled": true,
+        "locked": false,
+        "visible": true,
+        "ergonomicNote": "高 920mm 低于 1300mm 入口开关面板，R36 大圆角防止长辈夜间磕碰。"
+      }
+    },
+    "removedFurnitureIds": [],
+    "materialOverrides": {},
+    "definitionMaterials": {},
+    "customGroups": {}
+  },
+  "metadata": {
+    "changedEntityIds": [
+      "furniture:C-05B.console"
+    ],
+    "toolCallCount": 2,
+    "notes": [],
+    "validationSummary": {
+      "blockerCount": 1,
+      "warningCount": 13,
+      "hardGatePassed": false,
+      "readinessLevel": "GEOMETRY_VERIFIED"
+    }
+  }
+}
